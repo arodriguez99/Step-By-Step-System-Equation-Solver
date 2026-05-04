@@ -1,0 +1,13 @@
+# Python version target (so Ruff knows built-ins and syntax defaults)
+target-version = "py312"
+
+# Set the maximum line length to 99 allowed by pep8
+line-length = 99
+
+[lint]
+select = ["ALL"]
+
+ignore = [
+  "COM812",
+  "D",  # ignore all docstring diagnostics
+]

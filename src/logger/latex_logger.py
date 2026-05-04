@@ -1,0 +1,102 @@
+from copy import deepcopy
+from typing import Any, cast
+
+from pylatex import Command, Document, Itemize, Math
+from pylatex.basic import MediumText
+from pylatex.section import Chapter, Section, Subsection, Subsubsection
+from pylatex.utils import NoEscape
+
+from src.logger.logger import Logger
+
+
+class LatexLogger(Logger):
+    LEVELS = (Chapter, Section, Subsection, Subsubsection)
+
+    def __init__(self) -> None:
+        super().__init__()
+        geometry_options = {
+            "tmargin": "1in",
+            "bmargin": "1in",
+            "lmargin": "1.5in",
+            "rmargin": "1.5in",
+        }
+        self.doc = Document(geometry_options=geometry_options)
+        self.doc.preamble.append(Command("title", "Sistemas de equaciones"))
+        self.doc.preamble.append(Command("author", "Armando Rodriguez Ramos"))
+        self.doc.preamble.append(Command("date", NoEscape(r"\today")))
+        self.doc.append(NoEscape(r"\maketitle"))
+        self.itemizer_ctx, self.itemizer = None, None
+
+    def show_math(self, math_term: object, end_text: str = "\n") -> None:
+        self.doc.append(Math(data=deepcopy(math_term), inline=True))
+        if end_text and end_text.isspace() and "\n" not in end_text:
+            # Preserve explicit spacing after inline math (plain spaces are collapsed by TeX).
+            self.doc.append(NoEscape(r"\ " * len(end_text)))
+            return
+        self.doc.append(end_text)
+
+    def enter_section(self, section_name: str, level: int) -> object:
+        section = self.doc.create(LatexLogger.LEVELS[level](section_name))
+        section.__enter__()
+        return section
+
+    def exit_section(self, section: object) -> None:
+        cast("Any", section).__exit__(None, None, None)
+
+    def enter_itemize(self) -> None:
+        self.itemizer_ctx = self.doc.create(Itemize())
+        self.itemizer = self.itemizer_ctx.__enter__()
+
+    def add_item(self, text: str, *values: object) -> None:
+        if self.itemizer is None:
+            msg = "Itemize section has not been started"
+            raise RuntimeError(msg)
+        self.itemizer.add_item(text % values)
+
+    def exit_itemize(self) -> None:
+        if self.itemizer_ctx is None:
+            msg = "Itemize section has not been started"
+            raise RuntimeError(msg)
+        self.itemizer_ctx.__exit__(None, None, None)
+        self.itemizer_ctx, self.itemizer = None, None
+
+    def log_method_header(
+        self,
+        method_name: str,
+        variable: str,
+        equation1: object,
+        equation2: object,
+    ) -> object:
+        section_name = f"Método de {method_name} sobre {variable}"
+        section = self.enter_section(section_name, 1)
+        self.doc.append(MediumText("Equación 1: "))
+        self.show_math(equation1)
+        self.doc.append(MediumText("Equación 2: "))
+        self.show_math(equation2, end_text="")
+        return section
+
+    def log_result(self, math_term: object) -> None:
+        self.doc.append(Math(data=deepcopy(math_term)))
+
+    def log_solution(
+        self,
+        variable: str,
+        solution1: object,
+        other_variable: str,
+        solution2: object,
+    ) -> None:
+        self.doc.append(
+            Math(
+                data=[
+                    f"{variable} = {solution1}",
+                    NoEscape(r"\qquad \& \qquad"),
+                    f"{other_variable} = {solution2}",
+                ]
+            )
+        )
+
+    def info(self, text: str, *values: object, first_of_row: bool = False) -> None:  # noqa: ARG002
+        self.doc.append(text % values)
+
+    def generate_pdf(self, name: str = "result") -> None:
+        self.doc.generate_pdf(name, clean_tex=True)
