@@ -35,9 +35,11 @@ class LatexLogger(Logger):
             return
         self.doc.append(end_text)
 
-    def enter_section(self, section_name: str, level: int) -> object:
-        section = self.doc.create(LatexLogger.LEVELS[level](section_name))
-        section.__enter__()
+    def enter_section(self, section_name: str, level: int, label: str = "") -> object:
+        section = self.doc.create(LatexLogger.LEVELS[level](NoEscape(section_name)))
+        entered_section = section.__enter__()
+        if label:
+            entered_section.append(NoEscape(rf"\label{{{label}}}"))
         return section
 
     def exit_section(self, section: object) -> None:
@@ -96,7 +98,11 @@ class LatexLogger(Logger):
         )
 
     def info(self, text: str, *values: object, first_of_row: bool = False) -> None:  # noqa: ARG002
-        self.doc.append(text % values)
+        self.doc.append(NoEscape(text % values))
+
+    def get_section_ref(self, label: str) -> str:
+        """Return a LaTeX reference to a labeled section."""
+        return NoEscape(rf"\ref{{{label}}}")
 
     def generate_pdf(self, name: str = "result") -> None:
         self.doc.generate_pdf(name, clean_tex=True)

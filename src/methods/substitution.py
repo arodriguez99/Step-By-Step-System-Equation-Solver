@@ -17,7 +17,9 @@ def substitution(
 
     top_section = logger.log_method_header("sustitución", variable, equation1, equation2)
 
-    subsection = logger.enter_section(f"Aislar {variable} en Ec{1 if start_one else 2}:", 2)
+    section1_ref_label = "sec_sub_1"
+    subsection = logger.enter_section(f"Aislar {variable} en Ec{1 if start_one else 2}:", 2, section1_ref_label)
+    section1_ref = logger.get_section_ref(section1_ref_label)
     equation1 = equation1.isolate_variable(variable)
     logger.log_result(equation1)
     logger.exit_section(subsection)
@@ -37,7 +39,7 @@ def substitution(
     logger.exit_section(subsection)
 
     subsection = logger.enter_section(
-        f"Sustituir {other_variable} en Ec{1 if start_one else 2} aislada en el paso 1.1:", 2
+        f"Sustituir {other_variable} en Ec{1 if start_one else 2} aislada en el paso {section1_ref}:", 2
     )
     equation1.substitute(other_variable, equation2.get_right())
     logger.log_result(equation1)

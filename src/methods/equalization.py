@@ -5,38 +5,51 @@ from src.logger.logger import Logger
 
 
 def equalization(equation1: Equation, equation2: Equation, variable: str, logger: Logger) -> None:
-    top_section = logger.log_method_header("igualación", variable, equation1, equation2)
-
     equation1 = deepcopy(equation1)
     equation2 = deepcopy(equation2)
 
-    logger.info("1. Aislar %s en Ec1:\n", variable)
+    top_section = logger.log_method_header("igualación", variable, equation1, equation2)
+    logger.label_section(top_section, "secequalization")
+
+    section1_ref_label = "sec_eq_1"
+    subsection = logger.enter_section(f"Aislar {variable} en Ec1:", 2, section1_ref_label)
+    section1_ref = logger.get_section_ref(section1_ref_label)
     equation1 = equation1.isolate_variable(variable)
-    logger.log_result(f"{variable} = {equation1.get_right()}")
+    logger.log_result(equation1)
     equation1_last_step = deepcopy(equation1)
+    logger.exit_section(subsection)
 
-    logger.info("2. Aislar %s en Ec2:\n", variable)
+    subsection = logger.enter_section(f"Aislar {variable} en Ec2:", 2)
     equation2 = equation2.isolate_variable(variable)
-    logger.log_result(f"{variable} = {equation2.get_right()}")
+    logger.log_result(equation2)
+    logger.exit_section(subsection)
 
-    logger.info("3. Igualar ambas ecuaciones:\n")
+    subsection = logger.enter_section("Igualar ambas ecuaciones:", 2)
     equation3 = Equation(equation1.get_right(), equation2.get_right(), logger)
-    logger.info("  Igualar ambas ecuaciones: %s\n\n", equation3)
+    logger.log_result(equation3)
+    logger.exit_section(subsection)
 
     other_variable = "y" if variable == "x" else "x"
-    logger.info("4. Aislar %s en esta nueva ecuación:\n", other_variable)
+    subsection = logger.enter_section(f"Aislar {other_variable} en esta nueva ecuación:", 2)
     equation3 = equation3.isolate_variable(other_variable)
     solution1 = deepcopy(equation3.get_right())
     logger.log_result(f"{other_variable} = {solution1}")
+    logger.exit_section(subsection)
 
-    logger.info("5. Sustituir %s en Ec1 aislada en el paso 1:\n", other_variable)
+    subsection = logger.enter_section(
+        f"Sustituir {other_variable} en Ec1 aislada en paso {section1_ref}:", 2
+    )
     equation1_last_step.substitute(other_variable, solution1)
-    logger.info("%s\n", equation1_last_step)
-    logger.info("  Simplificar %s: ", equation1_last_step)
+    logger.log_result(equation1_last_step)
+    logger.info("  Simplificar la equación (")
+    logger.show_math(equation1_last_step, end_text="")
+    logger.info("):\n")
     equation1_last_step.simplify()
-    logger.info("%s\n", equation1_last_step)
+    logger.log_result(equation1_last_step)
     solution2 = deepcopy(equation1_last_step.get_right())
-    logger.log_result(f"{variable} = {solution2}")
+    logger.exit_section(subsection)
 
+    subsection = logger.enter_section("Solución:", 2)
     logger.log_solution(variable, solution2, other_variable, solution1)
+    logger.exit_section(subsection)
     logger.exit_section(top_section)

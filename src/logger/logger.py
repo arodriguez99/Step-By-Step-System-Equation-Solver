@@ -17,7 +17,7 @@ class Logger:
         pass
 
     @abstractmethod
-    def enter_section(self, section_name: str, level: int) -> object | None:
+    def enter_section(self, section_name: str, level: int, label: str = "") -> object | None:
         pass
 
     @abstractmethod
@@ -52,6 +52,14 @@ class Logger:
         other_variable: str,
         solution2: object,
     ) -> None:
+        pass
+
+    @abstractmethod
+    def label_section(self, section: object, label: str) -> None:
+        pass
+
+    @abstractmethod
+    def get_section_ref(self, label: str) -> str:
         pass
 
     def generate_pdf(self) -> None:

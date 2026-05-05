@@ -41,7 +41,7 @@ class CmdLogger(Logger):
     ) -> None:
         self.logger.info("  %s = %s & %s = %s\n\n", variable, solution1, other_variable, solution2)
 
-    def enter_section(self, section_name: str, level: int) -> object | None:
+    def enter_section(self, section_name: str, level: int, label: str = "") -> object | None:  # noqa: ARG002
         self.info(" " * self.level[-1] + "\n%s\n", section_name)
         self.level.append(level)
         return None
@@ -75,3 +75,9 @@ class CmdLogger(Logger):
             self.logger.info(text_to_show, *values)
             return
         self.logger.info(text_to_show)
+
+    def label_section(self, section: object, label: str) -> None:
+        pass
+
+    def get_section_ref(self, label: str) -> str:  # noqa: ARG002
+        return ""
