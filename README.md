@@ -15,9 +15,9 @@ Perfect for:
 
 This project takes two linear equations (with variables `x` and `y`) and solves them using:
 
-- 🔁 **Substitution** (`sustitución`)
-- ⚖️ **Equalization** (`igualación`)
-- ➖ **Reduction / Elimination** (`reducción`)
+- 🔁 **Substitution**
+- ⚖️ **Equalization**
+- ➖ **Reduction / Elimination**
 
 For every method, it logs the process in a human-readable sequence of steps and shows the final solution pair.
 
@@ -123,7 +123,19 @@ This generates a PDF file named:
 
 ---
 
-## 🛠️ Makefile Commands
+## � Pre-built Examples
+
+The `/examples` folder contains **10 pre-built example cases**, each showcasing different equation systems and their solutions in both formats:
+
+- `examples/example01/` through `examples/example10/`
+  - `solution.pdf` — PDF report with step-by-step solving
+  - `solution.log` — Terminal output with detailed steps
+
+Browse these examples to see how different systems are solved using all three methods.
+
+---
+
+## �🛠️ Makefile Commands
 
 The project includes handy commands:
 
@@ -154,7 +166,7 @@ Without going deep into internals, the flow is:
 
 ---
 
-## 📁 Project Structure
+## 📁 Source Project Structure
 
 ```text
 src/
@@ -163,6 +175,10 @@ src/
 	methods/                # Substitution, equalization, reduction
 	logger/                 # Terminal and LaTeX loggers
 	utils/                  # Numeric evaluation helpers
+examples/
+	example01/ - example10/ # Pre-built example solutions (PDF + logs)
+LICENSE                    # MIT License
+README.md                  # This file
 ```
 
 ---
@@ -191,7 +207,8 @@ src/
 
 - Add support for systems with infinite solutions.
 - Add support for systems with no solution.
-- Add a big set of examples to showcase the tool capabilities.
+- Add support for fractions of the form 2x/6 or similar.
+- Add final step-by-step comprobation of the obtained solution.
 - Add English logs for both `cmd` and `pdf` outputs.
 - Add a full automated test suite (unit + integration).
 

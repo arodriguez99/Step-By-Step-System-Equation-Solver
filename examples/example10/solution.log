@@ -1,0 +1,132 @@
+
+### Método de sustitución sobre x ###
+Equación 1.) -15/4x + 2y = 7
+Equación 2.) -3/2x + 2y = x + 8
+
+Aislar x en Ec1:
+  Mover 2y a la derecha (cambiar signo): -15/4x = 7 - 2y
+  Simplificar lado derecho: -15/4x = -2y + 7
+  Dividir lado derecho entre -15/4: x = 8/15y - 28/15
+    x = 8/15y - 28/15
+
+Sustituir x en Ec2:
+  Sustituyendo x por (8/15y - 28/15) en el término -3/2x: -3/2·(8/15y - 28/15)
+    Multiplicar -3/2 por 8/15y: -4/5y
+    Multiplicar -3/2 por -28/15: 14/5
+    Resultado = -4/5y + 14/5
+  Sustituyendo x por (8/15y - 28/15) en el término x: 1·(8/15y - 28/15)
+    Multiplicar 1 por 8/15y: 8/15y
+    Multiplicar 1 por -28/15: -28/15
+    Resultado = 8/15y - 28/15
+    2y - 4/5y + 14/5 = 8 + 8/15y - 28/15
+
+Aislar y en Ec2:
+  Mover 14/5 a la derecha (cambiar signo): 2y - 4/5y = 8 + 8/15y - 28/15 - 14/5
+  Mover 8/15y a la izquierda (cambiar signo): 2y - 4/5y - 8/15y = 8 - 28/15 - 14/5
+  Simplificar lado izquierdo: 2/3y = 8 - 28/15 - 14/5
+  Simplificar lado derecho: 2/3y = 10/3
+  Dividir lado derecho entre 2/3: y = 5
+    y = 5
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (5) en el término 8/15y: 8/15·(5)
+    Multiplicar 8/15 por 5: 8/3
+    Resultado = 8/3
+    x = -28/15 + 8/3
+Simplificar lado derecho de x = -28/15 + 8/3:
+    x = 4/5
+
+Solución de la substitución:
+  x = 4/5 & y = 5
+
+
+### Método de igualación sobre x ###
+Equación 1.) -15/4x + 2y = 7
+Equación 2.) -3/2x + 2y = x + 8
+
+Aislar x en Ec1:
+  Mover 2y a la derecha (cambiar signo): -15/4x = 7 - 2y
+  Simplificar lado derecho: -15/4x = -2y + 7
+  Dividir lado derecho entre -15/4: x = 8/15y - 28/15
+    x = 8/15y - 28/15
+
+Aislar x en Ec2:
+  Mover 2y a la derecha (cambiar signo): -3/2x = x + 8 - 2y
+  Mover x a la izquierda (cambiar signo): -3/2x - x = 8 - 2y
+  Simplificar lado izquierdo: -5/2x = 8 - 2y
+  Simplificar lado derecho: -5/2x = -2y + 8
+  Dividir lado derecho entre -5/2: x = 4/5y - 16/5
+    x = 4/5y - 16/5
+
+Igualar ambas ecuaciones:
+    8/15y - 28/15 = 4/5y - 16/5
+
+Aislar y en esta nueva ecuación:
+  Mover -28/15 a la derecha (cambiar signo): 8/15y = 4/5y - 16/5 + 28/15
+  Mover 4/5y a la izquierda (cambiar signo): 8/15y - 4/5y = -16/5 + 28/15
+  Simplificar lado izquierdo: -4/15y = -16/5 + 28/15
+  Simplificar lado derecho: -4/15y = -4/3
+  Dividir lado derecho entre -4/15: y = 5
+    y = 5
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (5) en el término 8/15y: 8/15·(5)
+    Multiplicar 8/15 por 5: 8/3
+    Resultado = 8/3
+    x = -28/15 + 8/3
+  Simplificar la equación (x = -28/15 + 8/3):
+    x = 4/5
+
+Solución de la igualación:
+  x = 4/5 & y = 5
+
+
+### Método de reducción sobre x ###
+Equación 1.) -15/4x + 2y = 7
+Equación 2.) -3/2x + 2y = x + 8
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+  En equación 2:
+  Mover x a la izquierda (cambiar signo): -3/2x + 2y - x = 8
+    Equación 1: -15/4x + 2y = 7
+    Equación 2: -5/2x + 2y = 8
+
+Igualar los coeficientes de x:
+  Si alguno de los dos numeros no es entero (es una fracción):
+    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+
+      Multiplicador de Ec1: coeficiente de Ec2 = 5/2
+      Multiplicador de Ec2: coeficiente de Ec1 = 15/4
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    5/2·(-15/4x + 2y = 7) ⇒ -75/8x + 5y = 35/2
+  Equación 2:
+    15/4·(-5/2x + 2y = 8) ⇒ -75/8x + 15/2y = 30
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen el mismo signo -75/8x y -75/8x, se restarán las ecuaciones:
+    -75/8x + 5y + 75/8x - 15/2y = 35/2 - 30
+  Simplificar la nueva equación para eleminar la variable x:
+    -5/2y = 35/2 - 30
+
+Aislar y en esta nueva ecuación:
+  Simplificar lado derecho: -5/2y = -25/2
+  Dividir lado derecho entre -5/2: y = 5
+    y = 5
+
+Sustituir y en la Ec1 (-15/4x + 2y = 7):
+  Sustituyendo y por (5) en el término 2y: 2·(5)
+    Multiplicar 2 por 5: 10
+    Resultado = 10
+    -15/4x + 10 = 7
+
+Aislar x en Ec1:
+  Mover 10 a la derecha (cambiar signo): -15/4x = 7 - 10
+  Simplificar lado derecho: -15/4x = -3
+  Dividir lado derecho entre -15/4: x = 4/5
+    x = 4/5
+
+Solución de la reducción:
+  x = 4/5 & y = 5
+

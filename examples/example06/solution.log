@@ -1,0 +1,142 @@
+
+### Método de sustitución sobre x ###
+Equación 1.) -2x + y + 9/2 = 3x + 2
+Equación 2.) 2y - 8/3 = 4x - y + 1
+
+Aislar x en Ec1:
+  Mover y a la derecha (cambiar signo): -2x + 9/2 = 3x + 2 - y
+  Mover 9/2 a la derecha (cambiar signo): -2x = 3x + 2 - y - 9/2
+  Mover 3x a la izquierda (cambiar signo): -2x - 3x = 2 - y - 9/2
+  Simplificar lado izquierdo: -5x = 2 - y - 9/2
+  Simplificar lado derecho: -5x = -y - 5/2
+  Dividir lado derecho entre -5: x = 1/5y + 1/2
+    x = 1/5y + 1/2
+
+Sustituir x en Ec2:
+  Sustituyendo x por (1/5y + 1/2) en el término 4x: 4·(1/5y + 1/2)
+    Multiplicar 4 por 1/5y: 4/5y
+    Multiplicar 4 por 1/2: 2
+    Resultado = 4/5y + 2
+    2y - 8/3 = -y + 1 + 4/5y + 2
+
+Aislar y en Ec2:
+  Mover -8/3 a la derecha (cambiar signo): 2y = -y + 1 + 4/5y + 2 + 8/3
+  Mover -y a la izquierda (cambiar signo): 2y + y = 1 + 4/5y + 2 + 8/3
+  Mover 4/5y a la izquierda (cambiar signo): 2y + y - 4/5y = 1 + 2 + 8/3
+  Simplificar lado izquierdo: 11/5y = 1 + 2 + 8/3
+  Simplificar lado derecho: 11/5y = 17/3
+  Dividir lado derecho entre 11/5: y = 85/33
+    y = 85/33
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (85/33) en el término 1/5y: 1/5·(85/33)
+    Multiplicar 1/5 por 85/33: 17/33
+    Resultado = 17/33
+    x = 1/2 + 17/33
+Simplificar lado derecho de x = 1/2 + 17/33:
+    x = 67/66
+
+Solución de la substitución:
+  x = 67/66 & y = 85/33
+
+
+### Método de igualación sobre x ###
+Equación 1.) -2x + y + 9/2 = 3x + 2
+Equación 2.) 2y - 8/3 = 4x - y + 1
+
+Aislar x en Ec1:
+  Mover y a la derecha (cambiar signo): -2x + 9/2 = 3x + 2 - y
+  Mover 9/2 a la derecha (cambiar signo): -2x = 3x + 2 - y - 9/2
+  Mover 3x a la izquierda (cambiar signo): -2x - 3x = 2 - y - 9/2
+  Simplificar lado izquierdo: -5x = 2 - y - 9/2
+  Simplificar lado derecho: -5x = -y - 5/2
+  Dividir lado derecho entre -5: x = 1/5y + 1/2
+    x = 1/5y + 1/2
+
+Aislar x en Ec2:
+  Mover 2y a la derecha (cambiar signo): -8/3 = 4x - y + 1 - 2y
+  Mover -8/3 a la derecha (cambiar signo): 0 = 4x - y + 1 - 2y + 8/3
+  Mover 4x a la izquierda (cambiar signo): -4x = -y + 1 - 2y + 8/3
+  Simplificar lado derecho: -4x = -3y + 11/3
+  Dividir lado derecho entre -4: x = 3/4y - 11/12
+    x = 3/4y - 11/12
+
+Igualar ambas ecuaciones:
+    1/5y + 1/2 = 3/4y - 11/12
+
+Aislar y en esta nueva ecuación:
+  Mover 1/2 a la derecha (cambiar signo): 1/5y = 3/4y - 11/12 - 1/2
+  Mover 3/4y a la izquierda (cambiar signo): 1/5y - 3/4y = -11/12 - 1/2
+  Simplificar lado izquierdo: -11/20y = -11/12 - 1/2
+  Simplificar lado derecho: -11/20y = -17/12
+  Dividir lado derecho entre -11/20: y = 85/33
+    y = 85/33
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (85/33) en el término 1/5y: 1/5·(85/33)
+    Multiplicar 1/5 por 85/33: 17/33
+    Resultado = 17/33
+    x = 1/2 + 17/33
+  Simplificar la equación (x = 1/2 + 17/33):
+    x = 67/66
+
+Solución de la igualación:
+  x = 67/66 & y = 85/33
+
+
+### Método de reducción sobre x ###
+Equación 1.) -2x + y + 9/2 = 3x + 2
+Equación 2.) 2y - 8/3 = 4x - y + 1
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+  En equación 1:
+  Mover 3x a la izquierda (cambiar signo): -2x + y + 9/2 - 3x = 2
+  En equación 2:
+  Mover 4x a la izquierda (cambiar signo): 2y - 8/3 - 4x = -y + 1
+    Equación 1: -5x + y + 9/2 = 2
+    Equación 2: -4x + 2y - 8/3 = -y + 1
+
+Igualar los coeficientes de x:
+  Si los dos numeros son enteros (no fracciones):
+    El mínimo común múltiplo (m.c.m.) de 5 y 4 és 20 (ignorar el signo)
+    Calcular multiplicadores para cada ecuación (mcm/coeficiente):
+
+      Multiplicador de Ec1: m.c.m / coeficiente = 20 / 5 = 4
+      Multiplicador de Ec2: m.c.m / coeficiente = 20 / 4 = 5
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    4·(-5x + y + 9/2 = 2) ⇒ -20x + 4y + 18 = 8
+  Equación 2:
+    5·(-4x + 2y - 8/3 = -y + 1) ⇒ -20x + 10y - 40/3 = -5y + 5
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen el mismo signo -20x y -20x, se restarán las ecuaciones:
+    -20x + 4y + 18 + 20x - 10y + 40/3 = 8 + 5y - 5
+  Simplificar la nueva equación para eleminar la variable x:
+    -6y + 94/3 = 8 + 5y - 5
+
+Aislar y en esta nueva ecuación:
+  Mover 94/3 a la derecha (cambiar signo): -6y = 8 + 5y - 5 - 94/3
+  Mover 5y a la izquierda (cambiar signo): -6y - 5y = 8 - 5 - 94/3
+  Simplificar lado izquierdo: -11y = 8 - 5 - 94/3
+  Simplificar lado derecho: -11y = -85/3
+  Dividir lado derecho entre -11: y = 85/33
+    y = 85/33
+
+Sustituir y en la Ec1 (-5x + y + 9/2 = 2):
+  Sustituyendo y por (85/33) en el término y: 1·(85/33)
+    Multiplicar 1 por 85/33: 85/33
+    Resultado = 85/33
+    -5x + 9/2 + 85/33 = 2
+Simplificar la equación:    -5x + 467/66 = 2
+
+Aislar x en Ec1:
+  Mover 467/66 a la derecha (cambiar signo): -5x = 2 - 467/66
+  Simplificar lado derecho: -5x = -335/66
+  Dividir lado derecho entre -5: x = 67/66
+    x = 67/66
+
+Solución de la reducción:
+  x = 67/66 & y = 85/33
+

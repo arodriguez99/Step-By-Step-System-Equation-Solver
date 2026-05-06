@@ -1,0 +1,139 @@
+
+### Método de sustitución sobre x ###
+Equación 1.) -1/2x + y + 6 = 4y + 1
+Equación 2.) 2/5y - 1 = 5x - 3y + 8
+
+Aislar x en Ec1:
+  Mover y a la derecha (cambiar signo): -1/2x + 6 = 4y + 1 - y
+  Mover 6 a la derecha (cambiar signo): -1/2x = 4y + 1 - y - 6
+  Simplificar lado derecho: -1/2x = 3y - 5
+  Dividir lado derecho entre -1/2: x = -6y + 10
+    x = -6y + 10
+
+Sustituir x en Ec2:
+  Sustituyendo x por (-6y + 10) en el término 5x: 5·(-6y + 10)
+    Multiplicar 5 por -6y: -30y
+    Multiplicar 5 por 10: 50
+    Resultado = -30y + 50
+    2/5y - 1 = -3y + 8 - 30y + 50
+
+Aislar y en Ec2:
+  Mover -1 a la derecha (cambiar signo): 2/5y = -3y + 8 - 30y + 50 + 1
+  Mover -3y a la izquierda (cambiar signo): 2/5y + 3y = 8 - 30y + 50 + 1
+  Mover -30y a la izquierda (cambiar signo): 2/5y + 3y + 30y = 8 + 50 + 1
+  Simplificar lado izquierdo: 167/5y = 8 + 50 + 1
+  Simplificar lado derecho: 167/5y = 59
+  Dividir lado derecho entre 167/5: y = 295/167
+    y = 295/167
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (295/167) en el término -6y: -6·(295/167)
+    Multiplicar -6 por 295/167: -1770/167
+    Resultado = -1770/167
+    x = 10 - 1770/167
+Simplificar lado derecho de x = 10 - 1770/167:
+    x = -100/167
+
+Solución de la substitución:
+  x = -100/167 & y = 295/167
+
+
+### Método de igualación sobre x ###
+Equación 1.) -1/2x + y + 6 = 4y + 1
+Equación 2.) 2/5y - 1 = 5x - 3y + 8
+
+Aislar x en Ec1:
+  Mover y a la derecha (cambiar signo): -1/2x + 6 = 4y + 1 - y
+  Mover 6 a la derecha (cambiar signo): -1/2x = 4y + 1 - y - 6
+  Simplificar lado derecho: -1/2x = 3y - 5
+  Dividir lado derecho entre -1/2: x = -6y + 10
+    x = -6y + 10
+
+Aislar x en Ec2:
+  Mover 2/5y a la derecha (cambiar signo): -1 = 5x - 3y + 8 - 2/5y
+  Mover -1 a la derecha (cambiar signo): 0 = 5x - 3y + 8 - 2/5y + 1
+  Mover 5x a la izquierda (cambiar signo): -5x = -3y + 8 - 2/5y + 1
+  Simplificar lado derecho: -5x = -17/5y + 9
+  Dividir lado derecho entre -5: x = 17/25y - 9/5
+    x = 17/25y - 9/5
+
+Igualar ambas ecuaciones:
+    -6y + 10 = 17/25y - 9/5
+
+Aislar y en esta nueva ecuación:
+  Mover 10 a la derecha (cambiar signo): -6y = 17/25y - 9/5 - 10
+  Mover 17/25y a la izquierda (cambiar signo): -6y - 17/25y = -9/5 - 10
+  Simplificar lado izquierdo: -167/25y = -9/5 - 10
+  Simplificar lado derecho: -167/25y = -59/5
+  Dividir lado derecho entre -167/25: y = 295/167
+    y = 295/167
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (295/167) en el término -6y: -6·(295/167)
+    Multiplicar -6 por 295/167: -1770/167
+    Resultado = -1770/167
+    x = 10 - 1770/167
+  Simplificar la equación (x = 10 - 1770/167):
+    x = -100/167
+
+Solución de la igualación:
+  x = -100/167 & y = 295/167
+
+
+### Método de reducción sobre x ###
+Equación 1.) -1/2x + y + 6 = 4y + 1
+Equación 2.) 2/5y - 1 = 5x - 3y + 8
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+  En equación 2:
+  Mover 5x a la izquierda (cambiar signo): 2/5y - 1 - 5x = -3y + 8
+    Equación 1: -1/2x + y + 6 = 4y + 1
+    Equación 2: -5x + 2/5y - 1 = -3y + 8
+
+Igualar los coeficientes de x:
+  Si alguno de los dos numeros no es entero (es una fracción):
+    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+
+      Multiplicador de Ec1: coeficiente de Ec2 = 5
+      Multiplicador de Ec2: coeficiente de Ec1 = 1/2
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    5·(-1/2x + y + 6 = 4y + 1) ⇒ -5/2x + 5y + 30 = 20y + 5
+  Equación 2:
+    1/2·(-5x + 2/5y - 1 = -3y + 8) ⇒ -5/2x + 1/5y - 1/2 = -3/2y + 4
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen el mismo signo -5/2x y -5/2x, se restarán las ecuaciones:
+    -5/2x + 5y + 30 + 5/2x - 1/5y + 1/2 = 20y + 5 + 3/2y - 4
+  Simplificar la nueva equación para eleminar la variable x:
+    24/5y + 61/2 = 20y + 5 + 3/2y - 4
+
+Aislar y en esta nueva ecuación:
+  Mover 61/2 a la derecha (cambiar signo): 24/5y = 20y + 5 + 3/2y - 4 - 61/2
+  Mover 20y a la izquierda (cambiar signo): 24/5y - 20y = 5 + 3/2y - 4 - 61/2
+  Mover 3/2y a la izquierda (cambiar signo): 24/5y - 20y - 3/2y = 5 - 4 - 61/2
+  Simplificar lado izquierdo: -167/10y = 5 - 4 - 61/2
+  Simplificar lado derecho: -167/10y = -59/2
+  Dividir lado derecho entre -167/10: y = 295/167
+    y = 295/167
+
+Sustituir y en la Ec1 (-1/2x + y + 6 = 4y + 1):
+  Sustituyendo y por (295/167) en el término y: 1·(295/167)
+    Multiplicar 1 por 295/167: 295/167
+    Resultado = 295/167
+  Sustituyendo y por (295/167) en el término 4y: 4·(295/167)
+    Multiplicar 4 por 295/167: 1180/167
+    Resultado = 1180/167
+    -1/2x + 6 + 295/167 = 1 + 1180/167
+Simplificar la equación:    -1/2x + 1297/167 = 1 + 1180/167
+
+Aislar x en Ec1:
+  Mover 1297/167 a la derecha (cambiar signo): -1/2x = 1 + 1180/167 - 1297/167
+  Simplificar lado derecho: -1/2x = 50/167
+  Dividir lado derecho entre -1/2: x = -100/167
+    x = -100/167
+
+Solución de la reducción:
+  x = -100/167 & y = 295/167
+

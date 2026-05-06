@@ -1,0 +1,140 @@
+
+### Método de sustitución sobre x ###
+Equación 1.) -x + 4/3y + 3 = 2y + 7
+Equación 2.) -2/5x + 6y = 3x - y + 4
+
+Aislar x en Ec1:
+  Mover 4/3y a la derecha (cambiar signo): -x + 3 = 2y + 7 - 4/3y
+  Mover 3 a la derecha (cambiar signo): -x = 2y + 7 - 4/3y - 3
+  Simplificar lado derecho: -x = 2/3y + 4
+    -x = 2/3y + 4
+
+Sustituir x en Ec2:
+  Sustituyendo x por (2/3y + 4) en el término -2/5x: -2/5·(2/3y + 4)
+    Multiplicar -2/5 por 2/3y: -4/15y
+    Multiplicar -2/5 por 4: -8/5
+    Resultado = -4/15y - 8/5
+  Sustituyendo x por (2/3y + 4) en el término 3x: 3·(2/3y + 4)
+    Multiplicar 3 por 2/3y: 2y
+    Multiplicar 3 por 4: 12
+    Resultado = 2y + 12
+    6y - 4/15y - 8/5 = -y + 4 + 2y + 12
+
+Aislar y en Ec2:
+  Mover -8/5 a la derecha (cambiar signo): 6y - 4/15y = -y + 4 + 2y + 12 + 8/5
+  Mover -y a la izquierda (cambiar signo): 6y - 4/15y + y = 4 + 2y + 12 + 8/5
+  Mover 2y a la izquierda (cambiar signo): 6y - 4/15y + y - 2y = 4 + 12 + 8/5
+  Simplificar lado izquierdo: 71/15y = 4 + 12 + 8/5
+  Simplificar lado derecho: 71/15y = 88/5
+  Dividir lado derecho entre 71/15: y = 264/71
+    y = 264/71
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (264/71) en el término 2/3y: 2/3·(264/71)
+    Multiplicar 2/3 por 264/71: 176/71
+    Resultado = 176/71
+    -x = 4 + 176/71
+Simplificar lado derecho de -x = 4 + 176/71:
+    x = 460/71
+
+Solución de la substitución:
+  x = 460/71 & y = 264/71
+
+
+### Método de igualación sobre x ###
+Equación 1.) -x + 4/3y + 3 = 2y + 7
+Equación 2.) -2/5x + 6y = 3x - y + 4
+
+Aislar x en Ec1:
+  Mover 4/3y a la derecha (cambiar signo): -x + 3 = 2y + 7 - 4/3y
+  Mover 3 a la derecha (cambiar signo): -x = 2y + 7 - 4/3y - 3
+  Simplificar lado derecho: -x = 2/3y + 4
+    -x = 2/3y + 4
+
+Aislar x en Ec2:
+  Mover 6y a la derecha (cambiar signo): -2/5x = 3x - y + 4 - 6y
+  Mover 3x a la izquierda (cambiar signo): -2/5x - 3x = -y + 4 - 6y
+  Simplificar lado izquierdo: -17/5x = -y + 4 - 6y
+  Simplificar lado derecho: -17/5x = -7y + 4
+  Dividir lado derecho entre -17/5: x = 35/17y - 20/17
+    x = 35/17y - 20/17
+
+Igualar ambas ecuaciones:
+    2/3y + 4 = 35/17y - 20/17
+
+Aislar y en esta nueva ecuación:
+  Mover 4 a la derecha (cambiar signo): 2/3y = 35/17y - 20/17 - 4
+  Mover 35/17y a la izquierda (cambiar signo): 2/3y - 35/17y = -20/17 - 4
+  Simplificar lado izquierdo: -71/51y = -20/17 - 4
+  Simplificar lado derecho: -71/51y = -88/17
+  Dividir lado derecho entre -71/51: y = 264/71
+    y = 264/71
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (264/71) en el término 2/3y: 2/3·(264/71)
+    Multiplicar 2/3 por 264/71: 176/71
+    Resultado = 176/71
+    -x = 4 + 176/71
+  Simplificar la equación (-x = 4 + 176/71):
+    -x = 460/71
+
+Solución de la igualación:
+  x = 460/71 & y = 264/71
+
+
+### Método de reducción sobre x ###
+Equación 1.) -x + 4/3y + 3 = 2y + 7
+Equación 2.) -2/5x + 6y = 3x - y + 4
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+  En equación 2:
+  Mover 3x a la izquierda (cambiar signo): -2/5x + 6y - 3x = -y + 4
+    Equación 1: -x + 4/3y + 3 = 2y + 7
+    Equación 2: -17/5x + 6y = -y + 4
+
+Igualar los coeficientes de x:
+  Si alguno de los dos numeros no es entero (es una fracción):
+    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+
+      Multiplicador de Ec1: coeficiente de Ec2 = 17/5
+      Multiplicador de Ec2: coeficiente de Ec1 = 1
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    17/5·(-x + 4/3y + 3 = 2y + 7) ⇒ -17/5x + 68/15y + 51/5 = 34/5y + 119/5
+  Equación 2:
+    1·(-17/5x + 6y = -y + 4) ⇒ -17/5x + 6y = -y + 4
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen el mismo signo -17/5x y -17/5x, se restarán las ecuaciones:
+    -17/5x + 68/15y + 51/5 + 17/5x - 6y = 34/5y + 119/5 + y - 4
+  Simplificar la nueva equación para eleminar la variable x:
+    -22/15y + 51/5 = 34/5y + 119/5 + y - 4
+
+Aislar y en esta nueva ecuación:
+  Mover 51/5 a la derecha (cambiar signo): -22/15y = 34/5y + 119/5 + y - 4 - 51/5
+  Mover 34/5y a la izquierda (cambiar signo): -22/15y - 34/5y = 119/5 + y - 4 - 51/5
+  Mover y a la izquierda (cambiar signo): -22/15y - 34/5y - y = 119/5 - 4 - 51/5
+  Simplificar lado izquierdo: -139/15y = 119/5 - 4 - 51/5
+  Simplificar lado derecho: -139/15y = 48/5
+  Dividir lado derecho entre -139/15: y = -144/139
+    y = -144/139
+
+Sustituir y en la Ec1 (-x + 4/3y + 3 = 2y + 7):
+  Sustituyendo y por (-144/139) en el término 4/3y: 4/3·(-144/139)
+    Multiplicar 4/3 por -144/139: -192/139
+    Resultado = -192/139
+  Sustituyendo y por (-144/139) en el término 2y: 2·(-144/139)
+    Multiplicar 2 por -144/139: -288/139
+    Resultado = -288/139
+    -x + 3 - 192/139 = 7 - 288/139
+Simplificar la equación:    -x + 225/139 = 7 - 288/139
+
+Aislar x en Ec1:
+  Mover 225/139 a la derecha (cambiar signo): -x = 7 - 288/139 - 225/139
+  Simplificar lado derecho: -x = 460/139
+    x = 460/139
+
+Solución de la reducción:
+  x = 460/139 & y = -144/139
+

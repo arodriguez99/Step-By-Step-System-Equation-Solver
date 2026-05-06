@@ -1,0 +1,123 @@
+
+### Método de sustitución sobre x ###
+Equación 1.) 13/3x - 2y = 20
+Equación 2.) 11/7x - y = -1
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 13/3x = 20 + 2y
+  Simplificar lado derecho: 13/3x = 2y + 20
+  Dividir lado derecho entre 13/3: x = 6/13y + 60/13
+    x = 6/13y + 60/13
+
+Sustituir x en Ec2:
+  Sustituyendo x por (6/13y + 60/13) en el término 11/7x: 11/7·(6/13y + 60/13)
+    Multiplicar 11/7 por 6/13y: 66/91y
+    Multiplicar 11/7 por 60/13: 660/91
+    Resultado = 66/91y + 660/91
+    -y + 66/91y + 660/91 = -1
+
+Aislar y en Ec2:
+  Mover 660/91 a la derecha (cambiar signo): -y + 66/91y = -1 - 660/91
+  Simplificar lado izquierdo: -25/91y = -1 - 660/91
+  Simplificar lado derecho: -25/91y = -751/91
+  Dividir lado derecho entre -25/91: y = 751/25
+    y = 751/25
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (751/25) en el término 6/13y: 6/13·(751/25)
+    Multiplicar 6/13 por 751/25: 4506/325
+    Resultado = 4506/325
+    x = 60/13 + 4506/325
+Simplificar lado derecho de x = 60/13 + 4506/325:
+    x = 462/25
+
+Solución de la substitución:
+  x = 462/25 & y = 751/25
+
+
+### Método de igualación sobre x ###
+Equación 1.) 13/3x - 2y = 20
+Equación 2.) 11/7x - y = -1
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 13/3x = 20 + 2y
+  Simplificar lado derecho: 13/3x = 2y + 20
+  Dividir lado derecho entre 13/3: x = 6/13y + 60/13
+    x = 6/13y + 60/13
+
+Aislar x en Ec2:
+  Mover -y a la derecha (cambiar signo): 11/7x = -1 + y
+  Simplificar lado derecho: 11/7x = y - 1
+  Dividir lado derecho entre 11/7: x = 7/11y - 7/11
+    x = 7/11y - 7/11
+
+Igualar ambas ecuaciones:
+    6/13y + 60/13 = 7/11y - 7/11
+
+Aislar y en esta nueva ecuación:
+  Mover 60/13 a la derecha (cambiar signo): 6/13y = 7/11y - 7/11 - 60/13
+  Mover 7/11y a la izquierda (cambiar signo): 6/13y - 7/11y = -7/11 - 60/13
+  Simplificar lado izquierdo: -25/143y = -7/11 - 60/13
+  Simplificar lado derecho: -25/143y = -751/143
+  Dividir lado derecho entre -25/143: y = 751/25
+    y = 751/25
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (751/25) en el término 6/13y: 6/13·(751/25)
+    Multiplicar 6/13 por 751/25: 4506/325
+    Resultado = 4506/325
+    x = 60/13 + 4506/325
+  Simplificar la equación (x = 60/13 + 4506/325):
+    x = 462/25
+
+Solución de la igualación:
+  x = 462/25 & y = 751/25
+
+
+### Método de reducción sobre x ###
+Equación 1.) 13/3x - 2y = 20
+Equación 2.) 11/7x - y = -1
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+    Equación 1: 13/3x - 2y = 20
+    Equación 2: 11/7x - y = -1
+
+Igualar los coeficientes de x:
+  Si alguno de los dos numeros no es entero (es una fracción):
+    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+
+      Multiplicador de Ec1: coeficiente de Ec2 = 11/7
+      Multiplicador de Ec2: coeficiente de Ec1 = 13/3
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    11/7·(13/3x - 2y = 20) ⇒ 143/21x - 22/7y = 220/7
+  Equación 2:
+    13/3·(11/7x - y = -1) ⇒ 143/21x - 13/3y = -13/3
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen el mismo signo +143/21x y +143/21x, se restarán las ecuaciones:
+    143/21x - 22/7y - 143/21x + 13/3y = 220/7 + 13/3
+  Simplificar la nueva equación para eleminar la variable x:
+    25/21y = 220/7 + 13/3
+
+Aislar y en esta nueva ecuación:
+  Simplificar lado derecho: 25/21y = 751/21
+  Dividir lado derecho entre 25/21: y = 751/25
+    y = 751/25
+
+Sustituir y en la Ec1 (13/3x - 2y = 20):
+  Sustituyendo y por (751/25) en el término -2y: -2·(751/25)
+    Multiplicar -2 por 751/25: -1502/25
+    Resultado = -1502/25
+    13/3x - 1502/25 = 20
+
+Aislar x en Ec1:
+  Mover -1502/25 a la derecha (cambiar signo): 13/3x = 20 + 1502/25
+  Simplificar lado derecho: 13/3x = 2002/25
+  Dividir lado derecho entre 13/3: x = 462/25
+    x = 462/25
+
+Solución de la reducción:
+  x = 462/25 & y = 751/25
+

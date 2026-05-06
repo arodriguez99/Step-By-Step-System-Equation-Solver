@@ -1,0 +1,128 @@
+
+### Método de sustitución sobre x ###
+Equación 1.) 5/2x - 2y = 15
+Equación 2.) 2y + 5 = 2x + 8
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 5/2x = 15 + 2y
+  Simplificar lado derecho: 5/2x = 2y + 15
+  Dividir lado derecho entre 5/2: x = 4/5y + 6
+    x = 4/5y + 6
+
+Sustituir x en Ec2:
+  Sustituyendo x por (4/5y + 6) en el término 2x: 2·(4/5y + 6)
+    Multiplicar 2 por 4/5y: 8/5y
+    Multiplicar 2 por 6: 12
+    Resultado = 8/5y + 12
+    2y + 5 = 8 + 8/5y + 12
+
+Aislar y en Ec2:
+  Mover 5 a la derecha (cambiar signo): 2y = 8 + 8/5y + 12 - 5
+  Mover 8/5y a la izquierda (cambiar signo): 2y - 8/5y = 8 + 12 - 5
+  Simplificar lado izquierdo: 2/5y = 8 + 12 - 5
+  Simplificar lado derecho: 2/5y = 15
+  Dividir lado derecho entre 2/5: y = 75/2
+    y = 75/2
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (75/2) en el término 4/5y: 4/5·(75/2)
+    Multiplicar 4/5 por 75/2: 30
+    Resultado = 30
+    x = 6 + 30
+Simplificar lado derecho de x = 6 + 30:
+    x = 36
+
+Solución de la substitución:
+  x = 36 & y = 75/2
+
+
+### Método de igualación sobre x ###
+Equación 1.) 5/2x - 2y = 15
+Equación 2.) 2y + 5 = 2x + 8
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 5/2x = 15 + 2y
+  Simplificar lado derecho: 5/2x = 2y + 15
+  Dividir lado derecho entre 5/2: x = 4/5y + 6
+    x = 4/5y + 6
+
+Aislar x en Ec2:
+  Mover 2y a la derecha (cambiar signo): 5 = 2x + 8 - 2y
+  Mover 5 a la derecha (cambiar signo): 0 = 2x + 8 - 2y - 5
+  Mover 2x a la izquierda (cambiar signo): -2x = 8 - 2y - 5
+  Simplificar lado derecho: -2x = -2y + 3
+  Dividir lado derecho entre -2: x = y - 3/2
+    x = y - 3/2
+
+Igualar ambas ecuaciones:
+    4/5y + 6 = y - 3/2
+
+Aislar y en esta nueva ecuación:
+  Mover 6 a la derecha (cambiar signo): 4/5y = y - 3/2 - 6
+  Mover y a la izquierda (cambiar signo): 4/5y - y = -3/2 - 6
+  Simplificar lado izquierdo: -1/5y = -3/2 - 6
+  Simplificar lado derecho: -1/5y = -15/2
+  Dividir lado derecho entre -1/5: y = 75/2
+    y = 75/2
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (75/2) en el término 4/5y: 4/5·(75/2)
+    Multiplicar 4/5 por 75/2: 30
+    Resultado = 30
+    x = 6 + 30
+  Simplificar la equación (x = 6 + 30):
+    x = 36
+
+Solución de la igualación:
+  x = 36 & y = 75/2
+
+
+### Método de reducción sobre x ###
+Equación 1.) 5/2x - 2y = 15
+Equación 2.) 2y + 5 = 2x + 8
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+  En equación 2:
+  Mover 2x a la izquierda (cambiar signo): 2y + 5 - 2x = 8
+    Equación 1: 5/2x - 2y = 15
+    Equación 2: -2x + 2y + 5 = 8
+
+Igualar los coeficientes de x:
+  Si alguno de los dos numeros no es entero (es una fracción):
+    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+
+      Multiplicador de Ec1: coeficiente de Ec2 = 2
+      Multiplicador de Ec2: coeficiente de Ec1 = 5/2
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    2·(5/2x - 2y = 15) ⇒ 5x - 4y = 30
+  Equación 2:
+    5/2·(-2x + 2y + 5 = 8) ⇒ -5x + 5y + 25/2 = 20
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen signos diferentes +5x y -5x, se sumarán las ecuaciones:
+    5x - 4y - 5x + 5y + 25/2 = 30 + 20
+  Simplificar la nueva equación para eleminar la variable x:
+    y + 25/2 = 30 + 20
+
+Aislar y en esta nueva ecuación:
+  Mover 25/2 a la derecha (cambiar signo): y = 30 + 20 - 25/2
+  Simplificar lado derecho: y = 75/2
+    y = 75/2
+
+Sustituir y en la Ec1 (5/2x - 2y = 15):
+  Sustituyendo y por (75/2) en el término -2y: -2·(75/2)
+    Multiplicar -2 por 75/2: -75
+    Resultado = -75
+    5/2x - 75 = 15
+
+Aislar x en Ec1:
+  Mover -75 a la derecha (cambiar signo): 5/2x = 15 + 75
+  Simplificar lado derecho: 5/2x = 90
+  Dividir lado derecho entre 5/2: x = 36
+    x = 36
+
+Solución de la reducción:
+  x = 36 & y = 75/2
+
