@@ -19,19 +19,25 @@ def reduction(equation1: Equation, equation2: Equation, variable: str, logger: L
     subsection = logger.enter_section(
         f"Llevar la {variable} al mismo lado y simplificar las dos ecuaciones:", 2
     )
-    term_variable1, left1 = equation1.get_term_variable(variable)
-    term_variable2, left2 = equation2.get_term_variable(variable)
-    if term_variable1 is None or term_variable2 is None:
+    terms_variable1 = equation1.get_terms_variable(variable)
+    terms_variable2 = equation2.get_terms_variable(variable)
+    if not len(terms_variable1) or not len(terms_variable2):
         msg = f"Variable {variable} must exist in both equations"
         raise ValueError(msg)
-    if left1 != left2:
-        logger.info("En equación %s:\n", 2 if left1 else 1, first_of_row=True)
-        if left1:
-            equation2.send_left(term_variable2)
-        else:
-            equation1.send_left(term_variable1)
+    terms_variable1 = [term for term, left in terms_variable1 if not left]
+    terms_variable2 = [term for term, left in terms_variable2 if not left]
+    if terms_variable1:
+        logger.info("En equación 1:\n", first_of_row=True)
+    for term in terms_variable1:
+        equation1.send_left(term)
+    if terms_variable2:
+        logger.info("En equación 2:\n", first_of_row=True)
+    for term in terms_variable2:
+        equation2.send_left(term)
     equation1.simplify()
     equation2.simplify()
+    term_variable1 = equation1.get_terms_variable(variable)[0][0]
+    term_variable2 = equation2.get_terms_variable(variable)[0][0]
     logger.log_result([NoEscape("Equación 1: "), equation1])
     logger.log_result([NoEscape("Equación 2: "), equation2])
     equation1_last_step = deepcopy(equation1)

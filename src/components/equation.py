@@ -17,15 +17,10 @@ class Equation:
         left, right = Expression(left), Expression(right)
         return cls(left, right, logger)
 
-    # Assume simplified expressions
-    def get_term_variable(self, variable_name: str) -> tuple[Term | None, bool]:
-        for term in self.left:
-            if term.get_variable() == variable_name:
-                return term, True
-        for term in self.right:
-            if term.get_variable() == variable_name:
-                return term, False
-        return None, False
+    def get_terms_variable(self, variable_name: str) -> list[tuple[Term, bool]]:
+        terms = [(term, True) for term in self.left if term.get_variable() == variable_name]
+        terms.extend((term, False) for term in self.right if term.get_variable() == variable_name)
+        return terms
 
     def get_right(self) -> Expression:
         return self.right
