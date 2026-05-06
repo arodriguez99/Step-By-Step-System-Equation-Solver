@@ -33,7 +33,6 @@ class Equation:
     def get_left(self) -> Expression:
         return self.left
 
-    # Assume simplified expressions
     def isolate_variable(self, variable_name: str) -> "Equation":
         left_copy = deepcopy(self.left)
         right_copy = deepcopy(self.right)
@@ -45,11 +44,11 @@ class Equation:
                 self.send_left(term)
         simplified_left = self.left.simplify()
         if simplified_left:
-            self.logger.info("  Simplificar lado izquierdo: ")
+            self.logger.info("Simplificar lado izquierdo: ", first_of_row=True)
             self.logger.show_math(self)
         simplified_right = self.right.simplify()
         if simplified_right:
-            self.logger.info("  Simplificar lado derecho: ")
+            self.logger.info("Simplificar lado derecho: ", first_of_row=True)
             self.logger.show_math(self)
         if len(self.left) != 1:
             msg = f"Something wrong happened during isolation of {variable_name}"
@@ -60,7 +59,7 @@ class Equation:
         if coefficient not in [0, 1]:
             self.right.multiply_by_number("(1)/(" + str(coefficient) + ")", sign)
             self.left[0].delete_coefficient()
-            self.logger.info("  Dividir lado derecho entre ")
+            self.logger.info("Dividir lado derecho entre ", first_of_row=True)
             self.logger.show_math((sign if sign == "-" else "") + str(coefficient), end_text="")
             self.logger.info(": ")
             self.logger.show_math(self)
@@ -103,7 +102,6 @@ class Equation:
         return deepcopy(self)
 
     def __deepcopy__(self, memo: dict[int, object]) -> "Equation":
-        # Keep a shared logger instance across equation copies.
         left_copy = deepcopy(self.left, memo)
         right_copy = deepcopy(self.right, memo)
         copied = type(self)(left_copy, right_copy, self.logger)
