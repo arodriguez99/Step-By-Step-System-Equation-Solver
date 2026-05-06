@@ -59,12 +59,12 @@ class Expression:
             else:
                 variable2_term += term
         new_terms = []
-        if number_term.coefficient != 0:
-            new_terms.append(number_term)
         if variable1_term.coefficient != 0:
             new_terms.append(variable1_term)
         if variable2_term.coefficient != 0:
             new_terms.append(variable2_term)
+        if number_term.coefficient != 0:
+            new_terms.append(number_term)
         if self.terms == new_terms:
             return False
         self.terms = new_terms

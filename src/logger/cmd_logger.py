@@ -25,12 +25,17 @@ class CmdLogger(Logger):
         equation2: object,
     ) -> None:
         self.logger.info("\n### Método de %s sobre %s ###\n", method_name, variable)
-        self.logger.info("Ec1.) %s\n", equation1)
-        self.logger.info("Ec2.) %s\n", equation2)
+        self.logger.info("Equación 1.) %s\n", equation1)
+        self.logger.info("Equación 2.) %s\n", equation2)
         self.level = [0]
 
     def log_result(self, math_term: object) -> None:
-        math_term_to_show = " " * (self.level[-1] + 2) + str(math_term) + "\n"
+        math_term_str = str(
+            "".join(str(part) for part in math_term) if isinstance(math_term, list) else math_term
+        )
+        math_term_str = re.sub(r"\\cdot", "·", str(math_term_str))
+        math_term_str = re.sub(r"\\Rightarrow", " ⇒ ", str(math_term_str))
+        math_term_to_show = " " * (self.level[-1] + 2) + math_term_str + "\n"
         self.logger.info(math_term_to_show)
 
     def log_solution(
@@ -52,6 +57,7 @@ class CmdLogger(Logger):
 
     def enter_itemize(self) -> None:
         self.level.append(self.level[-1] + 2)
+        self.logger.info("\n")
 
     def exit_itemize(self) -> None:
         self.level.pop(-1)
@@ -68,6 +74,7 @@ class CmdLogger(Logger):
             "".join(str(part) for part in math_term) if isinstance(math_term, list) else math_term
         )
         math_term_str = re.sub(r"\\cdot", "·", str(math_term_str))
+        math_term_str = re.sub(r"\\Rightarrow", " ⇒ ", str(math_term_str))
         self.logger.info("%s%s", math_term_str, end_text)
 
     def add_item(self, text: str, *values: object) -> None:

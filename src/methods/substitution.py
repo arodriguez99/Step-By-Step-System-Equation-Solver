@@ -41,13 +41,13 @@ def substitution(
     logger.exit_section(subsection)
 
     subsection = logger.enter_section(
-        f"Sustituir {other_variable} en Ec{1 if start_one else 2}"
+        f"Sustituir {other_variable} en Ec{1 if start_one else 2} "
         f"aislada en el paso {section1_ref}:",
         2,
     )
     equation1.substitute(other_variable, equation2.get_right())
     logger.log_result(equation1)
-    logger.info("  Simplificar lado derecho de ")
+    logger.info("Simplificar lado derecho de ")
     logger.show_math(equation1, end_text="")
     logger.info(":\n")
     equation1.simplify()
@@ -55,7 +55,7 @@ def substitution(
     logger.log_result(str(variable) + " = " + str(solution1))
     logger.exit_section(subsection)
 
-    subsection = logger.enter_section("Solución:", 2)
+    subsection = logger.enter_section("Solución de la substitución:", 2)
     logger.log_solution(variable, solution1, other_variable, solution2)
     logger.exit_section(subsection)
     logger.exit_section(top_section)

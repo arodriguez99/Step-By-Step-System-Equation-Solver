@@ -49,7 +49,7 @@ def equalization(equation1: Equation, equation2: Equation, variable: str, logger
     solution2 = deepcopy(equation1_last_step.get_right())
     logger.exit_section(subsection)
 
-    subsection = logger.enter_section("Solución:", 2)
+    subsection = logger.enter_section("Solución de la igualación:", 2)
     logger.log_solution(variable, solution2, other_variable, solution1)
     logger.exit_section(subsection)
     logger.exit_section(top_section)

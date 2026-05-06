@@ -25,7 +25,7 @@ class LatexLogger(Logger):
         self.doc.preamble.append(Command("author", "Armando Rodriguez Ramos"))
         self.doc.preamble.append(Command("date", NoEscape(r"\today")))
         self.doc.append(NoEscape(r"\maketitle"))
-        self.itemizer_ctx, self.itemizer = None, None
+        self.itemizer_ctx, self.itemizer = [], []
 
     def show_math(self, math_term: object, end_text: str = "\n") -> None:
         self.doc.append(Math(data=deepcopy(math_term), inline=True))
@@ -46,21 +46,24 @@ class LatexLogger(Logger):
         cast("Any", section).__exit__(None, None, None)
 
     def enter_itemize(self) -> None:
-        self.itemizer_ctx = self.doc.create(Itemize())
-        self.itemizer = self.itemizer_ctx.__enter__()
+        itemizer_ctx = self.doc.create(Itemize())
+        self.itemizer_ctx.append(itemizer_ctx)
+        itemizer = itemizer_ctx.__enter__()
+        self.itemizer.append(itemizer)
 
     def add_item(self, text: str, *values: object) -> None:
-        if self.itemizer is None:
+        if not len(self.itemizer):
             msg = "Itemize section has not been started"
             raise RuntimeError(msg)
-        self.itemizer.add_item(text % values)
+        self.itemizer[-1].add_item(text % values)
 
     def exit_itemize(self) -> None:
-        if self.itemizer_ctx is None:
+        if not len(self.itemizer_ctx):
             msg = "Itemize section has not been started"
             raise RuntimeError(msg)
-        self.itemizer_ctx.__exit__(None, None, None)
-        self.itemizer_ctx, self.itemizer = None, None
+        self.itemizer_ctx[-1].__exit__(None, None, None)
+        self.itemizer_ctx.pop(-1)
+        self.itemizer.pop(-1)
 
     def log_method_header(
         self,

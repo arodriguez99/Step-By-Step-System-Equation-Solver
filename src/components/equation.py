@@ -92,9 +92,12 @@ class Equation:
         self.left.substitute(variable, deepcopy(expression), self.logger)
         self.right.substitute(variable, deepcopy(expression), self.logger)
 
-    def simplify(self) -> None:
-        self.left.simplify()
-        self.right.simplify()
+    def simplify(self) -> bool:
+        return self.left.simplify() or self.right.simplify()
+
+    def multiply_by_number(self, number: str, sign: str) -> None:
+        self.left.multiply_by_number(number, sign)
+        self.right.multiply_by_number(number, sign)
 
     def copy(self) -> "Equation":
         return deepcopy(self)

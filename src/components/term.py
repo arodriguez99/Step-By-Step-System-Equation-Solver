@@ -54,15 +54,18 @@ class Term:
         logger.show_math(self_str_with_var, end_text="")
         logger.info(": ")
         self_str = self.__str__(no_sign=self.get_sign() == "+", no_variable=True)
-        logger.show_math([self_str, NoEscape(r"\cdot"), "(", str(expression), ")"], end_text="\n")
+        logger.show_math([self_str, NoEscape(r"\cdot"), "(", str(expression), ")"], end_text="")
         expression_to_modify = deepcopy(expression)
         logger.enter_itemize()
         for term in expression_to_modify:
             old_term = deepcopy(term)
             term.multiply_by_number(str(self.coefficient), self.sign)
             term_str = term.__str__(no_sign=True) if term.get_sign() == "+" else str(term)
-            logger.add_item("Multiplicar %s por %s: %s", self_str, old_term, term_str)
-        logger.add_item("Resultado: %s", expression_to_modify)
+            old_term_str = (
+                old_term.__str__(no_sign=True) if old_term.get_sign() == "+" else str(old_term)
+            )
+            logger.add_item("Multiplicar %s por %s: %s", self_str, old_term_str, term_str)
+        logger.add_item("Resultado = %s", expression_to_modify)
         logger.exit_itemize()
         return expression_to_modify.terms
 
