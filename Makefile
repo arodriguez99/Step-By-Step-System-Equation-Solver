@@ -1,4 +1,4 @@
-.PHONY: format check type-check clean run all
+.PHONY: format check type-check clean run-cmd run-pdf all
 
 format:
 	ruff format .
@@ -14,7 +14,10 @@ clean:
 	find . -type f -name "*.pyc" -delete
 	rm -rf .ruff_cache
 
-run:
-	uv run -m src.main
+run-cmd:
+	uv run -m src.main --output cmd
+
+run-pdf:
+	uv run -m src.main --output pdf
 
 all: format check type-check clean

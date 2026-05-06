@@ -27,6 +27,7 @@ class CmdLogger(Logger):
         self.logger.info("\n### Método de %s sobre %s ###\n", method_name, variable)
         self.logger.info("Ec1.) %s\n", equation1)
         self.logger.info("Ec2.) %s\n", equation2)
+        self.level = [0]
 
     def log_result(self, math_term: object) -> None:
         math_term_to_show = " " * (self.level[-1] + 2) + str(math_term) + "\n"
