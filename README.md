@@ -210,7 +210,6 @@ README.md                  # This file
 - Add support for fractions of the form 2x/6 or similar.
 - Add final step-by-step comprobation of the obtained solution.
 - Add English logs for both `cmd` and `pdf` outputs.
-- Add a full automated test suite (unit + integration).
 
 ---
 

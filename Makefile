@@ -1,4 +1,4 @@
-.PHONY: format check type-check clean run-cmd run-pdf all
+.PHONY: format check type-check test clean run-cmd run-pdf all
 
 format:
 	ruff format .
@@ -8,6 +8,9 @@ check:
 
 type-check:
 	uvx ty check ./src/
+
+test:
+	uv run -m pytest tests/ -v
 
 clean:
 	find . -type d -name __pycache__ -exec rm -rf {} +
@@ -20,4 +23,4 @@ run-cmd:
 run-pdf:
 	uv run -m src.main --output pdf
 
-all: format check type-check clean
+all: format check type-check test clean

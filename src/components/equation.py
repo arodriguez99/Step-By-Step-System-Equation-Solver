@@ -51,7 +51,7 @@ class Equation:
         isolated_term = self.left[0]
         coefficient = isolated_term.get_coefficient()
         sign = isolated_term.get_sign()
-        if coefficient not in [0, 1]:
+        if coefficient != 0 and (coefficient != 1 or sign == "-"):
             self.right.multiply_by_number("(1)/(" + str(coefficient) + ")", sign)
             self.left[0].delete_coefficient()
             self.logger.info("Dividir lado derecho entre ", first_of_row=True)

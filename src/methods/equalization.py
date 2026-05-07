@@ -1,10 +1,14 @@
 from copy import deepcopy
+from fractions import Fraction
 
 from src.components.equation import Equation
 from src.logger.logger import Logger
+from src.utils.evaluation import eval_with_fractions
 
 
-def equalization(equation1: Equation, equation2: Equation, variable: str, logger: Logger) -> None:
+def equalization(
+    equation1: Equation, equation2: Equation, variable: str, logger: Logger
+) -> tuple[Fraction, Fraction]:
     equation1 = deepcopy(equation1)
     equation2 = deepcopy(equation2)
 
@@ -53,3 +57,9 @@ def equalization(equation1: Equation, equation2: Equation, variable: str, logger
     logger.log_solution(variable, solution2, other_variable, solution1)
     logger.exit_section(subsection)
     logger.exit_section(top_section)
+
+    variable_solution = eval_with_fractions(solution2)
+    other_variable_solution = eval_with_fractions(solution1)
+    if variable == "x":
+        return variable_solution, other_variable_solution
+    return other_variable_solution, variable_solution

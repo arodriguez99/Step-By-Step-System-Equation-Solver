@@ -1,16 +1,17 @@
-import logging
 import math
 from copy import deepcopy
+from fractions import Fraction
 
 from pylatex.utils import NoEscape
 
 from src.components.equation import Equation
 from src.logger.logger import Logger
+from src.utils.evaluation import eval_with_fractions
 
-logger = logging.getLogger(__name__)
 
-
-def reduction(equation1: Equation, equation2: Equation, variable: str, logger: Logger) -> None:  # noqa: PLR0915
+def reduction(  # noqa: PLR0915
+    equation1: Equation, equation2: Equation, variable: str, logger: Logger
+) -> tuple[Fraction, Fraction]:
     equation1 = deepcopy(equation1)
     equation2 = deepcopy(equation2)
 
@@ -173,3 +174,9 @@ def reduction(equation1: Equation, equation2: Equation, variable: str, logger: L
     logger.log_solution(variable, solution2, other_variable, solution1)
     logger.exit_section(subsection)
     logger.exit_section(top_section)
+
+    variable_solution = eval_with_fractions(solution2)
+    other_variable_solution = eval_with_fractions(solution1)
+    if variable == "x":
+        return variable_solution, other_variable_solution
+    return other_variable_solution, variable_solution

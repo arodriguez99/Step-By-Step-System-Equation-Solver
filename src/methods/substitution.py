@@ -1,19 +1,21 @@
 from copy import deepcopy
+from fractions import Fraction
 
 from src.components.equation import Equation
 from src.logger.logger import Logger
+from src.utils.evaluation import eval_with_fractions
 
 
 def substitution(
-    equation1: Equation,
-    equation2: Equation,
+    equation1_initial: Equation,
+    equation2_initial: Equation,
     variable: str,
     logger: Logger,
     *,
     start_one: bool = True,
-) -> None:
-    equation1 = equation1.copy() if start_one else equation2.copy()
-    equation2 = equation2.copy() if start_one else equation1.copy()
+) -> tuple[Fraction, Fraction]:
+    equation1 = equation1_initial.copy() if start_one else equation2_initial.copy()
+    equation2 = equation2_initial.copy() if start_one else equation1_initial.copy()
 
     top_section = logger.log_method_header("sustitución", variable, equation1, equation2)
 
@@ -59,3 +61,9 @@ def substitution(
     logger.log_solution(variable, solution1, other_variable, solution2)
     logger.exit_section(subsection)
     logger.exit_section(top_section)
+
+    variable_solution = eval_with_fractions(solution1)
+    other_variable_solution = eval_with_fractions(solution2)
+    if variable == "x":
+        return variable_solution, other_variable_solution
+    return other_variable_solution, variable_solution

@@ -12,19 +12,26 @@ if TYPE_CHECKING:
 
 
 class Term:
-    def __init__(self, term_str: str, *, positive: bool = True) -> None:
+    def __init__(self, positive_term_str: str, *, positive: bool = True) -> None:
         variable: str | None = None
         for index in [0, -1]:
-            if not term_str[index].isalpha():
+            if not positive_term_str[index].isalpha():
                 continue
-            variable = term_str[index]
-            coefficient = 1 if len(term_str) <= 1 else (term_str[:-1] if index else term_str[1:])
+            variable = positive_term_str[index]
+            coefficient = (
+                1
+                if len(positive_term_str) <= 1
+                else (positive_term_str[:-1] if index else positive_term_str[1:])
+            )
             break
         else:
-            coefficient = term_str
+            coefficient = positive_term_str
         self.variable = variable
         self.coefficient = eval_with_fractions(coefficient)
         self.sign = "+" if positive else "-"
+        if self.coefficient < 0:
+            msg = "Term coefficient must be non-negative"
+            raise ValueError(msg)
 
     def get_coefficient(self) -> Fraction:
         return self.coefficient
@@ -42,7 +49,11 @@ class Term:
         self.sign = "+" if self.sign == "-" else "-"
 
     def multiply_by_number(self, number: str, sign: str) -> None:
-        self.coefficient *= eval_with_fractions(number)
+        factor = eval_with_fractions(number)
+        if factor < 0:
+            msg = "Number to be multiplied must be non-negative"
+            raise ValueError(msg)
+        self.coefficient *= factor
         if sign == "-":
             self.flip_sign()
 
