@@ -1,30 +1,40 @@
 import logging
 import re
+from typing import TextIO
 
 from src.logger.logger import Logger
 
 
 class CmdLogger(Logger):
-    def __init__(self) -> None:
+    @staticmethod
+    def _normalize_latex_text(text: str) -> str:
+        normalized = re.sub(r"\\cdot", "·", text)
+        normalized = re.sub(r"\\Rightarrow", " ⇒ ", normalized)
+        normalized = re.sub(r"\\text", "", normalized)
+        normalized = re.sub(r"{", "", normalized)
+        normalized = re.sub(r"}", "", normalized)
+        normalized = re.sub(r"\\cmark", "✓", normalized)
+        return re.sub(r"\\xmark", "✗", normalized)
+
+    def __init__(self, stream: TextIO | None = None) -> None:
         super().__init__()
         root_logger = logging.getLogger()
         root_logger.setLevel(logging.INFO)
         root_logger.handlers.clear()
-        handler = logging.StreamHandler()
+        handler = logging.StreamHandler(stream)
         handler.setFormatter(logging.Formatter("%(message)s"))
         handler.terminator = ""
         root_logger.addHandler(handler)
         self.logger = logging.getLogger(__name__)
         self.level = [0]
 
-    def log_method_header(
+    def log_header(
         self,
-        method_name: str,
-        variable: str,
+        section_name: str,
         equation1: object,
         equation2: object,
     ) -> None:
-        self.logger.info("\n### Método de %s sobre %s ###\n", method_name, variable)
+        self.logger.info("%s\n", section_name)
         self.logger.info("Equación 1.) %s\n", equation1)
         self.logger.info("Equación 2.) %s\n", equation2)
         self.level = [0]
@@ -33,8 +43,7 @@ class CmdLogger(Logger):
         math_term_str = str(
             "".join(str(part) for part in math_term) if isinstance(math_term, list) else math_term
         )
-        math_term_str = re.sub(r"\\cdot", "·", str(math_term_str))
-        math_term_str = re.sub(r"\\Rightarrow", " ⇒ ", str(math_term_str))
+        math_term_str = CmdLogger._normalize_latex_text(str(math_term_str))
         math_term_to_show = " " * (self.level[-1] + 2) + math_term_str + "\n"
         self.logger.info(math_term_to_show)
 
@@ -73,8 +82,7 @@ class CmdLogger(Logger):
         math_term_str = (
             "".join(str(part) for part in math_term) if isinstance(math_term, list) else math_term
         )
-        math_term_str = re.sub(r"\\cdot", "·", str(math_term_str))
-        math_term_str = re.sub(r"\\Rightarrow", " ⇒ ", str(math_term_str))
+        math_term_str = CmdLogger._normalize_latex_text(str(math_term_str))
         self.logger.info("%s%s", math_term_str, end_text)
 
     def add_item(self, text: str, *values: object) -> None:

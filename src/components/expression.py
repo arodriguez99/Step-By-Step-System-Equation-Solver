@@ -70,7 +70,7 @@ class Expression:
         self.terms = new_terms
         return True
 
-    def substitute(self, variable: str, expression: "Expression", logger: Logger) -> None:
+    def substitute(self, variable: str, expression: "Expression", logger: Logger | None) -> None:
         copied_expression = deepcopy(self)
         for term in copied_expression:
             if term.get_variable() == variable:
@@ -102,3 +102,11 @@ class Expression:
 
     def __getitem__(self, index: int) -> Term:
         return self.terms[index]
+
+    def __eq__(self, other: object) -> bool:
+        if not isinstance(other, Expression):
+            return False
+        return self.terms == other.terms
+
+    def __hash__(self) -> int:
+        return hash(self.terms)

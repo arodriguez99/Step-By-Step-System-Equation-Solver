@@ -8,6 +8,9 @@ from src.logger.logger import Logger
 class NullLogger(Logger):
     """A no-op logger used in tests to suppress all output."""
 
+    def log_header(self, section_name, equation1, equation2):
+        return None
+
     def log_method_header(self, method_name, variable, equation1, equation2):
         return None
 
@@ -43,7 +46,6 @@ class NullLogger(Logger):
 
     def get_section_ref(self, label):
         return label
-
 
 @pytest.fixture
 def null_logger():

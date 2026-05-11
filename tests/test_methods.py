@@ -8,8 +8,8 @@ from src.components.equation import Equation
 from src.methods.equalization import equalization
 from src.methods.reduction import reduction
 from src.methods.substitution import substitution
+from src.methods.checker import check_solution
 from tests.conftest import NullLogger
-
 
 SYSTEMS = [
     ("2x+5y=5", "7y-36=3x", "x", Fraction(-5), Fraction(3)),
@@ -150,3 +150,56 @@ class TestAllMethodsConsistency:
         assert sub == expected
         assert eqz == expected
         assert red == expected
+
+
+class TestCheckSolution:
+    @pytest.fixture
+    def logger(self):
+        return NullLogger()
+
+    # ------------------------------------------------------------------
+    # Correctness: returns True for valid solutions
+    # ------------------------------------------------------------------
+
+    @pytest.mark.parametrize("eq1, eq2, var, x_sol, y_sol", SYSTEMS)
+    def test_returns_true_for_correct_solutions(self, logger, eq1, eq2, var, x_sol, y_sol):
+        eq1_obj, eq2_obj = make_system(eq1, eq2, logger)
+
+        result = check_solution(eq1_obj, eq2_obj, x_sol, y_sol, logger)
+
+        assert result is True
+
+    def test_returns_false_for_wrong_x_solution(self, logger):
+        eq1_obj, eq2_obj = make_system("x+y=10", "x-y=4", logger)
+
+        result = check_solution(eq1_obj, eq2_obj, Fraction(99), Fraction(3), logger)
+
+        assert result is False
+
+    def test_returns_false_for_wrong_y_solution(self, logger):
+        eq1_obj, eq2_obj = make_system("x+y=10", "x-y=4", logger)
+
+        result = check_solution(eq1_obj, eq2_obj, Fraction(7), Fraction(99), logger)
+
+        assert result is False
+
+    def test_returns_false_for_both_solutions_wrong(self, logger):
+        eq1_obj, eq2_obj = make_system("2x+3y=1", "x-y=3", logger)
+
+        result = check_solution(eq1_obj, eq2_obj, Fraction(0), Fraction(0), logger)
+
+        assert result is False
+
+    # ------------------------------------------------------------------
+    # Mutation safety: originals must not be modified
+    # ------------------------------------------------------------------
+
+    def test_does_not_mutate_original_equations(self, logger):
+        eq1_obj, eq2_obj = make_system("x+y=10", "x-y=4", logger)
+        eq1_before = str(eq1_obj)
+        eq2_before = str(eq2_obj)
+
+        check_solution(eq1_obj, eq2_obj, Fraction(7), Fraction(3), logger)
+
+        assert str(eq1_obj) == eq1_before
+        assert str(eq2_obj) == eq2_before

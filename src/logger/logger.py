@@ -3,10 +3,9 @@ from abc import abstractmethod
 
 class Logger:
     @abstractmethod
-    def log_method_header(
+    def log_header(
         self,
-        method_name: str,
-        variable: str,
+        section_name: str,
         equation1: object,
         equation2: object,
     ) -> object | None:

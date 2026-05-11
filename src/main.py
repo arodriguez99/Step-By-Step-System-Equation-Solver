@@ -3,6 +3,7 @@ import argparse
 from src.components.equation import Equation
 from src.logger.cmd_logger import CmdLogger
 from src.logger.latex_logger import LatexLogger
+from src.methods.checker import check_solution
 from src.methods.equalization import equalization
 from src.methods.reduction import reduction
 from src.methods.substitution import substitution
@@ -47,9 +48,15 @@ def main() -> None:
     equation1 = Equation.parse_equation(args.equation1, logger)
     equation2 = Equation.parse_equation(args.equation2, logger)
 
-    substitution(equation1, equation2, args.variable, logger, start_one=True)
-    equalization(equation1, equation2, args.variable, logger)
-    reduction(equation1, equation2, args.variable, logger)
+    sol1_sub, sol2_sub = substitution(equation1, equation2, args.variable, logger, start_one=True)
+    sol1_eq, sol2_eq = equalization(equation1, equation2, args.variable, logger)
+    sol1_red, sol2_red = reduction(equation1, equation2, args.variable, logger)
+
+    if (sol1_sub != sol1_eq != sol1_red) or (sol2_sub != sol2_eq != sol2_red):
+        msg = "The three methods should retrieve the same solution"
+        raise SystemError(msg)
+
+    check_solution(equation1, equation2, sol1_sub, sol2_sub, logger)
 
     if args.output == "pdf":
         logger.generate_pdf()

@@ -1,7 +1,7 @@
 from copy import deepcopy
 from typing import Any, cast
 
-from pylatex import Command, Document, Itemize, Math
+from pylatex import Command, Document, Itemize, Math, Package
 from pylatex.basic import MediumText
 from pylatex.section import Chapter, Section, Subsection, Subsubsection
 from pylatex.utils import NoEscape
@@ -21,6 +21,10 @@ class LatexLogger(Logger):
             "rmargin": "1.5in",
         }
         self.doc = Document(geometry_options=geometry_options)
+        self.doc.packages.append(Package("amssymb"))
+        self.doc.packages.append(Package("pifont"))
+        self.doc.preamble.append(NoEscape(r"\newcommand{\cmark}{\ding{51}}"))
+        self.doc.preamble.append(NoEscape(r"\newcommand{\xmark}{\ding{55}}"))
         self.doc.preamble.append(Command("title", "Sistemas de equaciones"))
         self.doc.preamble.append(Command("author", "Armando Rodriguez Ramos"))
         self.doc.preamble.append(Command("date", NoEscape(r"\today")))
@@ -65,19 +69,17 @@ class LatexLogger(Logger):
         self.itemizer_ctx.pop(-1)
         self.itemizer.pop(-1)
 
-    def log_method_header(
+    def log_header(
         self,
-        method_name: str,
-        variable: str,
+        section_name: str,
         equation1: object,
         equation2: object,
     ) -> object:
-        section_name = f"Método de {method_name} sobre {variable}"
-        section = self.enter_section(section_name, 1)
+        section = self.enter_section(section_name + "\n", 1)
         self.doc.append(MediumText("Equación 1: "))
         self.show_math(equation1)
         self.doc.append(MediumText("Equación 2: "))
-        self.show_math(equation2, end_text="")
+        self.show_math(equation2)
         return section
 
     def log_result(self, math_term: object) -> None:

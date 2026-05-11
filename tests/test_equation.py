@@ -127,7 +127,7 @@ class TestEquationSubstitute:
         """If x = 2, substituting in 3x+1=y should give 7=y."""
         eq = Equation.parse_equation("3x+1=y", logger)
         x_expr = Expression("2")
-        eq.substitute("x", x_expr)
+        eq.substitute("x", x_expr, logger)
         eq.simplify()
         # Left side should now be numeric only
         left_vars = [t.get_variable() for t in eq.get_left()]
@@ -137,7 +137,7 @@ class TestEquationSubstitute:
         """2x + 3y = 10, substitute x = (1)/(2)  → 1 + 3y = 10 → 3y = 9"""
         eq = Equation.parse_equation("2x+3y=10", logger)
         x_expr = Expression("(1)/(2)")
-        eq.substitute("x", x_expr)
+        eq.substitute("x", x_expr, logger)
         eq.simplify()
         left_vars = [t.get_variable() for t in eq.get_left()]
         assert "x" not in left_vars

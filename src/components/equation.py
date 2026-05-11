@@ -28,6 +28,11 @@ class Equation:
     def get_left(self) -> Expression:
         return self.left
 
+    def is_both_sides_equal(self) -> bool:
+        self.left.simplify()
+        self.right.simplify()
+        return self.left == self.right
+
     def isolate_variable(self, variable_name: str) -> "Equation":
         left_copy = deepcopy(self.left)
         right_copy = deepcopy(self.right)
@@ -82,9 +87,11 @@ class Equation:
         self.logger.info("a la %s (cambiar signo): ", direction_text)
         self.logger.show_math(self)
 
-    def substitute(self, variable: str, expression: Expression) -> None:
-        self.left.substitute(variable, deepcopy(expression), self.logger)
-        self.right.substitute(variable, deepcopy(expression), self.logger)
+    def substitute(
+        self, variable: str, expression: Expression, logger: Logger | None = None
+    ) -> None:
+        self.left.substitute(variable, deepcopy(expression), logger)
+        self.right.substitute(variable, deepcopy(expression), logger)
 
     def simplify(self) -> bool:
         return self.left.simplify() or self.right.simplify()

@@ -15,7 +15,8 @@ def reduction(  # noqa: PLR0915
     equation1 = deepcopy(equation1)
     equation2 = deepcopy(equation2)
 
-    top_section = logger.log_method_header("reducción", variable, equation1, equation2)
+    section_name = f"Método de reducción sobre {variable}"
+    top_section = logger.log_header(section_name, equation1, equation2)
 
     subsection = logger.enter_section(
         f"Llevar la {variable} al mismo lado y simplificar las dos ecuaciones:", 2
@@ -157,7 +158,7 @@ def reduction(  # noqa: PLR0915
     subsection = logger.enter_section(
         f"Sustituir {other_variable} en la Ec1 ({equation1_last_step}):", 2
     )
-    equation1_last_step.substitute(other_variable, solution1)
+    equation1_last_step.substitute(other_variable, solution1, logger)
     logger.log_result(equation1_last_step)
     if equation1_last_step.simplify():
         logger.info("Simplificar la equación:")

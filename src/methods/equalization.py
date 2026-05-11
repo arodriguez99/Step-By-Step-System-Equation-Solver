@@ -12,7 +12,8 @@ def equalization(
     equation1 = deepcopy(equation1)
     equation2 = deepcopy(equation2)
 
-    top_section = logger.log_method_header("igualación", variable, equation1, equation2)
+    section_name = f"Método de igualación sobre {variable}"
+    top_section = logger.log_header(section_name, equation1, equation2)
     logger.label_section(top_section, "secequalization")
 
     section1_ref_label = "sec_eq_1"
@@ -43,7 +44,7 @@ def equalization(
     subsection = logger.enter_section(
         f"Sustituir {other_variable} en Ec1 aislada en paso {section1_ref}:", 2
     )
-    equation1_last_step.substitute(other_variable, solution1)
+    equation1_last_step.substitute(other_variable, solution1, logger)
     logger.log_result(equation1_last_step)
     logger.info("  Simplificar la equación (")
     logger.show_math(equation1_last_step, end_text="")

@@ -17,7 +17,8 @@ def substitution(
     equation1 = equation1_initial.copy() if start_one else equation2_initial.copy()
     equation2 = equation2_initial.copy() if start_one else equation1_initial.copy()
 
-    top_section = logger.log_method_header("sustitución", variable, equation1, equation2)
+    section_name = f"Método de sustitución sobre {variable}"
+    top_section = logger.log_header(section_name, equation1, equation2)
 
     section1_ref_label = "sec_sub_1"
     subsection = logger.enter_section(
@@ -29,7 +30,7 @@ def substitution(
     logger.exit_section(subsection)
 
     subsection = logger.enter_section(f"Sustituir {variable} en Ec{1 if not start_one else 2}:", 2)
-    equation2.substitute(variable, equation1.get_right())
+    equation2.substitute(variable, equation1.get_right(), logger)
     logger.log_result(equation2)
     logger.exit_section(subsection)
 
@@ -47,7 +48,7 @@ def substitution(
         f"aislada en el paso {section1_ref}:",
         2,
     )
-    equation1.substitute(other_variable, equation2.get_right())
+    equation1.substitute(other_variable, equation2.get_right(), logger)
     logger.log_result(equation1)
     logger.info("Simplificar lado derecho de ")
     logger.show_math(equation1, end_text="")

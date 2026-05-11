@@ -57,17 +57,22 @@ class Term:
         if sign == "-":
             self.flip_sign()
 
-    def substitute_by_expression(self, expression: "Expression", logger: Logger) -> list["Term"]:
-        logger.info("Sustituyendo %s por (", self.variable, first_of_row=True)
-        logger.show_math(expression, end_text="")
-        logger.info(") en el término ")
+    def substitute_by_expression(
+        self, expression: "Expression", logger: Logger | None
+    ) -> list["Term"]:
         self_str_with_var = self.__str__(no_sign=self.get_sign() == "+")
-        logger.show_math(self_str_with_var, end_text="")
-        logger.info(": ")
         self_str = self.__str__(no_sign=self.get_sign() == "+", no_variable=True)
-        logger.show_math([self_str, NoEscape(r"\cdot"), "(", str(expression), ")"], end_text="")
         expression_to_modify = deepcopy(expression)
-        logger.enter_itemize()
+        if logger is not None:
+            logger.info("Sustituyendo %s por (", self.variable, first_of_row=True)
+            logger.show_math(expression, end_text="")
+            logger.info(") en el término ")
+            logger.show_math(self_str_with_var, end_text="")
+            logger.info(": ")
+            logger.show_math(
+                [self_str, NoEscape(r"\cdot"), "(", str(expression), ")"], end_text=""
+            )
+            logger.enter_itemize()
         for term in expression_to_modify:
             old_term = deepcopy(term)
             term.multiply_by_number(str(self.coefficient), self.sign)
@@ -75,9 +80,11 @@ class Term:
             old_term_str = (
                 old_term.__str__(no_sign=True) if old_term.get_sign() == "+" else str(old_term)
             )
-            logger.add_item("Multiplicar %s por %s: %s", self_str, old_term_str, term_str)
-        logger.add_item("Resultado = %s", expression_to_modify)
-        logger.exit_itemize()
+            if logger is not None:
+                logger.add_item("Multiplicar %s por %s: %s", self_str, old_term_str, term_str)
+        if logger is not None:
+            logger.add_item("Resultado = %s", expression_to_modify)
+            logger.exit_itemize()
         return expression_to_modify.terms
 
     def delete_coefficient(self) -> None:
