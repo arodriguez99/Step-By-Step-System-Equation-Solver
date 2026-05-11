@@ -1,0 +1,51 @@
+Método de reducción sobre x
+Equación 1.) 2x + 5y = 5
+Equación 2.) 7y - 36 = 3x
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+  En equación 2:
+  Mover 3x a la izquierda (cambiar signo): 7y - 36 - 3x = 0
+    Equación 1: 2x + 5y = 5
+    Equación 2: -3x + 7y - 36 = 0
+
+Igualar los coeficientes de x:
+  Si los dos numeros son enteros (no fracciones):
+    El mínimo común múltiplo (m.c.m.) de 2 y 3 és 6 (ignorar el signo)
+    Calcular multiplicadores para cada ecuación (mcm/coeficiente):
+
+      Multiplicador de Ec1: m.c.m / coeficiente = 6 / 2 = 3
+      Multiplicador de Ec2: m.c.m / coeficiente = 6 / 3 = 2
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    3·(2x + 5y = 5) ⇒ 6x + 15y = 15
+  Equación 2:
+    2·(-3x + 7y - 36 = 0) ⇒ -6x + 14y - 72 = 0
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen signos diferentes +6x y -6x, se sumarán las ecuaciones:
+    6x + 15y - 6x + 14y - 72 = 15
+  Simplificar la nueva equación para eleminar la variable x:
+    29y - 72 = 15
+
+Aislar y en esta nueva ecuación:
+  Mover -72 a la derecha (cambiar signo): 29y = 15 + 72
+  Simplificar lado derecho: 29y = 87
+  Dividir lado derecho entre 29: y = 3
+    y = 3
+
+Sustituir y en la Ec1 (2x + 5y = 5):
+  Sustituyendo y por (3) en el término 5y: 5·(3)
+    Multiplicar 5 por 3: 15
+    Resultado = 15
+    2x + 15 = 5
+
+Aislar x en Ec1:
+  Mover 15 a la derecha (cambiar signo): 2x = 5 - 15
+  Simplificar lado derecho: 2x = -10
+  Dividir lado derecho entre 2: x = -5
+    x = -5
+
+Solución de la reducción:
+  x = -5 & y = 3
+

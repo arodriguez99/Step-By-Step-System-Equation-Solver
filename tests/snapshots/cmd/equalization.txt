@@ -1,0 +1,39 @@
+Método de igualación sobre x
+Equación 1.) 2x + 5y = 5
+Equación 2.) 7y - 36 = 3x
+
+Aislar x en Ec1:
+  Mover 5y a la derecha (cambiar signo): 2x = 5 - 5y
+  Simplificar lado derecho: 2x = -5y + 5
+  Dividir lado derecho entre 2: x = -5/2y + 5/2
+    x = -5/2y + 5/2
+
+Aislar x en Ec2:
+  Mover 7y a la derecha (cambiar signo): -36 = 3x - 7y
+  Mover -36 a la derecha (cambiar signo): 0 = 3x - 7y + 36
+  Mover 3x a la izquierda (cambiar signo): -3x = -7y + 36
+  Dividir lado derecho entre -3: x = 7/3y - 12
+    x = 7/3y - 12
+
+Igualar ambas ecuaciones:
+    -5/2y + 5/2 = 7/3y - 12
+
+Aislar y en esta nueva ecuación:
+  Mover 5/2 a la derecha (cambiar signo): -5/2y = 7/3y - 12 - 5/2
+  Mover 7/3y a la izquierda (cambiar signo): -5/2y - 7/3y = -12 - 5/2
+  Simplificar lado izquierdo: -29/6y = -12 - 5/2
+  Simplificar lado derecho: -29/6y = -29/2
+  Dividir lado derecho entre -29/6: y = 3
+    y = 3
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (3) en el término -5/2y: -5/2·(3)
+    Multiplicar -5/2 por 3: -15/2
+    Resultado = -15/2
+    x = 5/2 - 15/2
+  Simplificar la equación (x = 5/2 - 15/2):
+    x = -5
+
+Solución de la igualación:
+  x = -5 & y = 3
+

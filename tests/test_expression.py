@@ -1,164 +1,162 @@
-"""Tests for src/components/expression.py – Expression class."""
+"""Tests for src/components/expression.py - Expression class."""
 
-import pytest
 from fractions import Fraction
 
 from src.components.expression import Expression
 from src.components.term import Term
+from tests.checks import ensure
+
+ZERO = 0
+ONE = 1
+TWO = 2
+THREE = 3
 
 
 class TestExpressionConstruction:
-    def test_single_positive_term(self):
-        e = Expression("3x")
-        assert str(e) == "3x"
+    def test_single_positive_term(self) -> None:
+        expression = Expression("3x")
+        ensure(str(expression) == "3x")
 
-    def test_two_positive_terms(self):
-        e = Expression("2x+3")
-        assert len(e) == 2
+    def test_two_positive_terms(self) -> None:
+        expression = Expression("2x+3")
+        ensure(len(expression) == TWO)
 
-    def test_subtraction(self):
-        e = Expression("5x-2")
-        assert len(e) == 2
-        terms = list(e)
-        # variable term first, then numeric
-        assert any(t.get_variable() == "x" for t in terms)
-        assert any(t.get_variable() is None for t in terms)
-        num_term = next(t for t in terms if t.get_variable() is None)
-        assert num_term.get_sign() == "-"
+    def test_subtraction(self) -> None:
+        expression = Expression("5x-2")
+        ensure(len(expression) == TWO)
+        terms = list(expression)
+        ensure(any(term.get_variable() == "x" for term in terms))
+        ensure(any(term.get_variable() is None for term in terms))
+        numeric_term = next(term for term in terms if term.get_variable() is None)
+        ensure(numeric_term.get_sign() == "-")
 
-    def test_empty_expression(self):
-        e = Expression("")
-        assert len(e) == 0
-        assert str(e) == "0"
+    def test_empty_expression(self) -> None:
+        expression = Expression("")
+        ensure(len(expression) == ZERO)
+        ensure(str(expression) == "0")
 
-    def test_two_variable_expression(self):
-        e = Expression("2x+3y")
-        assert len(e) == 2
+    def test_two_variable_expression(self) -> None:
+        expression = Expression("2x+3y")
+        ensure(len(expression) == TWO)
 
-    def test_simplification_on_construction(self):
-        """Like terms must be combined automatically."""
-        e = Expression("3x+2x")
-        assert len(e) == 1
-        assert e[0].get_coefficient() == Fraction(5)
+    def test_simplification_on_construction(self) -> None:
+        expression = Expression("3x+2x")
+        ensure(len(expression) == ONE)
+        ensure(expression[0].get_coefficient() == Fraction(5))
 
-    def test_zero_coefficient_terms_dropped(self):
-        e = Expression("3x-3x")
-        assert len(e) == 0
-        assert str(e) == "0"
+    def test_zero_coefficient_terms_dropped(self) -> None:
+        expression = Expression("3x-3x")
+        ensure(len(expression) == ZERO)
+        ensure(str(expression) == "0")
 
-    def test_all_three_kinds(self):
-        e = Expression("2x+3y+5")
-        assert len(e) == 3
+    def test_all_three_kinds(self) -> None:
+        expression = Expression("2x+3y+5")
+        ensure(len(expression) == THREE)
 
 
 class TestExpressionStringRepresentation:
-    def test_single_term_no_leading_sign(self):
-        e = Expression("4x")
-        assert str(e) == "4x"
+    def test_single_term_no_leading_sign(self) -> None:
+        expression = Expression("4x")
+        ensure(str(expression) == "4x")
 
-    def test_two_terms_space_around_operator(self):
-        e = Expression("2x+3")
-        s = str(e)
-        assert "2x" in s
-        assert "3" in s
+    def test_two_terms_space_around_operator(self) -> None:
+        expression = Expression("2x+3")
+        output = str(expression)
+        ensure("2x" in output)
+        ensure("3" in output)
 
-    def test_negative_second_term(self):
-        e = Expression("2x-3")
-        s = str(e)
-        assert "-" in s
+    def test_negative_second_term(self) -> None:
+        expression = Expression("2x-3")
+        ensure("-" in str(expression))
 
-    def test_zero_expression(self):
-        assert str(Expression("")) == "0"
+    def test_zero_expression(self) -> None:
+        ensure(str(Expression("")) == "0")
 
 
 class TestExpressionSimplify:
-    def test_simplify_combines_like_terms(self):
-        e = Expression("4x+2x")
-        changed = e.simplify()
-        # After construction simplify runs; calling again should return False (already simplified)
-        assert not changed
+    def test_simplify_combines_like_terms(self) -> None:
+        expression = Expression("4x+2x")
+        changed = expression.simplify()
+        ensure(not changed)
 
-    def test_simplify_returns_true_when_changed(self):
-        e = Expression("4x")
-        # Manually add a duplicate term to force a change
-        e.append_term(Term("2x"))
-        changed = e.simplify()
-        assert changed
-        assert e[0].get_coefficient() == Fraction(6)
+    def test_simplify_returns_true_when_changed(self) -> None:
+        expression = Expression("4x")
+        expression.append_term(Term("2x"))
+        changed = expression.simplify()
+        ensure(changed)
+        ensure(expression[0].get_coefficient() == Fraction(6))
 
 
 class TestExpressionMutations:
-    def test_append_term(self):
-        e = Expression("2x")
-        e.append_term(Term("5"))
-        assert len(e) == 2
+    def test_append_term(self) -> None:
+        expression = Expression("2x")
+        expression.append_term(Term("5"))
+        ensure(len(expression) == TWO)
 
-    def test_remove_term(self):
-        e = Expression("2x+3")
-        term_to_remove = e[1]
-        e.remove_term(term_to_remove)
-        assert len(e) == 1
+    def test_remove_term(self) -> None:
+        expression = Expression("2x+3")
+        term_to_remove = expression[1]
+        expression.remove_term(term_to_remove)
+        ensure(len(expression) == ONE)
 
-    def test_add_terms(self):
-        e = Expression("2x")
-        e.add_terms([Term("3"), Term("4")])
-        assert len(e) == 3
+    def test_add_terms(self) -> None:
+        expression = Expression("2x")
+        expression.add_terms([Term("3"), Term("4")])
+        ensure(len(expression) == THREE)
 
-    def test_multiply_by_positive_number(self):
-        e = Expression("2x+4")
-        e.multiply_by_number("3", "+")
-        assert e[0].get_coefficient() == Fraction(6)
-        assert e[1].get_coefficient() == Fraction(12)
+    def test_multiply_by_positive_number(self) -> None:
+        expression = Expression("2x+4")
+        expression.multiply_by_number("3", "+")
+        ensure(expression[0].get_coefficient() == Fraction(6))
+        ensure(expression[1].get_coefficient() == Fraction(12))
 
-    def test_multiply_by_negative_number_flips_signs(self):
-        e = Expression("2x")
-        e.multiply_by_number("3", "-")
-        assert e[0].get_sign() == "-"
+    def test_multiply_by_negative_number_flips_signs(self) -> None:
+        expression = Expression("2x")
+        expression.multiply_by_number("3", "-")
+        ensure(expression[0].get_sign() == "-")
 
 
 class TestExpressionFromList:
-    def test_from_list_creates_expression(self):
+    def test_from_list_creates_expression(self) -> None:
         terms = [Term("2x"), Term("3")]
-        e = Expression.from_list(terms)
-        assert len(e) == 2
+        expression = Expression.from_list(terms)
+        ensure(len(expression) == TWO)
 
-    def test_from_list_empty(self):
-        e = Expression.from_list([])
-        assert str(e) == "0"
+    def test_from_list_empty(self) -> None:
+        expression = Expression.from_list([])
+        ensure(str(expression) == "0")
 
 
 class TestExpressionAddition:
-    def test_add_two_expressions(self):
-        e1 = Expression("2x")
-        e2 = Expression("3y")
-        result = e1 + e2
-        assert len(result) == 2
+    def test_add_two_expressions(self) -> None:
+        expression1 = Expression("2x")
+        expression2 = Expression("3y")
+        result = expression1 + expression2
+        ensure(len(result) == TWO)
 
-    def test_add_same_variable_expressions(self):
-        e1 = Expression("2x")
-        e2 = Expression("3x")
-        result = e1 + e2
-        # from_list doesn't simplify automatically
-        assert len(result) == 2
+    def test_add_same_variable_expressions(self) -> None:
+        expression1 = Expression("2x")
+        expression2 = Expression("3x")
+        result = expression1 + expression2
+        ensure(len(result) == TWO)
 
 
 class TestExpressionIteration:
-    def test_iterate_terms(self):
-        e = Expression("2x+3y+5")
-        variables = [t.get_variable() for t in e]
-        assert "x" in variables
-        assert "y" in variables
-        assert None in variables
+    def test_iterate_terms(self) -> None:
+        expression = Expression("2x+3y+5")
+        variables = [term.get_variable() for term in expression]
+        ensure("x" in variables)
+        ensure("y" in variables)
+        ensure(None in variables)
 
-    def test_getitem(self):
-        e = Expression("3x+5")
-        assert isinstance(e[0], Term)
+    def test_getitem(self) -> None:
+        expression = Expression("3x+5")
+        ensure(isinstance(expression[0], Term))
 
 
 class TestExpressionCopy:
-    def test_copy_is_independent(self):
-        e = Expression("2x+3")
-        e2 = e.copy()
-        e2.multiply_by_number("2", "+")
-        # Original must be unchanged
-        assert e[0].get_coefficient() == Fraction(2)
+    def test_copy_is_independent(self) -> None:
+        expression = Expression("2x+3")
+        copied_expression = expression.copy()
+        copied_expression.multiply_by_number("2", "+")
+        ensure(expression[0].get_coefficient() == Fraction(2))

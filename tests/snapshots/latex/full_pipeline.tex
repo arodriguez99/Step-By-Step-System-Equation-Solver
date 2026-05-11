@@ -1,0 +1,532 @@
+\documentclass{article}%
+\usepackage[T1]{fontenc}%
+\usepackage[utf8]{inputenc}%
+\usepackage{lmodern}%
+\usepackage{textcomp}%
+\usepackage{lastpage}%
+\usepackage{geometry}%
+\geometry{tmargin=1in,bmargin=1in,lmargin=1.5in,rmargin=1.5in}%
+\usepackage{amssymb}%
+\usepackage{pifont}%
+\usepackage{amsmath}%
+%
+\newcommand{\cmark}{\ding{51}}%
+\newcommand{\xmark}{\ding{55}}%
+\title{Sistemas de equaciones}%
+\author{Armando Rodriguez Ramos}%
+\date{\today}%
+%
+\begin{document}%
+\normalsize%
+\maketitle%
+\section{Método de sustitución sobre x
+}%
+\label{sec:Mtododesustitucinsobrex}%
+\begin{large}%
+Equación 1: %
+\end{large}%
+$2x + 5y = 5$%
+\newline%
+%
+\begin{large}%
+Equación 2: %
+\end{large}%
+$7y {-} 36 = 3x$%
+\newline%
+%
+\subsection{Aislar x en Ec1:}%
+\label{subsec:AislarxenEc1}%
+\label{sec_sub_1}%
+Mover %
+$5y$%
+\ %
+a la derecha (cambiar signo): %
+$2x = 5 {-} 5y$%
+\newline%
+%
+Simplificar lado derecho: %
+$2x = {-}5y + 5$%
+\newline%
+%
+Dividir lado derecho entre %
+$2$%
+%
+: %
+$x = {-}5/2y + 5/2$%
+\newline%
+%
+\[%
+x = {-}5/2y + 5/2%
+\]
+
+%
+\subsection{Sustituir x en Ec2:}%
+\label{subsec:SustituirxenEc2}%
+Sustituyendo x por (%
+${-}5/2y + 5/2$%
+%
+) en el término %
+$3x$%
+%
+: %
+$3 \cdot ( {-}5/2y + 5/2 )$%
+%
+\begin{itemize}%
+\item%
+Multiplicar 3 por {-}5/2y: {-}15/2y%
+\item%
+Multiplicar 3 por 5/2: 15/2%
+\item%
+Resultado = {-}15/2y + 15/2%
+\end{itemize}%
+\[%
+7y {-} 36 = {-}15/2y + 15/2%
+\]
+
+%
+\subsection{Aislar y en Ec2:}%
+\label{subsec:AislaryenEc2}%
+Mover %
+${-}36$%
+\ %
+a la derecha (cambiar signo): %
+$7y = {-}15/2y + 15/2 + 36$%
+\newline%
+%
+Mover %
+${-}15/2y$%
+\ %
+a la izquierda (cambiar signo): %
+$7y + 15/2y = 15/2 + 36$%
+\newline%
+%
+Simplificar lado izquierdo: %
+$29/2y = 15/2 + 36$%
+\newline%
+%
+Simplificar lado derecho: %
+$29/2y = 87/2$%
+\newline%
+%
+Dividir lado derecho entre %
+$29/2$%
+%
+: %
+$y = 3$%
+\newline%
+%
+\[%
+y = 3%
+\]
+
+%
+\subsection{Sustituir y en Ec1 aislada en el paso \ref{sec_sub_1}:}%
+\label{subsec:SustituiryenEc1aisladaenelpasorefsecsub1}%
+Sustituyendo y por (%
+$3$%
+%
+) en el término %
+${-}5/2y$%
+%
+: %
+${-}5/2 \cdot ( 3 )$%
+%
+\begin{itemize}%
+\item%
+Multiplicar {-}5/2 por 3: {-}15/2%
+\item%
+Resultado = {-}15/2%
+\end{itemize}%
+\[%
+x = 5/2 {-} 15/2%
+\]%
+Simplificar lado derecho de %
+$x = 5/2 {-} 15/2$%
+%
+:
+%
+\[%
+x = {-}5%
+\]
+
+%
+\subsection{Solución de la substitución:}%
+\label{subsec:Solucindelasubstitucin}%
+\[%
+x = {-}5 \qquad \& \qquad y = 3%
+\]
+
+%
+\section{Método de igualación sobre x
+}%
+\label{sec:Mtododeigualacinsobrex}%
+\begin{large}%
+Equación 1: %
+\end{large}%
+$2x + 5y = 5$%
+\newline%
+%
+\begin{large}%
+Equación 2: %
+\end{large}%
+$7y {-} 36 = 3x$%
+\newline%
+%
+\subsection{Aislar x en Ec1:}%
+\label{subsec:AislarxenEc1}%
+\label{sec_eq_1}%
+Mover %
+$5y$%
+\ %
+a la derecha (cambiar signo): %
+$2x = 5 {-} 5y$%
+\newline%
+%
+Simplificar lado derecho: %
+$2x = {-}5y + 5$%
+\newline%
+%
+Dividir lado derecho entre %
+$2$%
+%
+: %
+$x = {-}5/2y + 5/2$%
+\newline%
+%
+\[%
+x = {-}5/2y + 5/2%
+\]
+
+%
+\subsection{Aislar x en Ec2:}%
+\label{subsec:AislarxenEc2}%
+Mover %
+$7y$%
+\ %
+a la derecha (cambiar signo): %
+${-}36 = 3x {-} 7y$%
+\newline%
+%
+Mover %
+${-}36$%
+\ %
+a la derecha (cambiar signo): %
+$0 = 3x {-} 7y + 36$%
+\newline%
+%
+Mover %
+$3x$%
+\ %
+a la izquierda (cambiar signo): %
+${-}3x = {-}7y + 36$%
+\newline%
+%
+Dividir lado derecho entre %
+${-}3$%
+%
+: %
+$x = 7/3y {-} 12$%
+\newline%
+%
+\[%
+x = 7/3y {-} 12%
+\]
+
+%
+\subsection{Igualar ambas ecuaciones:}%
+\label{subsec:Igualarambasecuaciones}%
+\[%
+{-}5/2y + 5/2 = 7/3y {-} 12%
+\]
+
+%
+\subsection{Aislar y en esta nueva ecuación:}%
+\label{subsec:Aislaryenestanuevaecuacin}%
+Mover %
+$5/2$%
+\ %
+a la derecha (cambiar signo): %
+${-}5/2y = 7/3y {-} 12 {-} 5/2$%
+\newline%
+%
+Mover %
+$7/3y$%
+\ %
+a la izquierda (cambiar signo): %
+${-}5/2y {-} 7/3y = {-}12 {-} 5/2$%
+\newline%
+%
+Simplificar lado izquierdo: %
+${-}29/6y = {-}12 {-} 5/2$%
+\newline%
+%
+Simplificar lado derecho: %
+${-}29/6y = {-}29/2$%
+\newline%
+%
+Dividir lado derecho entre %
+${-}29/6$%
+%
+: %
+$y = 3$%
+\newline%
+%
+\[%
+y = 3%
+\]
+
+%
+\subsection{Sustituir y en Ec1 aislada en paso \ref{sec_eq_1}:}%
+\label{subsec:SustituiryenEc1aisladaenpasorefseceq1}%
+Sustituyendo y por (%
+$3$%
+%
+) en el término %
+${-}5/2y$%
+%
+: %
+${-}5/2 \cdot ( 3 )$%
+%
+\begin{itemize}%
+\item%
+Multiplicar {-}5/2 por 3: {-}15/2%
+\item%
+Resultado = {-}15/2%
+\end{itemize}%
+\[%
+x = 5/2 {-} 15/2%
+\]%
+  Simplificar la equación (%
+$x = 5/2 {-} 15/2$%
+%
+):
+%
+\[%
+x = {-}5%
+\]
+
+%
+\subsection{Solución de la igualación:}%
+\label{subsec:Solucindelaigualacin}%
+\[%
+x = {-}5 \qquad \& \qquad y = 3%
+\]
+
+%
+\section{Método de reducción sobre x
+}%
+\label{sec:Mtododereduccinsobrex}%
+\begin{large}%
+Equación 1: %
+\end{large}%
+$2x + 5y = 5$%
+\newline%
+%
+\begin{large}%
+Equación 2: %
+\end{large}%
+$7y {-} 36 = 3x$%
+\newline%
+%
+\subsection{Llevar la x al mismo lado y simplificar las dos ecuaciones:}%
+\label{subsec:Llevarlaxalmismoladoysimplificarlasdosecuaciones}%
+En equación 2:
+%
+Mover %
+$3x$%
+\ %
+a la izquierda (cambiar signo): %
+$7y {-} 36 {-} 3x = 0$%
+\newline%
+%
+\[%
+Equación 1:  2x + 5y = 5%
+\]%
+\[%
+Equación 2:  {-}3x + 7y {-} 36 = 0%
+\]
+
+%
+\subsection{Igualar los coeficientes de x:}%
+\label{subsec:Igualarloscoeficientesdex}%
+Si los dos numeros son enteros (no fracciones):%
+\begin{itemize}%
+\item%
+El mínimo común múltiplo (m.c.m.) de 2 y 3 és 6 (ignorar el signo)%
+\item%
+Calcular multiplicadores para cada ecuación (mcm/coeficiente):%
+\begin{itemize}%
+\item%
+Multiplicador de Ec1: m.c.m / coeficiente = 6 / 2 = 3%
+\item%
+Multiplicador de Ec2: m.c.m / coeficiente = 6 / 3 = 2%
+\end{itemize}%
+\end{itemize}
+
+%
+\subsection{Multiplicar cada ecuación por su multiplicador:}%
+\label{subsec:Multiplicarcadaecuacinporsumultiplicador}%
+Equación 1:
+%
+\[%
+3 \cdot ( 2x + 5y = 5 ) \Rightarrow 6x + 15y = 15%
+\]%
+Equación 2:
+%
+\[%
+2 \cdot ( {-}3x + 7y {-} 36 = 0 ) \Rightarrow {-}6x + 14y {-} 72 = 0%
+\]
+
+%
+\subsection{Reducir las dos equaciones a una:}%
+\label{subsec:Reducirlasdosequacionesauna}%
+Como los coeficientes tienen signos diferentes +6x y -6x, se sumarán las ecuaciones:
+%
+\[%
+6x + 15y {-} 6x + 14y {-} 72 = 15%
+\]%
+Simplificar la nueva equación para eleminar la variable x:
+%
+\[%
+29y {-} 72 = 15%
+\]
+
+%
+\subsection{Aislar y en esta nueva ecuación:}%
+\label{subsec:Aislaryenestanuevaecuacin}%
+Mover %
+${-}72$%
+\ %
+a la derecha (cambiar signo): %
+$29y = 15 + 72$%
+\newline%
+%
+Simplificar lado derecho: %
+$29y = 87$%
+\newline%
+%
+Dividir lado derecho entre %
+$29$%
+%
+: %
+$y = 3$%
+\newline%
+%
+\[%
+y = 3%
+\]
+
+%
+\subsection{Sustituir y en la Ec1 (2x + 5y = 5):}%
+\label{subsec:SustituiryenlaEc1(2x+5y=5)}%
+Sustituyendo y por (%
+$3$%
+%
+) en el término %
+$5y$%
+%
+: %
+$5 \cdot ( 3 )$%
+%
+\begin{itemize}%
+\item%
+Multiplicar 5 por 3: 15%
+\item%
+Resultado = 15%
+\end{itemize}%
+\[%
+2x + 15 = 5%
+\]
+
+%
+\subsection{Aislar x en Ec1:}%
+\label{subsec:AislarxenEc1}%
+Mover %
+$15$%
+\ %
+a la derecha (cambiar signo): %
+$2x = 5 {-} 15$%
+\newline%
+%
+Simplificar lado derecho: %
+$2x = {-}10$%
+\newline%
+%
+Dividir lado derecho entre %
+$2$%
+%
+: %
+$x = {-}5$%
+\newline%
+%
+\[%
+x = {-}5%
+\]
+
+%
+\subsection{Solución de la reducción:}%
+\label{subsec:Solucindelareduccin}%
+\[%
+x = {-}5 \qquad \& \qquad y = 3%
+\]
+
+%
+\section{Comprobación de las soluciones
+}%
+\label{sec:Comprobacindelassoluciones}%
+\begin{large}%
+Equación 1: %
+\end{large}%
+$2x + 5y = 5$%
+\newline%
+%
+\begin{large}%
+Equación 2: %
+\end{large}%
+$7y {-} 36 = 3x$%
+\newline%
+%
+\subsection{Sustituir x por -5:}%
+\label{subsec:Sustituirxpor{-}5}%
+\[%
+5y {-} 10 = 5%
+\]%
+\[%
+7y {-} 36 = {-}15%
+\]
+
+%
+\subsection{Sustituir y por 3:}%
+\label{subsec:Sustituirypor3}%
+\[%
+{-}10 + 15 = 5%
+\]%
+\[%
+{-}36 + 21 = {-}15%
+\]
+
+%
+\subsection{Simplificar todas las expresiones:}%
+\label{subsec:Simplificartodaslasexpresiones}%
+\[%
+5 = 5%
+\]%
+\[%
+{-}15 = {-}15%
+\]
+
+%
+\subsection{Comprobar que se cumplen las equaciones:}%
+\label{subsec:Comprobarquesecumplenlasequaciones}%
+Ambos lados de las dos equaciones son iguales!
+%
+\[%
+5 = 5 \text{ \cmark}%
+\]%
+\[%
+{-}15 = {-}15 \text{ \cmark} \newline%
+%
+\]
+
+%
+\end{document}

@@ -1,0 +1,21 @@
+Comprobación de las soluciones
+Equación 1.) 2x + 5y = 5
+Equación 2.) 7y - 36 = 3x
+
+Sustituir x por -5:
+    5y - 10 = 5
+    7y - 36 = -15
+
+Sustituir y por 3:
+    -10 + 15 = 5
+    -36 + 21 = -15
+
+Simplificar todas las expresiones:
+    5 = 5
+    -15 = -15
+
+Comprobar que se cumplen las equaciones:
+  Ambos lados de las dos equaciones son iguales!
+    5 = 5 ✓
+    -15 = -15 ✓
+

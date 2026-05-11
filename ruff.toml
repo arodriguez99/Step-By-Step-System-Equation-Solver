@@ -1,8 +1,6 @@
 # Python version target (so Ruff knows built-ins and syntax defaults)
 target-version = "py312"
 
-exclude = ["tests/"]
-
 # Set the maximum line length to 99 allowed by pep8
 line-length = 99
 
