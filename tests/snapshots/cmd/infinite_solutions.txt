@@ -1,0 +1,26 @@
+Método de sustitución sobre x
+Equación 1.) x + y = 1
+Equación 2.) 2x + 2y = 2
+
+Aislar x en Ec1:
+  Mover y a la derecha (cambiar signo): x = 1 - y
+  Simplificar lado derecho: x = -y + 1
+    x = -y + 1
+
+Sustituir x en Ec2:
+  Sustituyendo x por (-y + 1) en el término 2x: 2·(-y + 1)
+    Multiplicar 2 por -y: -2y
+    Multiplicar 2 por 1: 2
+    Resultado = -2y + 2
+    2y - 2y + 2 = 2
+
+Aislar y en Ec2:
+  Mover 2 a la derecha (cambiar signo): 2y - 2y = 2 - 2
+  Simplificar lado izquierdo: 0 = 2 - 2
+  Simplificar lado derecho: 0 = 0
+
+Hay infinitas soluciones!
+  Como hemos llegado a un punto donde los dos lados de la equación son iguales:
+    0 = 0
+  Podemos concluir que el sistema de equaciones tiene infinitas soluciones!
+

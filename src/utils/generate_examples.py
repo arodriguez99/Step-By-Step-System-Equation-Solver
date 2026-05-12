@@ -6,21 +6,23 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Define 10 complex, unsimplified systems with fractions and constants on both sides.
+# Define 12 systems total, including unique-solution, no-solution, and infinite-solution cases.
 EXAMPLES = [
-    ("example1", "3/2x-2y+x=15", "2y+5=8+2x"),
-    ("example2", "5+2/3x=7y-3x", "y+4/5x=3y+5"),
-    ("example3", "2x+3/2y-x=7", "5x-1/3y=2x+15"),
-    ("example4", "6-2/4x+y=4y+1", "2/5y-1=5x-3y+8"),
-    ("example5", "4/3x-2y+3x=20", "2x-3/7x-y=-1"),
-    ("example6", "9/2-2x+y=3x+2", "2y-8/3=4x-y+1"),
-    ("example7", "1/2x+x-5y=-6", "7y+2/4x-3y=9"),
-    ("example8", "3+4/3y-x=2y+7", "6y-2/5x=3x-y+4"),
-    ("example9", "2/3x+3y-x+y=11", "5/2-2y+3x=x+1"),
-    ("example10", "2y+1/4x-4x=7", "2y-3/2x=8+x"),
+    ("example01", "3/2x-2y+x=15", "2y+5=8+2x"),
+    ("example02", "5+2/3x=7y-3x", "y+4/5x=3y+5"),
+    ("example03", "2x+3/2y-x=7", "5x-1/3y=2x+15"),
+    ("example04", "4/3x-2y+3x=20", "2x-3/7x-y=-1"),
+    ("example05", "9/2-2x+y=3x+2", "2y-8/3=4x-y+1"),
+    ("example06", "1/2x+x-5y=-6", "7y+2/4x-3y=9"),
+    ("example07", "3+4/3y-x=2y+7", "6y-2/5x=3x-y+4"),
+    ("example08", "2y+1/4x-4x=7", "2y-3/2x=8+x"),
+    ("example09", "x+y=2", "x+y=5"),
+    ("example10", "2x-3/2y+4=5x-y", "4x-3y+8=10x-2y+1"),
+    ("example11", "x+y=2", "2x+2y=4"),
+    ("example12", "3/2x-2y+5=1/2x-y+7", "4x-4y+1=2x-2y+5"),
 ]
 
-PROJECT_ROOT = Path(__file__).parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 EXAMPLES_DIR = PROJECT_ROOT / "examples"
 LOGGER = logging.getLogger(__name__)
 
@@ -35,8 +37,13 @@ def _run_main(eq1: str, eq2: str, output: str) -> subprocess.CompletedProcess[st
     )
 
 
+def _has_invalid_marker(text: str) -> bool:
+    return "✗" in text or r"\xmark" in text
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(message)s")
+    failed_examples: list[str] = []
 
     for example_name, eq1, eq2 in EXAMPLES:
         example_dir = EXAMPLES_DIR / example_name
@@ -50,11 +57,17 @@ def main() -> None:
         cmd_output = _run_main(eq1, eq2, "cmd")
         if cmd_output.returncode != 0:
             LOGGER.error("  X Error: %s", cmd_output.stderr)
+            failed_examples.append(example_name)
             continue
 
         # Terminal-mode logs are written to stderr by src.main.
-        log_file = example_dir / "solution.log"
         output_text = cmd_output.stderr or cmd_output.stdout
+        if _has_invalid_marker(output_text):
+            LOGGER.error("  X Error: found invalid check marker (xmark) in terminal output")
+            failed_examples.append(example_name)
+            continue
+
+        log_file = example_dir / "solution.log"
         log_file.write_text(output_text)
         LOGGER.info("  OK Saved: %s", log_file.name)
 
@@ -62,6 +75,7 @@ def main() -> None:
         pdf_output = _run_main(eq1, eq2, "pdf")
         if pdf_output.returncode != 0:
             LOGGER.error("  X Error: %s", pdf_output.stderr)
+            failed_examples.append(example_name)
             continue
 
         result_pdf = PROJECT_ROOT / "result.pdf"
@@ -71,6 +85,14 @@ def main() -> None:
             LOGGER.info("  OK Saved: %s", dest_pdf.name)
         else:
             LOGGER.error("  X PDF not found at %s", result_pdf)
+            failed_examples.append(example_name)
+
+    if failed_examples:
+        LOGGER.error("\n%s", "=" * 60)
+        LOGGER.error("X Failed examples: %s", ", ".join(failed_examples))
+        LOGGER.error("%s\n", "=" * 60)
+        msg = "Example generation failed for one or more systems"
+        raise RuntimeError(msg)
 
     LOGGER.info("\n%s", "=" * 60)
     LOGGER.info("OK All examples generated successfully!")

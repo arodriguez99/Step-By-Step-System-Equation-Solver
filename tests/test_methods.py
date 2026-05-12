@@ -11,6 +11,7 @@ from src.methods.checker import check_solution
 from src.methods.equalization import equalization
 from src.methods.reduction import reduction
 from src.methods.substitution import substitution
+from src.utils.exceptions import InfiniteSolutionsError, NoSolutionsError
 from tests.checks import ensure
 from tests.conftest import NullLogger
 
@@ -22,6 +23,16 @@ SYSTEMS: list[SystemCase] = [
     ("3x+2y=12", "x-y=1", "x", Fraction(14, 5), Fraction(9, 5)),
     ("x+2y=8", "3x-y=3", "y", Fraction(2), Fraction(3)),
     ("2x+3y=1", "x-y=3", "x", Fraction(2), Fraction(-1)),
+]
+
+NO_SOLUTION_SYSTEMS: list[tuple[str, str, str]] = [
+    ("x+y=1", "x+y=2", "x"),
+    ("2x-3y=7", "4x-6y=20", "x"),
+]
+
+INFINITE_SOLUTION_SYSTEMS: list[tuple[str, str, str]] = [
+    ("x+y=1", "2x+2y=2", "x"),
+    ("3x-6y=9", "x-2y=3", "x"),
 ]
 
 
@@ -192,6 +203,48 @@ class TestAllMethodsConsistency:
         ensure(substitution_result == expected)
         ensure(equalization_result == expected)
         ensure(reduction_result == expected)
+
+
+METHODS = {
+    "substitution_start_one": lambda eq1, eq2, variable, logger: substitution(
+        eq1, eq2, variable, logger, start_one=True
+    ),
+    "substitution_start_two": lambda eq1, eq2, variable, logger: substitution(
+        eq1, eq2, variable, logger, start_one=False
+    ),
+    "equalization": equalization,
+    "reduction": reduction,
+}
+
+
+class TestSpecialSystems:
+    @pytest.mark.parametrize("solve", METHODS.values(), ids=METHODS.keys())
+    @pytest.mark.parametrize("system", NO_SOLUTION_SYSTEMS)
+    def test_methods_raise_no_solutions_for_inconsistent_systems(
+        self,
+        logger: NullLogger,
+        solve: object,
+        system: tuple[str, str, str],
+    ) -> None:
+        eq1, eq2, variable = system
+        equation1, equation2 = make_system(eq1, eq2, logger)
+
+        with pytest.raises(NoSolutionsError):
+            solve(equation1, equation2, variable, logger)
+
+    @pytest.mark.parametrize("solve", METHODS.values(), ids=METHODS.keys())
+    @pytest.mark.parametrize("system", INFINITE_SOLUTION_SYSTEMS)
+    def test_methods_raise_infinite_solutions_for_dependent_systems(
+        self,
+        logger: NullLogger,
+        solve: object,
+        system: tuple[str, str, str],
+    ) -> None:
+        eq1, eq2, variable = system
+        equation1, equation2 = make_system(eq1, eq2, logger)
+
+        with pytest.raises(InfiniteSolutionsError):
+            solve(equation1, equation2, variable, logger)
 
 
 class TestCheckSolution:

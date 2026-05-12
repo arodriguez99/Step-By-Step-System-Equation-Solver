@@ -37,6 +37,7 @@ Current language for logs:
 - ✅ Supports variable-first strategy (`x` or `y`)
 - ✅ Uses exact fractional arithmetic for precise transformations
 - ✅ Applies all three methods in one run
+- ✅ Handles systems with **no solution** and **infinite solutions**
 - ✅ Produces detailed educational logs for each operation
 - ✅ Works with either quick terminal output or polished PDF export
 
@@ -123,30 +124,33 @@ This generates a PDF file named:
 
 ---
 
-## � Pre-built Examples
+## 📚 Pre-built Examples
 
-The `/examples` folder contains **10 pre-built example cases**, each showcasing different equation systems and their solutions in both formats:
+The `/examples` folder contains **12 pre-built example cases**, each showcasing different equation systems and their solutions in both formats:
 
-- `examples/example01/` through `examples/example10/`
+- `examples/example01/` through `examples/example12/`
   - `solution.pdf` — PDF report with step-by-step solving
   - `solution.log` — Terminal output with detailed steps
 
-Browse these examples to see how different systems are solved using all three methods.
+Browse these examples to see regular, no-solution, and infinite-solution systems.
 
 ---
 
-## �🛠️ Makefile Commands
+## 🛠️ Makefile Commands
 
 The project includes handy commands:
 
 ```bash
-make format      # Format code with ruff
-make check       # Lint checks with ruff
-make type-check  # Type checks with ty
-make clean       # Remove caches and bytecode
-make run-cmd     # Run default solver with terminal output
-make run-pdf     # Run default solver with PDF output
-make all         # format + check + type-check + clean
+make format              # Format code with ruff
+make check               # Lint checks with ruff
+make type-check          # Type checks with ty
+make test                # Run tests
+make clean               # Remove caches and bytecode
+make run-cmd             # Run default solver with terminal output
+make run-pdf             # Run default solver with PDF output
+make generate-snapshots  # Regenerate snapshot test files
+make generate-examples   # Regenerate examples/example01..example12
+make all                 # format + check + type-check + test + clean
 ```
 
 ---
@@ -158,9 +162,9 @@ Without going deep into internals, the flow is:
 1. Parse the 2 equations from CLI input.
 2. Build expression/term objects.
 3. Execute three solving strategies in sequence:
-	 - substitution
-	 - equalization
-	 - reduction
+   - substitution
+   - equalization
+   - reduction
 4. Log every major algebra step.
 5. Emit output to terminal or generate PDF.
 
@@ -170,15 +174,13 @@ Without going deep into internals, the flow is:
 
 ```text
 src/
-	main.py                 # CLI entry point
-	components/             # Equation, expression, and term models
-	methods/                # Substitution, equalization, reduction
-	logger/                 # Terminal and LaTeX loggers
-	utils/                  # Numeric evaluation helpers
-examples/
-	example01/ - example10/ # Pre-built example solutions (PDF + logs)
-LICENSE                    # MIT License
-README.md                  # This file
+  main.py                 # CLI entry point
+  components/             # Equation, expression, and term models
+  methods/                # Substitution, equalization, reduction
+  logger/                 # Terminal and LaTeX loggers
+  utils/                  # Numeric evaluation helpers
+tests/                    # Unit + snapshot tests
+examples/                 # example01..example12 outputs
 ```
 
 ---
@@ -198,17 +200,12 @@ README.md                  # This file
 - PDF output needs a working LaTeX toolchain on your machine.
 - Input equations should be valid linear expressions around `=`.
 - Both terminal and PDF step-by-step logs are currently only in Spanish.
-- Right now, the solver does **not** support systems with **infinite solutions**.
-- Right now, the solver does **not** support systems with **no solution**.
 
 ---
 
 ## 🗺️ Next Tasks
 
-- Add support for systems with infinite solutions.
-- Add support for systems with no solution.
 - Add support for fractions of the form 2x/6 or similar.
-- Add final step-by-step comprobation of the obtained solution.
 - Add English logs for both `cmd` and `pdf` outputs.
 
 ---

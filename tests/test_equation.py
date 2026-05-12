@@ -6,6 +6,7 @@ import pytest
 
 from src.components.equation import Equation
 from src.components.expression import Expression
+from src.components.term import Term
 from tests.checks import ensure
 from tests.conftest import NullLogger
 
@@ -133,6 +134,18 @@ class TestEquationSubstitute:
         left_variables = [term.get_variable() for term in equation.get_left()]
         ensure("x" not in left_variables)
         ensure("y" in left_variables)
+
+
+class TestEquationSimplify:
+    def test_simplify_runs_on_both_sides(self, logger: NullLogger) -> None:
+        left = Expression.from_list([Term("x", positive=True), Term("x", positive=True)])
+        right = Expression.from_list([Term("y", positive=True), Term("y", positive=True)])
+        equation = Equation(left, right, logger)
+
+        changed = equation.simplify()
+
+        ensure(changed is True)
+        ensure(str(equation) == "2x = 2y")
 
 
 class TestEquationMultiply:

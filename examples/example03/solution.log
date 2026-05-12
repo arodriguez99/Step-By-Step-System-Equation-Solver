@@ -1,5 +1,4 @@
-
-### Método de sustitución sobre x ###
+Método de sustitución sobre x
 Equación 1.) x + 3/2y = 7
 Equación 2.) 5x - 1/3y = 2x + 15
 
@@ -38,8 +37,7 @@ Simplificar lado derecho de x = 7 - 54/29:
 Solución de la substitución:
   x = 149/29 & y = 36/29
 
-
-### Método de igualación sobre x ###
+Método de igualación sobre x
 Equación 1.) x + 3/2y = 7
 Equación 2.) 5x - 1/3y = 2x + 15
 
@@ -78,8 +76,7 @@ Sustituir y en Ec1 aislada en paso :
 Solución de la igualación:
   x = 149/29 & y = 36/29
 
-
-### Método de reducción sobre x ###
+Método de reducción sobre x
 Equación 1.) x + 3/2y = 7
 Equación 2.) 5x - 1/3y = 2x + 15
 
@@ -107,10 +104,9 @@ Reducir las dos equaciones a una:
   Como los coeficientes tienen el mismo signo +3x y +3x, se restarán las ecuaciones:
     3x + 9/2y - 3x + 1/3y = 21 - 15
   Simplificar la nueva equación para eleminar la variable x:
-    29/6y = 21 - 15
+    29/6y = 6
 
 Aislar y en esta nueva ecuación:
-  Simplificar lado derecho: 29/6y = 6
   Dividir lado derecho entre 29/6: y = 36/29
     y = 36/29
 
@@ -127,4 +123,25 @@ Aislar x en Ec1:
 
 Solución de la reducción:
   x = 149/29 & y = 36/29
+
+Comprobación de las soluciones
+Equación 1.) x + 3/2y = 7
+Equación 2.) 5x - 1/3y = 2x + 15
+
+Sustituir x por 149/29:
+    3/2y + 149/29 = 7
+    -1/3y + 745/29 = 15 + 298/29
+
+Sustituir y por 36/29:
+    149/29 + 54/29 = 7
+    745/29 - 12/29 = 15 + 298/29
+
+Simplificar todas las expresiones:
+    7 = 7
+    733/29 = 733/29
+
+Comprobar que se cumplen las equaciones:
+  Ambos lados de las dos equaciones son iguales!
+    7 = 7 ✓
+    733/29 = 733/29 ✓
 

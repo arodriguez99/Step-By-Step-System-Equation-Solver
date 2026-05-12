@@ -1,135 +1,26 @@
-
-### Método de sustitución sobre x ###
-Equación 1.) -1/3x + 4y = 11
-Equación 2.) 3x - 2y + 5/2 = x + 1
+Método de sustitución sobre x
+Equación 1.) x + y = 2
+Equación 2.) x + y = 5
 
 Aislar x en Ec1:
-  Mover 4y a la derecha (cambiar signo): -1/3x = 11 - 4y
-  Simplificar lado derecho: -1/3x = -4y + 11
-  Dividir lado derecho entre -1/3: x = 12y - 33
-    x = 12y - 33
+  Mover y a la derecha (cambiar signo): x = 2 - y
+  Simplificar lado derecho: x = -y + 2
+    x = -y + 2
 
 Sustituir x en Ec2:
-  Sustituyendo x por (12y - 33) en el término 3x: 3·(12y - 33)
-    Multiplicar 3 por 12y: 36y
-    Multiplicar 3 por -33: -99
-    Resultado = 36y - 99
-  Sustituyendo x por (12y - 33) en el término x: 1·(12y - 33)
-    Multiplicar 1 por 12y: 12y
-    Multiplicar 1 por -33: -33
-    Resultado = 12y - 33
-    -2y + 5/2 + 36y - 99 = 1 + 12y - 33
+  Sustituyendo x por (-y + 2) en el término x: 1·(-y + 2)
+    Multiplicar 1 por -y: -y
+    Multiplicar 1 por 2: 2
+    Resultado = -y + 2
+    y - y + 2 = 5
 
 Aislar y en Ec2:
-  Mover 5/2 a la derecha (cambiar signo): -2y + 36y - 99 = 1 + 12y - 33 - 5/2
-  Mover -99 a la derecha (cambiar signo): -2y + 36y = 1 + 12y - 33 - 5/2 + 99
-  Mover 12y a la izquierda (cambiar signo): -2y + 36y - 12y = 1 - 33 - 5/2 + 99
-  Simplificar lado izquierdo: 22y = 1 - 33 - 5/2 + 99
-  Simplificar lado derecho: 22y = 129/2
-  Dividir lado derecho entre 22: y = 129/44
-    y = 129/44
+  Mover 2 a la derecha (cambiar signo): y - y = 5 - 2
+  Simplificar lado izquierdo: 0 = 5 - 2
+  Simplificar lado derecho: 0 = 3
 
-Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (129/44) en el término 12y: 12·(129/44)
-    Multiplicar 12 por 129/44: 387/11
-    Resultado = 387/11
-    x = -33 + 387/11
-Simplificar lado derecho de x = -33 + 387/11:
-    x = 24/11
-
-Solución de la substitución:
-  x = 24/11 & y = 129/44
-
-
-### Método de igualación sobre x ###
-Equación 1.) -1/3x + 4y = 11
-Equación 2.) 3x - 2y + 5/2 = x + 1
-
-Aislar x en Ec1:
-  Mover 4y a la derecha (cambiar signo): -1/3x = 11 - 4y
-  Simplificar lado derecho: -1/3x = -4y + 11
-  Dividir lado derecho entre -1/3: x = 12y - 33
-    x = 12y - 33
-
-Aislar x en Ec2:
-  Mover -2y a la derecha (cambiar signo): 3x + 5/2 = x + 1 + 2y
-  Mover 5/2 a la derecha (cambiar signo): 3x = x + 1 + 2y - 5/2
-  Mover x a la izquierda (cambiar signo): 3x - x = 1 + 2y - 5/2
-  Simplificar lado izquierdo: 2x = 1 + 2y - 5/2
-  Simplificar lado derecho: 2x = 2y - 3/2
-  Dividir lado derecho entre 2: x = y - 3/4
-    x = y - 3/4
-
-Igualar ambas ecuaciones:
-    12y - 33 = y - 3/4
-
-Aislar y en esta nueva ecuación:
-  Mover -33 a la derecha (cambiar signo): 12y = y - 3/4 + 33
-  Mover y a la izquierda (cambiar signo): 12y - y = -3/4 + 33
-  Simplificar lado izquierdo: 11y = -3/4 + 33
-  Simplificar lado derecho: 11y = 129/4
-  Dividir lado derecho entre 11: y = 129/44
-    y = 129/44
-
-Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (129/44) en el término 12y: 12·(129/44)
-    Multiplicar 12 por 129/44: 387/11
-    Resultado = 387/11
-    x = -33 + 387/11
-  Simplificar la equación (x = -33 + 387/11):
-    x = 24/11
-
-Solución de la igualación:
-  x = 24/11 & y = 129/44
-
-
-### Método de reducción sobre x ###
-Equación 1.) -1/3x + 4y = 11
-Equación 2.) 3x - 2y + 5/2 = x + 1
-
-Llevar la x al mismo lado y simplificar las dos ecuaciones:
-  En equación 2:
-  Mover x a la izquierda (cambiar signo): 3x - 2y + 5/2 - x = 1
-    Equación 1: -1/3x + 4y = 11
-    Equación 2: 2x - 2y + 5/2 = 1
-
-Igualar los coeficientes de x:
-  Si alguno de los dos numeros no es entero (es una fracción):
-    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
-
-      Multiplicador de Ec1: coeficiente de Ec2 = 2
-      Multiplicador de Ec2: coeficiente de Ec1 = 1/3
-
-Multiplicar cada ecuación por su multiplicador:
-  Equación 1:
-    2·(-1/3x + 4y = 11) ⇒ -2/3x + 8y = 22
-  Equación 2:
-    1/3·(2x - 2y + 5/2 = 1) ⇒ 2/3x - 2/3y + 5/6 = 1/3
-
-Reducir las dos equaciones a una:
-  Como los coeficientes tienen signos diferentes -2/3x y +2/3x, se sumarán las ecuaciones:
-    -2/3x + 8y + 2/3x - 2/3y + 5/6 = 22 + 1/3
-  Simplificar la nueva equación para eleminar la variable x:
-    22/3y + 5/6 = 22 + 1/3
-
-Aislar y en esta nueva ecuación:
-  Mover 5/6 a la derecha (cambiar signo): 22/3y = 22 + 1/3 - 5/6
-  Simplificar lado derecho: 22/3y = 43/2
-  Dividir lado derecho entre 22/3: y = 129/44
-    y = 129/44
-
-Sustituir y en la Ec1 (-1/3x + 4y = 11):
-  Sustituyendo y por (129/44) en el término 4y: 4·(129/44)
-    Multiplicar 4 por 129/44: 129/11
-    Resultado = 129/11
-    -1/3x + 129/11 = 11
-
-Aislar x en Ec1:
-  Mover 129/11 a la derecha (cambiar signo): -1/3x = 11 - 129/11
-  Simplificar lado derecho: -1/3x = -8/11
-  Dividir lado derecho entre -1/3: x = 24/11
-    x = 24/11
-
-Solución de la reducción:
-  x = 24/11 & y = 129/44
+No hay solución!
+  Como hemos llegado a un punto donde los dos lados de la equación son diferentes:
+    0 = 3
+  Podemos concluir que el sistema de equaciones no tiene ninguna solución!
 

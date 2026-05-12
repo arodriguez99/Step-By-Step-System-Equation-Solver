@@ -1,0 +1,36 @@
+Método de sustitución sobre x
+Equación 1.) 3/2x - 2y + 5 = 1/2x - y + 7
+Equación 2.) 4x - 4y + 1 = 2x - 2y + 5
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 3/2x + 5 = 1/2x - y + 7 + 2y
+  Mover 5 a la derecha (cambiar signo): 3/2x = 1/2x - y + 7 + 2y - 5
+  Mover 1/2x a la izquierda (cambiar signo): 3/2x - 1/2x = -y + 7 + 2y - 5
+  Simplificar lado izquierdo: x = -y + 7 + 2y - 5
+  Simplificar lado derecho: x = y + 2
+    x = y + 2
+
+Sustituir x en Ec2:
+  Sustituyendo x por (y + 2) en el término 4x: 4·(y + 2)
+    Multiplicar 4 por y: 4y
+    Multiplicar 4 por 2: 8
+    Resultado = 4y + 8
+  Sustituyendo x por (y + 2) en el término 2x: 2·(y + 2)
+    Multiplicar 2 por y: 2y
+    Multiplicar 2 por 2: 4
+    Resultado = 2y + 4
+    -4y + 1 + 4y + 8 = -2y + 5 + 2y + 4
+
+Aislar y en Ec2:
+  Mover 1 a la derecha (cambiar signo): -4y + 4y + 8 = -2y + 5 + 2y + 4 - 1
+  Mover 8 a la derecha (cambiar signo): -4y + 4y = -2y + 5 + 2y + 4 - 1 - 8
+  Mover -2y a la izquierda (cambiar signo): -4y + 4y + 2y = 5 + 2y + 4 - 1 - 8
+  Mover 2y a la izquierda (cambiar signo): -4y + 4y + 2y - 2y = 5 + 4 - 1 - 8
+  Simplificar lado izquierdo: 0 = 5 + 4 - 1 - 8
+  Simplificar lado derecho: 0 = 0
+
+Hay infinitas soluciones!
+  Como hemos llegado a un punto donde los dos lados de la equación son iguales:
+    0 = 0
+  Podemos concluir que el sistema de equaciones tiene infinitas soluciones!
+

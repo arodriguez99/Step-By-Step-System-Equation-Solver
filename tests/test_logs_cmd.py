@@ -8,14 +8,7 @@ from tests.log_test_utils import RUNNERS, assert_matches_snapshot
 
 @pytest.mark.parametrize(
     "snapshot_name",
-    [
-        "substitution",
-        "equalization",
-        "reduction",
-        "check_solution_ok",
-        "check_solution_fail",
-        "full_pipeline",
-    ],
+    RUNNERS.keys(),
 )
 def test_cmd_logs_match_snapshot(snapshot_name: str) -> None:
     stream = io.StringIO()

@@ -1,4 +1,4 @@
-.PHONY: format check type-check test clean run-cmd run-pdf generate-snapshots all
+.PHONY: format check type-check test clean run-cmd run-pdf generate-snapshots generate-examples all
 
 format:
 	ruff format .
@@ -25,5 +25,8 @@ run-pdf:
 
 generate-snapshots:
 	uv run -m tests.generate_snapshots
+
+generate-examples:
+	uv run -m src.utils.generate_examples
 
 all: format check type-check test clean

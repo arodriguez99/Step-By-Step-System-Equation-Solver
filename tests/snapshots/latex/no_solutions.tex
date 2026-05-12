@@ -1,0 +1,108 @@
+\documentclass{article}%
+\usepackage[T1]{fontenc}%
+\usepackage[utf8]{inputenc}%
+\usepackage{lmodern}%
+\usepackage{textcomp}%
+\usepackage{lastpage}%
+\usepackage{geometry}%
+\geometry{tmargin=1in,bmargin=1in,lmargin=1.5in,rmargin=1.5in}%
+\usepackage{amssymb}%
+\usepackage{pifont}%
+\usepackage{amsmath}%
+%
+\newcommand{\cmark}{\ding{51}}%
+\newcommand{\xmark}{\ding{55}}%
+\title{Sistemas de equaciones}%
+\author{Armando Rodriguez Ramos}%
+\date{\today}%
+%
+\begin{document}%
+\normalsize%
+\maketitle%
+\section{Método de sustitución sobre x
+}%
+\label{sec:Mtododesustitucinsobrex}%
+\begin{large}%
+Equación 1: %
+\end{large}%
+$x + y = 1$%
+\newline%
+%
+\begin{large}%
+Equación 2: %
+\end{large}%
+$x + y = 2$%
+\newline%
+%
+\subsection{Aislar x en Ec1:}%
+\label{subsec:AislarxenEc1}%
+\label{sec_sub_1}%
+Mover %
+$y$%
+\ %
+a la derecha (cambiar signo): %
+$x = 1 {-} y$%
+\newline%
+%
+Simplificar lado derecho: %
+$x = {-}y + 1$%
+\newline%
+%
+\[%
+x = {-}y + 1%
+\]
+
+%
+\subsection{Sustituir x en Ec2:}%
+\label{subsec:SustituirxenEc2}%
+Sustituyendo x por (%
+${-}y + 1$%
+%
+) en el término %
+$x$%
+%
+: %
+$1 \cdot ( {-}y + 1 )$%
+%
+\begin{itemize}%
+\item%
+Multiplicar 1 por {-}y: {-}y%
+\item%
+Multiplicar 1 por 1: 1%
+\item%
+Resultado = {-}y + 1%
+\end{itemize}%
+\[%
+y {-} y + 1 = 2%
+\]
+
+%
+\subsection{Aislar y en Ec2:}%
+\label{subsec:AislaryenEc2}%
+Mover %
+$1$%
+\ %
+a la derecha (cambiar signo): %
+$y {-} y = 2 {-} 1$%
+\newline%
+%
+Simplificar lado izquierdo: %
+$0 = 2 {-} 1$%
+\newline%
+%
+Simplificar lado derecho: %
+$0 = 1$%
+\newline%
+
+%
+\subsection{No hay solución!
+}%
+\label{subsec:Nohaysolucin!}%
+Como hemos llegado a un punto donde los dos lados de la equación son diferentes:%
+\[%
+0 = 1%
+\]%
+Podemos concluir que el sistema de equaciones no tiene ninguna solución!
+
+%
+\end{document}

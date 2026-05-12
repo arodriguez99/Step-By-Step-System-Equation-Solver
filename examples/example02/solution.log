@@ -1,5 +1,4 @@
-
-### Método de sustitución sobre x ###
+Método de sustitución sobre x
 Equación 1.) 2/3x + 5 = -3x + 7y
 Equación 2.) 4/5x + y = 3y + 5
 
@@ -36,8 +35,7 @@ Simplificar lado derecho de x = -15/11 - 7035/286:
 Solución de la substitución:
   x = -675/26 & y = -335/26
 
-
-### Método de igualación sobre x ###
+Método de igualación sobre x
 Equación 1.) 2/3x + 5 = -3x + 7y
 Equación 2.) 4/5x + y = 3y + 5
 
@@ -76,8 +74,7 @@ Sustituir y en Ec1 aislada en paso :
 Solución de la igualación:
   x = -675/26 & y = -335/26
 
-
-### Método de reducción sobre x ###
+Método de reducción sobre x
 Equación 1.) 2/3x + 5 = -3x + 7y
 Equación 2.) 4/5x + y = 3y + 5
 
@@ -104,12 +101,11 @@ Reducir las dos equaciones a una:
   Como los coeficientes tienen el mismo signo +44/15x y +44/15x, se restarán las ecuaciones:
     44/15x + 4 - 44/15x - 11/3y = 28/5y - 11y - 55/3
   Simplificar la nueva equación para eleminar la variable x:
-    -11/3y + 4 = 28/5y - 11y - 55/3
+    -11/3y + 4 = -27/5y - 55/3
 
 Aislar y en esta nueva ecuación:
-  Mover 4 a la derecha (cambiar signo): -11/3y = 28/5y - 11y - 55/3 - 4
-  Mover 28/5y a la izquierda (cambiar signo): -11/3y - 28/5y = -11y - 55/3 - 4
-  Mover -11y a la izquierda (cambiar signo): -11/3y - 28/5y + 11y = -55/3 - 4
+  Mover 4 a la derecha (cambiar signo): -11/3y = -27/5y - 55/3 - 4
+  Mover -27/5y a la izquierda (cambiar signo): -11/3y + 27/5y = -55/3 - 4
   Simplificar lado izquierdo: 26/15y = -55/3 - 4
   Simplificar lado derecho: 26/15y = -67/3
   Dividir lado derecho entre 26/15: y = -335/26
@@ -129,4 +125,25 @@ Aislar x en Ec1:
 
 Solución de la reducción:
   x = -675/26 & y = -335/26
+
+Comprobación de las soluciones
+Equación 1.) 2/3x + 5 = -3x + 7y
+Equación 2.) 4/5x + y = 3y + 5
+
+Sustituir x por -675/26:
+    5 - 225/13 = 7y + 2025/26
+    y - 270/13 = 3y + 5
+
+Sustituir y por -335/26:
+    5 - 225/13 = 2025/26 - 2345/26
+    -270/13 - 335/26 = 5 - 1005/26
+
+Simplificar todas las expresiones:
+    -160/13 = -160/13
+    -875/26 = -875/26
+
+Comprobar que se cumplen las equaciones:
+  Ambos lados de las dos equaciones son iguales!
+    -160/13 = -160/13 ✓
+    -875/26 = -875/26 ✓
 

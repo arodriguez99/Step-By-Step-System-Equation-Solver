@@ -1,5 +1,4 @@
-
-### Método de sustitución sobre x ###
+Método de sustitución sobre x
 Equación 1.) 5/2x - 2y = 15
 Equación 2.) 2y + 5 = 2x + 8
 
@@ -35,8 +34,7 @@ Simplificar lado derecho de x = 6 + 30:
 Solución de la substitución:
   x = 36 & y = 75/2
 
-
-### Método de igualación sobre x ###
+Método de igualación sobre x
 Equación 1.) 5/2x - 2y = 15
 Equación 2.) 2y + 5 = 2x + 8
 
@@ -76,8 +74,7 @@ Sustituir y en Ec1 aislada en paso :
 Solución de la igualación:
   x = 36 & y = 75/2
 
-
-### Método de reducción sobre x ###
+Método de reducción sobre x
 Equación 1.) 5/2x - 2y = 15
 Equación 2.) 2y + 5 = 2x + 8
 
@@ -104,10 +101,10 @@ Reducir las dos equaciones a una:
   Como los coeficientes tienen signos diferentes +5x y -5x, se sumarán las ecuaciones:
     5x - 4y - 5x + 5y + 25/2 = 30 + 20
   Simplificar la nueva equación para eleminar la variable x:
-    y + 25/2 = 30 + 20
+    y + 25/2 = 50
 
 Aislar y en esta nueva ecuación:
-  Mover 25/2 a la derecha (cambiar signo): y = 30 + 20 - 25/2
+  Mover 25/2 a la derecha (cambiar signo): y = 50 - 25/2
   Simplificar lado derecho: y = 75/2
     y = 75/2
 
@@ -125,4 +122,25 @@ Aislar x en Ec1:
 
 Solución de la reducción:
   x = 36 & y = 75/2
+
+Comprobación de las soluciones
+Equación 1.) 5/2x - 2y = 15
+Equación 2.) 2y + 5 = 2x + 8
+
+Sustituir x por 36:
+    -2y + 90 = 15
+    2y + 5 = 8 + 72
+
+Sustituir y por 75/2:
+    90 - 75 = 15
+    5 + 75 = 8 + 72
+
+Simplificar todas las expresiones:
+    15 = 15
+    80 = 80
+
+Comprobar que se cumplen las equaciones:
+  Ambos lados de las dos equaciones son iguales!
+    15 = 15 ✓
+    80 = 80 ✓
 
