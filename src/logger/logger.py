@@ -1,4 +1,6 @@
 from abc import abstractmethod
+from collections.abc import Iterator
+from contextlib import contextmanager
 
 
 class Logger:
@@ -54,12 +56,28 @@ class Logger:
         pass
 
     @abstractmethod
+    def log_no_solutions(self, equation: object) -> None:
+        pass
+
+    @abstractmethod
+    def log_inf_solutions(self, equation: object) -> None:
+        pass
+
+    @abstractmethod
     def label_section(self, section: object, label: str) -> None:
         pass
 
     @abstractmethod
     def get_section_ref(self, label: str) -> str:
         pass
+
+    @contextmanager
+    def section(self, section_name: str, level: int, label: str = "") -> Iterator[object | None]:
+        section = self.enter_section(section_name, level, label)
+        try:
+            yield section
+        finally:
+            self.exit_section(section)
 
     def generate_pdf(self) -> None:
         pass

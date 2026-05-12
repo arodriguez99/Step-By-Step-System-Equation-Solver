@@ -1,4 +1,4 @@
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from copy import deepcopy
 
 from src.components.term import Term
@@ -41,6 +41,12 @@ class Expression:
 
     def add_terms(self, terms: list[Term]) -> None:
         self.terms.extend(terms)
+
+    def get_conditioned_terms(self, condition: Callable) -> list[Term]:
+        return [term for term in self.terms if condition(term)]
+
+    def have_variable_terms(self) -> bool:
+        return any(term.get_variable() is not None for term in self.terms)
 
     def multiply_by_number(self, number: str, sign: str) -> None:
         for term in self.terms:

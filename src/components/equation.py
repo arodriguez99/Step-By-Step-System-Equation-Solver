@@ -1,8 +1,10 @@
 from copy import deepcopy
+from functools import partial
 
 from src.components.expression import Expression
 from src.components.term import Term
 from src.logger.logger import Logger
+from src.utils.exceptions import InfiniteSolutionsError, NoSolutionsError
 
 
 class Equation:
@@ -29,19 +31,31 @@ class Equation:
         return self.left
 
     def is_both_sides_equal(self) -> bool:
-        self.left.simplify()
-        self.right.simplify()
         return self.left == self.right
 
+    def check_no_solution(self) -> bool:
+        if self.left.have_variable_terms() or self.right.have_variable_terms():
+            return False
+        return not self.is_both_sides_equal()
+
+    def _check_special_cases(self) -> None:
+        if self.is_both_sides_equal():
+            raise InfiniteSolutionsError(self)
+        if self.check_no_solution():
+            raise NoSolutionsError(self)
+
     def isolate_variable(self, variable_name: str) -> "Equation":
-        left_copy = deepcopy(self.left)
-        right_copy = deepcopy(self.right)
-        for term in left_copy:
-            if term.get_variable() != variable_name:
-                self.send_right(term)
-        for term in right_copy:
-            if term.get_variable() == variable_name:
-                self.send_left(term)
+        left_copy, right_copy = deepcopy(self.left), deepcopy(self.right)
+
+        def _condition(t: Term, *, inversed: bool = False) -> bool:
+            return inversed != (t.get_variable() != variable_name)
+
+        left_terms = left_copy.get_conditioned_terms(_condition)
+        for term in left_terms:
+            self.send_right(term)
+        right_terms = right_copy.get_conditioned_terms(partial(_condition, inversed=True))
+        for term in right_terms:
+            self.send_left(term)
         simplified_left = self.left.simplify()
         if simplified_left:
             self.logger.info("Simplificar lado izquierdo: ", first_of_row=True)
@@ -50,12 +64,12 @@ class Equation:
         if simplified_right:
             self.logger.info("Simplificar lado derecho: ", first_of_row=True)
             self.logger.show_math(self)
+        self._check_special_cases()
         if len(self.left) != 1:
             msg = f"Something wrong happened during isolation of {variable_name}"
             raise ValueError(msg)
-        isolated_term = self.left[0]
-        coefficient = isolated_term.get_coefficient()
-        sign = isolated_term.get_sign()
+        coefficient = self.left[0].get_coefficient()
+        sign = self.left[0].get_sign()
         if coefficient != 0 and (coefficient != 1 or sign == "-"):
             self.right.multiply_by_number("(1)/(" + str(coefficient) + ")", sign)
             self.left[0].delete_coefficient()
@@ -93,8 +107,12 @@ class Equation:
         self.left.substitute(variable, deepcopy(expression), logger)
         self.right.substitute(variable, deepcopy(expression), logger)
 
-    def simplify(self) -> bool:
-        return self.left.simplify() or self.right.simplify()
+    def simplify(self, check_solutions: bool = True) -> bool:  # noqa: FBT001, FBT002
+        left_simplified = self.left.simplify()
+        right_simplified = self.right.simplify()
+        if check_solutions:
+            self._check_special_cases()
+        return left_simplified or right_simplified
 
     def multiply_by_number(self, number: str, sign: str) -> None:
         self.left.multiply_by_number(number, sign)

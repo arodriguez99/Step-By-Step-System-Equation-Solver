@@ -30,6 +30,7 @@ class LatexLogger(Logger):
         self.doc.preamble.append(Command("date", NoEscape(r"\today")))
         self.doc.append(NoEscape(r"\maketitle"))
         self.itemizer_ctx, self.itemizer = [], []
+        self.actual_header = None
 
     def show_math(self, math_term: object, end_text: str = "\n") -> None:
         self.doc.append(Math(data=deepcopy(math_term), inline=True))
@@ -48,6 +49,8 @@ class LatexLogger(Logger):
 
     def exit_section(self, section: object) -> None:
         cast("Any", section).__exit__(None, None, None)
+        if section == self.actual_header:
+            self.actual_header = None
 
     def enter_itemize(self) -> None:
         itemizer_ctx = self.doc.create(Itemize())
@@ -80,10 +83,29 @@ class LatexLogger(Logger):
         self.show_math(equation1)
         self.doc.append(MediumText("Equación 2: "))
         self.show_math(equation2)
+        self.actual_header = section
         return section
 
     def log_result(self, math_term: object) -> None:
         self.doc.append(Math(data=deepcopy(math_term)))
+
+    def log_no_solutions(self, equation: object) -> None:
+        subsection = self.enter_section("No hay solución!\n", 2)
+        self.info(
+            "Como hemos llegado a un punto donde los dos lados de la equación son diferentes:"
+        )
+        self.log_result(equation)
+        self.info("Podemos concluir que el sistema de equaciones no tiene ninguna solución!")
+        self.exit_section(subsection)
+        self.exit_section(self.actual_header)
+
+    def log_inf_solutions(self, equation: object) -> None:
+        subsection = self.enter_section("Hay infinitas soluciones!\n", 2)
+        self.info("Como hemos llegado a un punto donde los dos lados de la equación son iguales:")
+        self.log_result(equation)
+        self.info("Podemos concluir que el sistema de equaciones tiene infinitas soluciones!")
+        self.exit_section(subsection)
+        self.exit_section(self.actual_header)
 
     def log_solution(
         self,

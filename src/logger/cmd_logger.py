@@ -56,6 +56,34 @@ class CmdLogger(Logger):
     ) -> None:
         self.logger.info("  %s = %s & %s = %s\n\n", variable, solution1, other_variable, solution2)
 
+    def log_no_solutions(self, equation: object) -> None:
+        subsection = self.enter_section("No hay solución!", 2)
+        self.info(
+            "Como hemos llegado a un punto donde los dos lados de la equación son diferentes:\n",
+            first_of_row=True,
+        )
+        self.log_result(equation)
+        self.info(
+            "Podemos concluir que el sistema de equaciones no tiene ninguna solución!\n\n",
+            first_of_row=True,
+        )
+        self.exit_section(subsection)
+        self.exit_section(subsection)
+
+    def log_inf_solutions(self, equation: object) -> None:
+        subsection = self.enter_section("Hay infinitas soluciones!", 2)
+        self.info(
+            "Como hemos llegado a un punto donde los dos lados de la equación son iguales:\n",
+            first_of_row=True,
+        )
+        self.log_result(equation)
+        self.info(
+            "Podemos concluir que el sistema de equaciones tiene infinitas soluciones!\n\n",
+            first_of_row=True,
+        )
+        self.exit_section(subsection)
+        self.exit_section(subsection)
+
     def enter_section(self, section_name: str, level: int, label: str = "") -> object | None:  # noqa: ARG002
         self.info(" " * self.level[-1] + "\n%s\n", section_name)
         self.level.append(level)
