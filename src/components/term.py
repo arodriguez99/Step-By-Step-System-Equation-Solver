@@ -1,6 +1,8 @@
 from copy import deepcopy
 from fractions import Fraction
-from typing import TYPE_CHECKING
+from functools import lru_cache
+from importlib import import_module
+from typing import TYPE_CHECKING, cast
 
 from pylatex.utils import NoEscape
 
@@ -11,51 +13,48 @@ if TYPE_CHECKING:
     from src.components.expression import Expression
 
 
+@lru_cache(maxsize=1)
+def _expression_class() -> type["Expression"]:
+    module = import_module("src.components.expression")
+    return module.Expression
+
+
 class Term:
-    def __init__(self, positive_term_str: str, *, positive: bool = True) -> None:
-        variable: str | None = None
-        for index in [0, -1]:
-            if not positive_term_str[index].isalpha():
-                continue
-            variable = positive_term_str[index]
-            coefficient = (
-                1
-                if len(positive_term_str) <= 1
-                else (positive_term_str[:-1] if index else positive_term_str[1:])
-            )
-            break
-        else:
-            coefficient = positive_term_str
-        self.variable = variable
-        self.coefficient = eval_with_fractions(coefficient)
-        self.sign = "+" if positive else "-"
-        if self.coefficient < 0:
-            msg = "Term coefficient must be non-negative"
+    def __init__(self, term_str: str) -> None:
+        self.variable: str = ""
+        if "x" in term_str and "y" in term_str:
+            msg = f"Term '{term_str}' musn't have more than one variable"
             raise ValueError(msg)
+        for var in ["x", "y"]:
+            if var in term_str:
+                self.variable += var
+                term_str = term_str.replace(var, "")
+                break
+
+        normalized_term = term_str or "1"
+        if normalized_term == "+":
+            normalized_term = "1"
+        elif normalized_term == "-":
+            normalized_term = "-1"
+        self.coefficient = eval_with_fractions(normalized_term)
 
     def get_coefficient(self) -> Fraction:
         return self.coefficient
 
-    def get_sign(self) -> str:
-        return self.sign
-
-    def get_variable(self) -> str | None:
+    def get_variable(self) -> str:
         return self.variable
 
-    def get_variable_str(self) -> str:
-        return str(self.variable) if self.variable else ""
+    def get_sign(self) -> str:
+        return "-" if self.coefficient < 0 else "+"
 
     def flip_sign(self) -> None:
-        self.sign = "+" if self.sign == "-" else "-"
+        self.coefficient *= -1
 
-    def multiply_by_number(self, number: str, sign: str) -> None:
-        factor = eval_with_fractions(number)
-        if factor < 0:
-            msg = "Number to be multiplied must be non-negative"
-            raise ValueError(msg)
-        self.coefficient *= factor
-        if sign == "-":
-            self.flip_sign()
+    def get_variable_str(self) -> str:
+        return self.variable
+
+    def multiply_by_number(self, number: str) -> None:
+        self.coefficient *= eval_with_fractions(number)
 
     def substitute_by_expression(
         self, expression: "Expression", logger: Logger | None
@@ -75,7 +74,7 @@ class Term:
             logger.enter_itemize()
         for term in expression_to_modify:
             old_term = deepcopy(term)
-            term.multiply_by_number(str(self.coefficient), self.sign)
+            term.multiply_by_number(str(self.get_coefficient()))
             term_str = term.__str__(no_sign=True) if term.get_sign() == "+" else str(term)
             old_term_str = (
                 old_term.__str__(no_sign=True) if old_term.get_sign() == "+" else str(old_term)
@@ -89,45 +88,86 @@ class Term:
 
     def delete_coefficient(self) -> None:
         self.coefficient = Fraction(1)
-        self.sign = "+"
 
     def copy(self) -> "Term":
         return deepcopy(self)
 
     def __str__(self, no_sign: bool = False, no_variable: bool = False) -> str:  # noqa: FBT001, FBT002
-        coeff = self.coefficient
-        if not no_variable and self.variable:
+        coefficient = str(abs(self.coefficient))
+        variable = ""
+        if not no_variable and self.variable != "":
             variable = self.variable
-            coeff = self.coefficient if self.coefficient != 1 else ""
-        else:
-            variable = ""
-        sign = "" if no_sign else self.sign
-        return sign + str(coeff) + variable
+            coefficient = str(coefficient) if abs(self.coefficient) != 1 else ""
+        if not no_sign and self.get_sign() == "-":
+            coefficient = "-" + coefficient
+        elif not no_sign and self.get_sign() == "+":
+            coefficient = "+" + coefficient
+        return coefficient + variable
 
-    def __add__(self, other: "Term") -> "Term":
-        if self.variable is not None:
-            if other.variable is not None and self.variable != other.variable:
-                msg = "Cannot add two terms of different variables"
+    def __add__(self, other: "Term | Expression") -> "Term | Expression":
+        expression_cls = _expression_class()
+        if isinstance(other, Term):
+            same_kind = True
+            if self.variable is not None:
+                if other.variable is not None and self.variable != other.variable:
+                    same_kind = False
+                if other.variable is None:
+                    same_kind = False
+            elif other.variable is not None:
+                same_kind = False
+            if not same_kind:
+                return expression_cls.from_list([self, other])
+            number = eval_with_fractions(str(self.coefficient) + "+" + str(other.coefficient))
+            return Term(str(number) + self.get_variable_str())
+
+        if isinstance(other, expression_cls):
+            other_copy = deepcopy(other)
+            other_copy.append_term(self)
+            return other_copy
+
+        return NotImplemented
+
+    def __radd__(self, other: "Expression") -> "Term | Expression":
+        return self.__add__(other)
+
+    def __mul__(self, other: "Term | Expression") -> "Term | Expression":
+        expression_cls = _expression_class()
+        if isinstance(other, Term):
+            if self.variable and other.variable:
+                msg = "Can't multiply two terms that have variables, equations have to be linear."
                 raise ValueError(msg)
-            if other.variable is None:
-                msg = "Cannot add two terms if one of them have a variable and the other not"
+            new_coefficient = self.coefficient * other.coefficient
+            variable = self.variable + other.variable
+            return Term(str(new_coefficient) + variable)
+
+        if isinstance(other, expression_cls):
+            new_terms = cast("list[Term]", [self * term for term in other.get_terms()])
+            return expression_cls.from_list(new_terms)
+
+        return NotImplemented
+
+    def __rmul__(self, other: "Expression") -> "Term | Expression":
+        return self.__mul__(other)
+
+    def __truediv__(self, other: "Term") -> "Term":
+        if isinstance(other, Term):
+            if other.variable:
+                msg = "Can't divide with a term that have variables, equations have to be linear."
                 raise ValueError(msg)
-        elif other.variable is not None:
-            msg = "Cannot add two terms if one of them have a variable and the other not"
-            raise ValueError(msg)
-        number = eval_with_fractions(
-            self.sign + str(self.coefficient) + other.sign + str(other.coefficient),
-        )
-        return Term(str(abs(number)) + self.get_variable_str(), positive=number >= 0)
+            new_coefficient = self.coefficient / other.coefficient
+            return Term(str(new_coefficient) + self.variable)
+        return NotImplemented
+
+    def __rtruediv__(self, other: "Expression") -> "Expression":
+        expression_cls = _expression_class()
+        return expression_cls.from_list([term / term for term in other])
 
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, Term):
             return False
         if self.variable != other.variable:
             return False
-        if self.coefficient != other.coefficient:
-            return False
-        return self.sign == other.sign
+        return self.get_coefficient() == other.get_coefficient()
 
     def __hash__(self) -> int:
-        return hash(self.sign + str(self.coefficient) + (self.variable or ""))
+        return hash((self.get_coefficient(), self.variable))

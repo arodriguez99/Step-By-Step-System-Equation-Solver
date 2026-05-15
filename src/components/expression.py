@@ -17,11 +17,11 @@ class Expression:
             if "-" in term_str:
                 terms_str = term_str.split("-")
                 if terms_str[0]:
-                    self.terms.append(Term(terms_str[0], positive=True))
+                    self.terms.append(Term(terms_str[0]))
                 for t in terms_str[1:]:
-                    self.terms.append(Term(t, positive=False))
+                    self.terms.append(Term("-" + t))
             else:
-                self.terms.append(Term(term_str, positive=True))
+                self.terms.append(Term(term_str))
         self.simplify()
 
     @classmethod
@@ -42,35 +42,30 @@ class Expression:
     def add_terms(self, terms: list[Term]) -> None:
         self.terms.extend(terms)
 
+    def get_terms(self) -> list[Term]:
+        return self.terms
+
     def get_conditioned_terms(self, condition: Callable) -> list[Term]:
         return [term for term in self.terms if condition(term)]
 
     def have_variable_terms(self) -> bool:
-        return any(term.get_variable() is not None for term in self.terms)
+        return any(term.get_variable() != "" for term in self.terms)
 
-    def multiply_by_number(self, number: str, sign: str) -> None:
+    def multiply_by_number(self, number: str) -> None:
         for term in self.terms:
-            term.multiply_by_number(number, sign)
+            term.multiply_by_number(number)
 
     def simplify(self) -> bool:
-        number_term = Term("0", positive=True)
-        variable1_term = Term("0x", positive=True)
-        variable2_term = Term("0y", positive=True)
+        grouped_terms: dict[str, Term] = {
+            "x": Term("0x"),
+            "y": Term("0y"),
+            "": Term("0"),
+        }
         for term in self.terms:
             variable = term.get_variable()
-            if variable is None:
-                number_term += term
-            elif variable == "x":
-                variable1_term += term
-            else:
-                variable2_term += term
-        new_terms = []
-        if variable1_term.coefficient != 0:
-            new_terms.append(variable1_term)
-        if variable2_term.coefficient != 0:
-            new_terms.append(variable2_term)
-        if number_term.coefficient != 0:
-            new_terms.append(number_term)
+            grouped_terms[variable] += term
+        new_terms = [grouped_terms["x"], grouped_terms["y"], grouped_terms[""]]
+        new_terms = [term for term in new_terms if term.get_coefficient() != 0]
         if self.terms == new_terms:
             return False
         self.terms = new_terms
@@ -86,8 +81,15 @@ class Expression:
     def copy(self) -> "Expression":
         return deepcopy(self)
 
-    def __add__(self, other: "Expression") -> "Expression":
-        return Expression.from_list(self.terms + other.terms)
+    def __add__(self, other: "Term | Expression") -> "Expression":
+        other_terms = []
+        if isinstance(other, Term):
+            other_terms = [other]
+        if isinstance(other, Expression):
+            other_terms = other.terms
+        else:
+            return NotImplemented
+        return Expression.from_list(self.terms + other_terms)
 
     def __str__(self) -> str:
         if len(self.terms):

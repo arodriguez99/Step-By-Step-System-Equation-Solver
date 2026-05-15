@@ -44,8 +44,8 @@ def reduction(  # noqa: PLR0915
         equation1_last_step = deepcopy(equation1)
 
     with logger.section(f"Igualar los coeficientes de {variable}:", 2):
-        coeff1 = term_variable1.get_coefficient()
-        coeff2 = term_variable2.get_coefficient()
+        coeff1 = abs(term_variable1.get_coefficient())
+        coeff2 = abs(term_variable2.get_coefficient())
         both_integers = int(coeff1) == coeff1 and int(coeff2) == coeff2
         if both_integers:
             value = math.lcm(int(coeff1), int(coeff2))
@@ -95,7 +95,7 @@ def reduction(  # noqa: PLR0915
             deepcopy(equation1),
             deepcopy(equation2),
         )
-        equation1.multiply_by_number(str(multiplier1), "+")
+        equation1.multiply_by_number(str(multiplier1))
         logger.info("Equación 1:\n", first_of_row=True)
         logger.log_result(
             [
@@ -108,7 +108,7 @@ def reduction(  # noqa: PLR0915
                 equation1,
             ]
         )
-        equation2.multiply_by_number(str(multiplier2), "+")
+        equation2.multiply_by_number(str(multiplier2))
         logger.info("Equación 2:\n", first_of_row=True)
         logger.log_result(
             [
@@ -135,8 +135,7 @@ def reduction(  # noqa: PLR0915
             first_of_row=True,
         )
         if not is_addition:
-            equation2.left.multiply_by_number("1", "-")
-            equation2.right.multiply_by_number("1", "-")
+            equation2.multiply_by_number("-1")
         new_left = equation1.left + equation2.left
         new_right = equation1.right + equation2.right
         equation3 = Equation(new_left, new_right, logger)

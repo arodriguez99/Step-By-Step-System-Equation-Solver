@@ -119,4 +119,8 @@ def assert_matches_snapshot(actual: str, backend: str, snapshot_name: str, exten
     snapshots_root = Path(__file__).parent / "snapshots" / backend
     expected_file = snapshots_root / f"{snapshot_name}.{extension}"
     expected = expected_file.read_text(encoding="utf-8")
-    ensure(normalize_snapshot_text(actual) == normalize_snapshot_text(expected))
+    ensure(
+        (_actual := normalize_snapshot_text(actual))
+        == (_expected := normalize_snapshot_text(expected)),
+        f"actual={_actual!r}, expected={_expected!r}",
+    )

@@ -63,8 +63,6 @@ def _evaluate_expression(
             value *= x_value
         elif variable == "y":
             value *= y_value
-        if term.get_sign() == "-":
-            value *= -1
         total += value
     return total
 
@@ -81,8 +79,8 @@ def assert_solution_satisfies_system(
     rhs1 = _evaluate_expression(equation1.get_right(), x_solution, y_solution)
     lhs2 = _evaluate_expression(equation2.get_left(), x_solution, y_solution)
     rhs2 = _evaluate_expression(equation2.get_right(), x_solution, y_solution)
-    ensure(lhs1 == rhs1)
-    ensure(lhs2 == rhs2)
+    ensure((_actual := lhs1) == (_expected := rhs1), f"actual={_actual!r}, expected={_expected!r}")
+    ensure((_actual := lhs2) == (_expected := rhs2), f"actual={_actual!r}, expected={_expected!r}")
 
 
 class TestSubstitution:
@@ -97,7 +95,10 @@ class TestSubstitution:
 
         result = substitution(equation1, equation2, variable, logger, start_one=True)
 
-        ensure(result == (x_solution, y_solution))
+        ensure(
+            (_actual := result) == (_expected := (x_solution, y_solution)),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
         assert_solution_satisfies_system(eq1, eq2, logger, *result)
 
     @pytest.mark.parametrize("system", SYSTEMS)
@@ -111,7 +112,10 @@ class TestSubstitution:
 
         result = substitution(equation1, equation2, variable, logger, start_one=False)
 
-        ensure(result == (x_solution, y_solution))
+        ensure(
+            (_actual := result) == (_expected := (x_solution, y_solution)),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
         assert_solution_satisfies_system(eq1, eq2, logger, *result)
 
     def test_substitution_does_not_mutate_originals(self, logger: NullLogger) -> None:
@@ -121,8 +125,14 @@ class TestSubstitution:
 
         substitution(equation1, equation2, "x", logger, start_one=True)
 
-        ensure(str(equation1) == equation1_before)
-        ensure(str(equation2) == equation2_before)
+        ensure(
+            (_actual := str(equation1)) == (_expected := equation1_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+        ensure(
+            (_actual := str(equation2)) == (_expected := equation2_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
 
 
 class TestEqualization:
@@ -137,7 +147,10 @@ class TestEqualization:
 
         result = equalization(equation1, equation2, variable, logger)
 
-        ensure(result == (x_solution, y_solution))
+        ensure(
+            (_actual := result) == (_expected := (x_solution, y_solution)),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
         assert_solution_satisfies_system(eq1, eq2, logger, *result)
 
     def test_equalization_does_not_mutate_originals(self, logger: NullLogger) -> None:
@@ -147,8 +160,14 @@ class TestEqualization:
 
         equalization(equation1, equation2, "x", logger)
 
-        ensure(str(equation1) == equation1_before)
-        ensure(str(equation2) == equation2_before)
+        ensure(
+            (_actual := str(equation1)) == (_expected := equation1_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+        ensure(
+            (_actual := str(equation2)) == (_expected := equation2_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
 
 
 class TestReduction:
@@ -163,7 +182,10 @@ class TestReduction:
 
         result = reduction(equation1, equation2, variable, logger)
 
-        ensure(result == (x_solution, y_solution))
+        ensure(
+            (_actual := result) == (_expected := (x_solution, y_solution)),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
         assert_solution_satisfies_system(eq1, eq2, logger, *result)
 
     def test_reduction_missing_variable_raises(self, logger: NullLogger) -> None:
@@ -178,8 +200,14 @@ class TestReduction:
 
         reduction(equation1, equation2, "x", logger)
 
-        ensure(str(equation1) == equation1_before)
-        ensure(str(equation2) == equation2_before)
+        ensure(
+            (_actual := str(equation1)) == (_expected := equation1_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+        ensure(
+            (_actual := str(equation2)) == (_expected := equation2_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
 
 
 class TestAllMethodsConsistency:
@@ -200,9 +228,18 @@ class TestAllMethodsConsistency:
         )
         reduction_result = reduction(*make_system(eq1, eq2, logger), variable, logger)
 
-        ensure(substitution_result == expected)
-        ensure(equalization_result == expected)
-        ensure(reduction_result == expected)
+        ensure(
+            (_actual := substitution_result) == (_expected := expected),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+        ensure(
+            (_actual := equalization_result) == (_expected := expected),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+        ensure(
+            (_actual := reduction_result) == (_expected := expected),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
 
 
 METHODS = {
@@ -263,28 +300,40 @@ class TestCheckSolution:
 
         result = check_solution(equation1, equation2, x_solution, y_solution, logger)
 
-        ensure(result is True)
+        ensure(
+            (_actual := result) is (_expected := True),
+            f"actual={_actual!r}, expected_identity={_expected!r}",
+        )
 
     def test_returns_false_for_wrong_x_solution(self, logger: NullLogger) -> None:
         equation1, equation2 = make_system("x+y=10", "x-y=4", logger)
 
         result = check_solution(equation1, equation2, Fraction(99), Fraction(3), logger)
 
-        ensure(result is False)
+        ensure(
+            (_actual := result) is (_expected := False),
+            f"actual={_actual!r}, expected_identity={_expected!r}",
+        )
 
     def test_returns_false_for_wrong_y_solution(self, logger: NullLogger) -> None:
         equation1, equation2 = make_system("x+y=10", "x-y=4", logger)
 
         result = check_solution(equation1, equation2, Fraction(7), Fraction(99), logger)
 
-        ensure(result is False)
+        ensure(
+            (_actual := result) is (_expected := False),
+            f"actual={_actual!r}, expected_identity={_expected!r}",
+        )
 
     def test_returns_false_for_both_solutions_wrong(self, logger: NullLogger) -> None:
         equation1, equation2 = make_system("2x+3y=1", "x-y=3", logger)
 
         result = check_solution(equation1, equation2, Fraction(0), Fraction(0), logger)
 
-        ensure(result is False)
+        ensure(
+            (_actual := result) is (_expected := False),
+            f"actual={_actual!r}, expected_identity={_expected!r}",
+        )
 
     def test_does_not_mutate_original_equations(self, logger: NullLogger) -> None:
         equation1, equation2 = make_system("x+y=10", "x-y=4", logger)
@@ -293,5 +342,11 @@ class TestCheckSolution:
 
         check_solution(equation1, equation2, Fraction(7), Fraction(3), logger)
 
-        ensure(str(equation1) == equation1_before)
-        ensure(str(equation2) == equation2_before)
+        ensure(
+            (_actual := str(equation1)) == (_expected := equation1_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+        ensure(
+            (_actual := str(equation2)) == (_expected := equation2_before),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )

@@ -69,12 +69,12 @@ class Equation:
             msg = f"Something wrong happened during isolation of {variable_name}"
             raise ValueError(msg)
         coefficient = self.left[0].get_coefficient()
-        sign = self.left[0].get_sign()
-        if coefficient != 0 and (coefficient != 1 or sign == "-"):
-            self.right.multiply_by_number("(1)/(" + str(coefficient) + ")", sign)
+        if coefficient not in {0, 1}:
+            multiplier = "(1)/(" + str(coefficient) + ")"
+            self.right.multiply_by_number(multiplier)
             self.left[0].delete_coefficient()
             self.logger.info("Dividir lado derecho entre ", first_of_row=True)
-            self.logger.show_math((sign if sign == "-" else "") + str(coefficient), end_text="")
+            self.logger.show_math(coefficient, end_text="")
             self.logger.info(": ")
             self.logger.show_math(self)
         return self
@@ -114,9 +114,9 @@ class Equation:
             self._check_special_cases()
         return left_simplified or right_simplified
 
-    def multiply_by_number(self, number: str, sign: str) -> None:
-        self.left.multiply_by_number(number, sign)
-        self.right.multiply_by_number(number, sign)
+    def multiply_by_number(self, number: str) -> None:
+        self.left.multiply_by_number(number)
+        self.right.multiply_by_number(number)
 
     def copy(self) -> "Equation":
         return deepcopy(self)
