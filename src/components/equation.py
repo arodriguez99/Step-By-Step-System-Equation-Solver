@@ -14,12 +14,20 @@ class Equation:
         self.logger = logger
 
     @classmethod
-    def parse_equation(cls, equation_str: str, logger: Logger) -> "Equation":
+    def parse_equation(
+        cls,
+        equation_str: str,
+        logger: Logger,
+        *,
+        log_parsing: bool = True,
+    ) -> "Equation":
         left, right = equation_str.replace(" ", "").split("=")
-        logger.enter_itemize()
-        left = Expression(left, logger)
-        right = Expression(right, logger)
-        logger.exit_itemize()
+        if log_parsing:
+            logger.enter_itemize()
+        left = Expression(left, logger if log_parsing else None)
+        right = Expression(right, logger if log_parsing else None)
+        if log_parsing:
+            logger.exit_itemize()
         return cls(left, right, logger)
 
     def get_terms_variable(self, variable_name: str) -> list[tuple[Term, bool]]:

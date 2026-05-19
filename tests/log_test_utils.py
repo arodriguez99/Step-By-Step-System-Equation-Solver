@@ -20,8 +20,8 @@ INF_SOL_EQ2 = "2x+2y=2"
 
 def make_equations(logger: object) -> tuple[Equation, Equation]:
     return (
-        Equation.parse_equation(EQ1, logger),
-        Equation.parse_equation(EQ2, logger),
+        Equation.parse_equation(EQ1, logger, log_parsing=False),
+        Equation.parse_equation(EQ2, logger, log_parsing=False),
     )
 
 
@@ -86,14 +86,14 @@ def _run_pipeline_with_error_handling(
 
 
 def run_no_solutions(logger: object) -> None:
-    equation1 = Equation.parse_equation(NO_SOL_EQ1, logger)
-    equation2 = Equation.parse_equation(NO_SOL_EQ2, logger)
+    equation1 = Equation.parse_equation(NO_SOL_EQ1, logger, log_parsing=False)
+    equation2 = Equation.parse_equation(NO_SOL_EQ2, logger, log_parsing=False)
     _run_pipeline_with_error_handling(equation1, equation2, logger)
 
 
 def run_infinite_solutions(logger: object) -> None:
-    equation1 = Equation.parse_equation(INF_SOL_EQ1, logger)
-    equation2 = Equation.parse_equation(INF_SOL_EQ2, logger)
+    equation1 = Equation.parse_equation(INF_SOL_EQ1, logger, log_parsing=False)
+    equation2 = Equation.parse_equation(INF_SOL_EQ2, logger, log_parsing=False)
     _run_pipeline_with_error_handling(equation1, equation2, logger)
 
 
