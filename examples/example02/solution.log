@@ -1,31 +1,47 @@
+Procesamiento de las expresiones algebraicas
+Equación 1.) 5+x2/3=7y-3x
+Equación 2.) y+4/5*x=3y+5
+
+Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
+  Dividir 2x entre 3 = (2/3)x
+  Sumar 5 más (2/3)x = 5 + (2/3)x
+  Restar 7y menos 3x = 7y - 3x
+  (2/3)x + 5 = -3x + 7y
+
+  Dividir 4 entre 5 = 4/5
+  Multiplicar 4/5 por x = (4/5)x
+  Sumar y más (4/5)x = y + (4/5)x
+  Sumar 3y más 5 = 3y + 5
+  (4/5)x + y = 3y + 5
+
 Método de sustitución sobre x
-Equación 1.) 2/3x + 5 = -3x + 7y
-Equación 2.) 4/5x + y = 3y + 5
+Equación 1.) (2/3)x + 5 = -3x + 7y
+Equación 2.) (4/5)x + y = 3y + 5
 
 Aislar x en Ec1:
-  Mover 5 a la derecha (cambiar signo): 2/3x = -3x + 7y - 5
-  Mover -3x a la izquierda (cambiar signo): 2/3x + 3x = 7y - 5
-  Simplificar lado izquierdo: 11/3x = 7y - 5
-  Dividir lado derecho entre 11/3: x = 21/11y - 15/11
-    x = 21/11y - 15/11
+  Mover 5 a la derecha (cambiar signo): (2/3)x = -3x + 7y - 5
+  Mover -3x a la izquierda (cambiar signo): (2/3)x + 3x = 7y - 5
+  Simplificar lado izquierdo: (11/3)x = 7y - 5
+  Dividir lado derecho entre 11/3: x = (21/11)y - 15/11
+    x = (21/11)y - 15/11
 
 Sustituir x en Ec2:
-  Sustituyendo x por (21/11y - 15/11) en el término 4/5x: 4/5·(21/11y - 15/11)
-    Multiplicar 4/5 por 21/11y: 84/55y
+  Sustituyendo x por ((21/11)y - 15/11) en el término (4/5)x: 4/5·((21/11)y - 15/11)
+    Multiplicar 4/5 por (21/11)y: (84/55)y
     Multiplicar 4/5 por -15/11: -12/11
-    Resultado = 84/55y - 12/11
-    y + 84/55y - 12/11 = 3y + 5
+    Resultado = (84/55)y - 12/11
+    y + (84/55)y - 12/11 = 3y + 5
 
 Aislar y en Ec2:
-  Mover -12/11 a la derecha (cambiar signo): y + 84/55y = 3y + 5 + 12/11
-  Mover 3y a la izquierda (cambiar signo): y + 84/55y - 3y = 5 + 12/11
-  Simplificar lado izquierdo: -26/55y = 5 + 12/11
-  Simplificar lado derecho: -26/55y = 67/11
+  Mover -12/11 a la derecha (cambiar signo): y + (84/55)y = 3y + 5 + 12/11
+  Mover 3y a la izquierda (cambiar signo): y + (84/55)y - 3y = 5 + 12/11
+  Simplificar lado izquierdo: (-26/55)y = 5 + 12/11
+  Simplificar lado derecho: (-26/55)y = 67/11
   Dividir lado derecho entre -26/55: y = -335/26
     y = -335/26
 
 Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (-335/26) en el término 21/11y: 21/11·(-335/26)
+  Sustituyendo y por (-335/26) en el término (21/11)y: 21/11·(-335/26)
     Multiplicar 21/11 por -335/26: -7035/286
     Resultado = -7035/286
     x = -15/11 - 7035/286
@@ -36,35 +52,35 @@ Solución de la substitución:
   x = -675/26 & y = -335/26
 
 Método de igualación sobre x
-Equación 1.) 2/3x + 5 = -3x + 7y
-Equación 2.) 4/5x + y = 3y + 5
+Equación 1.) (2/3)x + 5 = -3x + 7y
+Equación 2.) (4/5)x + y = 3y + 5
 
 Aislar x en Ec1:
-  Mover 5 a la derecha (cambiar signo): 2/3x = -3x + 7y - 5
-  Mover -3x a la izquierda (cambiar signo): 2/3x + 3x = 7y - 5
-  Simplificar lado izquierdo: 11/3x = 7y - 5
-  Dividir lado derecho entre 11/3: x = 21/11y - 15/11
-    x = 21/11y - 15/11
+  Mover 5 a la derecha (cambiar signo): (2/3)x = -3x + 7y - 5
+  Mover -3x a la izquierda (cambiar signo): (2/3)x + 3x = 7y - 5
+  Simplificar lado izquierdo: (11/3)x = 7y - 5
+  Dividir lado derecho entre 11/3: x = (21/11)y - 15/11
+    x = (21/11)y - 15/11
 
 Aislar x en Ec2:
-  Mover y a la derecha (cambiar signo): 4/5x = 3y + 5 - y
-  Simplificar lado derecho: 4/5x = 2y + 5
-  Dividir lado derecho entre 4/5: x = 5/2y + 25/4
-    x = 5/2y + 25/4
+  Mover y a la derecha (cambiar signo): (4/5)x = 3y + 5 - y
+  Simplificar lado derecho: (4/5)x = 2y + 5
+  Dividir lado derecho entre 4/5: x = (5/2)y + 25/4
+    x = (5/2)y + 25/4
 
 Igualar ambas ecuaciones:
-    21/11y - 15/11 = 5/2y + 25/4
+    (21/11)y - 15/11 = (5/2)y + 25/4
 
 Aislar y en esta nueva ecuación:
-  Mover -15/11 a la derecha (cambiar signo): 21/11y = 5/2y + 25/4 + 15/11
-  Mover 5/2y a la izquierda (cambiar signo): 21/11y - 5/2y = 25/4 + 15/11
-  Simplificar lado izquierdo: -13/22y = 25/4 + 15/11
-  Simplificar lado derecho: -13/22y = 335/44
+  Mover -15/11 a la derecha (cambiar signo): (21/11)y = (5/2)y + 25/4 + 15/11
+  Mover (5/2)y a la izquierda (cambiar signo): (21/11)y - (5/2)y = 25/4 + 15/11
+  Simplificar lado izquierdo: (-13/22)y = 25/4 + 15/11
+  Simplificar lado derecho: (-13/22)y = 335/44
   Dividir lado derecho entre -13/22: y = -335/26
     y = -335/26
 
 Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (-335/26) en el término 21/11y: 21/11·(-335/26)
+  Sustituyendo y por (-335/26) en el término (21/11)y: 21/11·(-335/26)
     Multiplicar 21/11 por -335/26: -7035/286
     Resultado = -7035/286
     x = -15/11 - 7035/286
@@ -75,14 +91,14 @@ Solución de la igualación:
   x = -675/26 & y = -335/26
 
 Método de reducción sobre x
-Equación 1.) 2/3x + 5 = -3x + 7y
-Equación 2.) 4/5x + y = 3y + 5
+Equación 1.) (2/3)x + 5 = -3x + 7y
+Equación 2.) (4/5)x + y = 3y + 5
 
 Llevar la x al mismo lado y simplificar las dos ecuaciones:
   En equación 1:
-  Mover -3x a la izquierda (cambiar signo): 2/3x + 5 + 3x = 7y
-    Equación 1: 11/3x + 5 = 7y
-    Equación 2: 4/5x + y = 3y + 5
+  Mover -3x a la izquierda (cambiar signo): (2/3)x + 5 + 3x = 7y
+    Equación 1: (11/3)x + 5 = 7y
+    Equación 2: (4/5)x + y = 3y + 5
 
 Igualar los coeficientes de x:
   Si alguno de los dos numeros no es entero (es una fracción):
@@ -93,33 +109,33 @@ Igualar los coeficientes de x:
 
 Multiplicar cada ecuación por su multiplicador:
   Equación 1:
-    4/5·(11/3x + 5 = 7y) ⇒ 44/15x + 4 = 28/5y
+    4/5·((11/3)x + 5 = 7y) ⇒ (44/15)x + 4 = (28/5)y
   Equación 2:
-    11/3·(4/5x + y = 3y + 5) ⇒ 44/15x + 11/3y = 11y + 55/3
+    11/3·((4/5)x + y = 3y + 5) ⇒ (44/15)x + (11/3)y = 11y + 55/3
 
 Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo +44/15x y +44/15x, se restarán las ecuaciones:
-    44/15x + 4 - 44/15x - 11/3y = 28/5y - 11y - 55/3
+  Como los coeficientes tienen el mismo signo (+44/15)x y (+44/15)x, se restarán las ecuaciones:
+    (44/15)x + 4 - (44/15)x - (11/3)y = (28/5)y - 11y - 55/3
   Simplificar la nueva equación para eleminar la variable x:
-    -11/3y + 4 = -27/5y - 55/3
+    -(11/3)y + 4 = -(27/5)y - 55/3
 
 Aislar y en esta nueva ecuación:
-  Mover 4 a la derecha (cambiar signo): -11/3y = -27/5y - 55/3 - 4
-  Mover -27/5y a la izquierda (cambiar signo): -11/3y + 27/5y = -55/3 - 4
-  Simplificar lado izquierdo: 26/15y = -55/3 - 4
-  Simplificar lado derecho: 26/15y = -67/3
+  Mover 4 a la derecha (cambiar signo): (-11/3)y = -(27/5)y - 55/3 - 4
+  Mover (-27/5)y a la izquierda (cambiar signo): -(11/3)y + (27/5)y = -55/3 - 4
+  Simplificar lado izquierdo: (26/15)y = -55/3 - 4
+  Simplificar lado derecho: (26/15)y = -67/3
   Dividir lado derecho entre 26/15: y = -335/26
     y = -335/26
 
-Sustituir y en la Ec1 (11/3x + 5 = 7y):
+Sustituir y en la Ec1 ((11/3)x + 5 = 7y):
   Sustituyendo y por (-335/26) en el término 7y: 7·(-335/26)
     Multiplicar 7 por -335/26: -2345/26
     Resultado = -2345/26
-    11/3x + 5 = -2345/26
+    (11/3)x + 5 = -2345/26
 
 Aislar x en Ec1:
-  Mover 5 a la derecha (cambiar signo): 11/3x = -2345/26 - 5
-  Simplificar lado derecho: 11/3x = -2475/26
+  Mover 5 a la derecha (cambiar signo): (11/3)x = -2345/26 - 5
+  Simplificar lado derecho: (11/3)x = -2475/26
   Dividir lado derecho entre 11/3: x = -675/26
     x = -675/26
 
@@ -127,8 +143,8 @@ Solución de la reducción:
   x = -675/26 & y = -335/26
 
 Comprobación de las soluciones
-Equación 1.) 2/3x + 5 = -3x + 7y
-Equación 2.) 4/5x + y = 3y + 5
+Equación 1.) (2/3)x + 5 = -3x + 7y
+Equación 2.) (4/5)x + y = 3y + 5
 
 Sustituir x por -675/26:
     5 - 225/13 = 7y + 2025/26

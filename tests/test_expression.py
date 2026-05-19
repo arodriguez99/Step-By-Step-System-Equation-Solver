@@ -2,6 +2,8 @@
 
 from fractions import Fraction
 
+import pytest
+
 from src.components.expression import Expression
 from src.components.term import Term
 from tests.checks import ensure
@@ -92,6 +94,46 @@ class TestExpressionConstruction:
             (_actual := len(expression)) == (_expected := THREE),
             f"actual={_actual!r}, expected={_expected!r}",
         )
+
+    def test_parse_complex_parentheses_unary_and_division(self) -> None:
+        expression_str = "(5x+89)+-6/2+(8*-4)*(7y+1x/3)-(-8y*3)/(6)/-1"
+        expected = "-(17/3)x - 228y + 86"
+        ensure(
+            (_actual := str(Expression(expression_str))) == (_expected := expected),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_parse_left_numeric_multiplication_with_parentheses(self) -> None:
+        ensure(
+            (_actual := str(Expression("2*(3x+4)"))) == (_expected := "6x + 8"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_parse_right_numeric_multiplication_with_parentheses(self) -> None:
+        ensure(
+            (_actual := str(Expression("(3x+4)*2"))) == (_expected := "6x + 8"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_parse_division_of_expression_by_number(self) -> None:
+        ensure(
+            (_actual := str(Expression("(6x+3)/(3)"))) == (_expected := "2x + 1"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_parse_division_by_variable_term_raises(self) -> None:
+        with pytest.raises(
+            ValueError,
+            match=r"divide with a term.*variables",
+        ):
+            _ = Expression("(6x+3)/(3x)")
+
+    def test_parse_nonlinear_multiplication_raises(self) -> None:
+        with pytest.raises(
+            ValueError,
+            match=r"multiply two terms.*variables",
+        ):
+            _ = Expression("x*y")
 
 
 class TestExpressionStringRepresentation:

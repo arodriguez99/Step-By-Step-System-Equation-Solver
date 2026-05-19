@@ -1,3 +1,20 @@
+Procesamiento de las expresiones algebraicas
+Equación 1.) 9/2-2x+y=3x+2
+Equación 2.) 2y-8/3=4x-y+1
+
+Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
+  Dividir 9 entre 2 = 9/2
+  Restar 9/2 menos 2x = 9/2 - 2x
+  Sumar 9/2 - 2x más y = 9/2 - 2x + y
+  Sumar 3x más 2 = 3x + 2
+  -2x + y + 9/2 = 3x + 2
+
+  Dividir 8 entre 3 = 8/3
+  Restar 2y menos 8/3 = 2y - 8/3
+  Restar 4x menos y = 4x - y
+  Sumar 4x - y más 1 = 4x - y + 1
+  2y - 8/3 = 4x - y + 1
+
 Método de sustitución sobre x
 Equación 1.) -2x + y + 9/2 = 3x + 2
 Equación 2.) 2y - 8/3 = 4x - y + 1
@@ -8,27 +25,27 @@ Aislar x en Ec1:
   Mover 3x a la izquierda (cambiar signo): -2x - 3x = 2 - y - 9/2
   Simplificar lado izquierdo: -5x = 2 - y - 9/2
   Simplificar lado derecho: -5x = -y - 5/2
-  Dividir lado derecho entre -5: x = 1/5y + 1/2
-    x = 1/5y + 1/2
+  Dividir lado derecho entre -5: x = (1/5)y + 1/2
+    x = (1/5)y + 1/2
 
 Sustituir x en Ec2:
-  Sustituyendo x por (1/5y + 1/2) en el término 4x: 4·(1/5y + 1/2)
-    Multiplicar 4 por 1/5y: 4/5y
+  Sustituyendo x por ((1/5)y + 1/2) en el término 4x: 4·((1/5)y + 1/2)
+    Multiplicar 4 por (1/5)y: (4/5)y
     Multiplicar 4 por 1/2: 2
-    Resultado = 4/5y + 2
-    2y - 8/3 = -y + 1 + 4/5y + 2
+    Resultado = (4/5)y + 2
+    2y - 8/3 = -y + 1 + (4/5)y + 2
 
 Aislar y en Ec2:
-  Mover -8/3 a la derecha (cambiar signo): 2y = -y + 1 + 4/5y + 2 + 8/3
-  Mover -y a la izquierda (cambiar signo): 2y + y = 1 + 4/5y + 2 + 8/3
-  Mover 4/5y a la izquierda (cambiar signo): 2y + y - 4/5y = 1 + 2 + 8/3
-  Simplificar lado izquierdo: 11/5y = 1 + 2 + 8/3
-  Simplificar lado derecho: 11/5y = 17/3
+  Mover -8/3 a la derecha (cambiar signo): 2y = -y + 1 + (4/5)y + 2 + 8/3
+  Mover -y a la izquierda (cambiar signo): 2y + y = 1 + (4/5)y + 2 + 8/3
+  Mover (4/5)y a la izquierda (cambiar signo): 2y + y - (4/5)y = 1 + 2 + 8/3
+  Simplificar lado izquierdo: (11/5)y = 1 + 2 + 8/3
+  Simplificar lado derecho: (11/5)y = 17/3
   Dividir lado derecho entre 11/5: y = 85/33
     y = 85/33
 
 Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (85/33) en el término 1/5y: 1/5·(85/33)
+  Sustituyendo y por (85/33) en el término (1/5)y: 1/5·(85/33)
     Multiplicar 1/5 por 85/33: 17/33
     Resultado = 17/33
     x = 1/2 + 17/33
@@ -48,30 +65,30 @@ Aislar x en Ec1:
   Mover 3x a la izquierda (cambiar signo): -2x - 3x = 2 - y - 9/2
   Simplificar lado izquierdo: -5x = 2 - y - 9/2
   Simplificar lado derecho: -5x = -y - 5/2
-  Dividir lado derecho entre -5: x = 1/5y + 1/2
-    x = 1/5y + 1/2
+  Dividir lado derecho entre -5: x = (1/5)y + 1/2
+    x = (1/5)y + 1/2
 
 Aislar x en Ec2:
   Mover 2y a la derecha (cambiar signo): -8/3 = 4x - y + 1 - 2y
   Mover -8/3 a la derecha (cambiar signo): 0 = 4x - y + 1 - 2y + 8/3
   Mover 4x a la izquierda (cambiar signo): -4x = -y + 1 - 2y + 8/3
   Simplificar lado derecho: -4x = -3y + 11/3
-  Dividir lado derecho entre -4: x = 3/4y - 11/12
-    x = 3/4y - 11/12
+  Dividir lado derecho entre -4: x = (3/4)y - 11/12
+    x = (3/4)y - 11/12
 
 Igualar ambas ecuaciones:
-    1/5y + 1/2 = 3/4y - 11/12
+    (1/5)y + 1/2 = (3/4)y - 11/12
 
 Aislar y en esta nueva ecuación:
-  Mover 1/2 a la derecha (cambiar signo): 1/5y = 3/4y - 11/12 - 1/2
-  Mover 3/4y a la izquierda (cambiar signo): 1/5y - 3/4y = -11/12 - 1/2
-  Simplificar lado izquierdo: -11/20y = -11/12 - 1/2
-  Simplificar lado derecho: -11/20y = -17/12
+  Mover 1/2 a la derecha (cambiar signo): (1/5)y = (3/4)y - 11/12 - 1/2
+  Mover (3/4)y a la izquierda (cambiar signo): (1/5)y - (3/4)y = -11/12 - 1/2
+  Simplificar lado izquierdo: (-11/20)y = -11/12 - 1/2
+  Simplificar lado derecho: (-11/20)y = -17/12
   Dividir lado derecho entre -11/20: y = 85/33
     y = 85/33
 
 Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (85/33) en el término 1/5y: 1/5·(85/33)
+  Sustituyendo y por (85/33) en el término (1/5)y: 1/5·(85/33)
     Multiplicar 1/5 por 85/33: 17/33
     Resultado = 17/33
     x = 1/2 + 17/33

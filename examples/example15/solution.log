@@ -1,0 +1,162 @@
+Procesamiento de las expresiones algebraicas
+Equación 1.) (9-3y)/8+2x=7
+Equación 2.) 3*(y-2)+x=4
+
+Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
+  Restar 9 menos 3y = 9 - 3y
+  Dividir 9 - 3y entre 8 = 9/8 - (3/8)y
+  Sumar 9/8 - (3/8)y más 2x = 9/8 - (3/8)y + 2x
+  2x - (3/8)y + 9/8 = 7
+
+  Restar y menos 2 = y - 2
+  Multiplicar 3 por y - 2 = 3y - 6
+  Sumar 3y - 6 más x = 3y - 6 + x
+  x + 3y - 6 = 4
+
+Método de sustitución sobre x
+Equación 1.) 2x - (3/8)y + 9/8 = 7
+Equación 2.) x + 3y - 6 = 4
+
+Aislar x en Ec1:
+  Mover (-3/8)y a la derecha (cambiar signo): 2x + 9/8 = 7 + (3/8)y
+  Mover 9/8 a la derecha (cambiar signo): 2x = 7 + (3/8)y - 9/8
+  Simplificar lado derecho: 2x = (3/8)y + 47/8
+  Dividir lado derecho entre 2: x = (3/16)y + 47/16
+    x = (3/16)y + 47/16
+
+Sustituir x en Ec2:
+  Sustituyendo x por ((3/16)y + 47/16) en el término x: 1·((3/16)y + 47/16)
+    Multiplicar 1 por (3/16)y: (3/16)y
+    Multiplicar 1 por 47/16: 47/16
+    Resultado = (3/16)y + 47/16
+    3y - 6 + (3/16)y + 47/16 = 4
+
+Aislar y en Ec2:
+  Mover -6 a la derecha (cambiar signo): 3y + (3/16)y + 47/16 = 4 + 6
+  Mover 47/16 a la derecha (cambiar signo): 3y + (3/16)y = 4 + 6 - 47/16
+  Simplificar lado izquierdo: (51/16)y = 4 + 6 - 47/16
+  Simplificar lado derecho: (51/16)y = 113/16
+  Dividir lado derecho entre 51/16: y = 113/51
+    y = 113/51
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (113/51) en el término (3/16)y: 3/16·(113/51)
+    Multiplicar 3/16 por 113/51: 113/272
+    Resultado = 113/272
+    x = 47/16 + 113/272
+Simplificar lado derecho de x = 47/16 + 113/272:
+    x = 57/17
+
+Solución de la substitución:
+  x = 57/17 & y = 113/51
+
+Método de igualación sobre x
+Equación 1.) 2x - (3/8)y + 9/8 = 7
+Equación 2.) x + 3y - 6 = 4
+
+Aislar x en Ec1:
+  Mover (-3/8)y a la derecha (cambiar signo): 2x + 9/8 = 7 + (3/8)y
+  Mover 9/8 a la derecha (cambiar signo): 2x = 7 + (3/8)y - 9/8
+  Simplificar lado derecho: 2x = (3/8)y + 47/8
+  Dividir lado derecho entre 2: x = (3/16)y + 47/16
+    x = (3/16)y + 47/16
+
+Aislar x en Ec2:
+  Mover 3y a la derecha (cambiar signo): x - 6 = 4 - 3y
+  Mover -6 a la derecha (cambiar signo): x = 4 - 3y + 6
+  Simplificar lado derecho: x = -3y + 10
+    x = -3y + 10
+
+Igualar ambas ecuaciones:
+    (3/16)y + 47/16 = -3y + 10
+
+Aislar y en esta nueva ecuación:
+  Mover 47/16 a la derecha (cambiar signo): (3/16)y = -3y + 10 - 47/16
+  Mover -3y a la izquierda (cambiar signo): (3/16)y + 3y = 10 - 47/16
+  Simplificar lado izquierdo: (51/16)y = 10 - 47/16
+  Simplificar lado derecho: (51/16)y = 113/16
+  Dividir lado derecho entre 51/16: y = 113/51
+    y = 113/51
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (113/51) en el término (3/16)y: 3/16·(113/51)
+    Multiplicar 3/16 por 113/51: 113/272
+    Resultado = 113/272
+    x = 47/16 + 113/272
+  Simplificar la equación (x = 47/16 + 113/272):
+    x = 57/17
+
+Solución de la igualación:
+  x = 57/17 & y = 113/51
+
+Método de reducción sobre x
+Equación 1.) 2x - (3/8)y + 9/8 = 7
+Equación 2.) x + 3y - 6 = 4
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+    Equación 1: 2x - (3/8)y + 9/8 = 7
+    Equación 2: x + 3y - 6 = 4
+
+Igualar los coeficientes de x:
+  Si los dos numeros son enteros (no fracciones):
+    El mínimo común múltiplo (m.c.m.) de 2 y 1 és 2 (ignorar el signo)
+    Calcular multiplicadores para cada ecuación (mcm/coeficiente):
+
+      Multiplicador de Ec1: m.c.m / coeficiente = 2 / 2 = 1
+      Multiplicador de Ec2: m.c.m / coeficiente = 2 / 1 = 2
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    1·(2x - (3/8)y + 9/8 = 7) ⇒ 2x - (3/8)y + 9/8 = 7
+  Equación 2:
+    2·(x + 3y - 6 = 4) ⇒ 2x + 6y - 12 = 8
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen el mismo signo +2x y +2x, se restarán las ecuaciones:
+    2x - (3/8)y + 9/8 - 2x - 6y + 12 = 7 - 8
+  Simplificar la nueva equación para eleminar la variable x:
+    -(51/8)y + 105/8 = -1
+
+Aislar y en esta nueva ecuación:
+  Mover 105/8 a la derecha (cambiar signo): (-51/8)y = -1 - 105/8
+  Simplificar lado derecho: (-51/8)y = -113/8
+  Dividir lado derecho entre -51/8: y = 113/51
+    y = 113/51
+
+Sustituir y en la Ec1 (2x - (3/8)y + 9/8 = 7):
+  Sustituyendo y por (113/51) en el término (-3/8)y: -3/8·(113/51)
+    Multiplicar -3/8 por 113/51: -113/136
+    Resultado = -113/136
+    2x + 9/8 - 113/136 = 7
+Simplificar la equación:    2x + 5/17 = 7
+
+Aislar x en Ec1:
+  Mover 5/17 a la derecha (cambiar signo): 2x = 7 - 5/17
+  Simplificar lado derecho: 2x = 114/17
+  Dividir lado derecho entre 2: x = 57/17
+    x = 57/17
+
+Solución de la reducción:
+  x = 57/17 & y = 113/51
+
+Comprobación de las soluciones
+Equación 1.) 2x - (3/8)y + 9/8 = 7
+Equación 2.) x + 3y - 6 = 4
+
+Sustituir x por 57/17:
+    -(3/8)y + 9/8 + 114/17 = 7
+    3y - 6 + 57/17 = 4
+
+Sustituir y por 113/51:
+    9/8 + 114/17 - 113/136 = 7
+    -6 + 57/17 + 113/17 = 4
+
+Simplificar todas las expresiones:
+    7 = 7
+    4 = 4
+
+Comprobar que se cumplen las equaciones:
+  Ambos lados de las dos equaciones son iguales!
+    7 = 7 ✓
+    4 = 4 ✓
+

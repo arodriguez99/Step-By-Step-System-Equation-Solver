@@ -10,7 +10,7 @@ type-check:
 	uvx ty check ./src/
 
 test:
-	uv run -m pytest tests/ -v
+	uv run -m pytest tests/
 
 clean:
 	find . -type d -name __pycache__ -exec rm -rf {} +

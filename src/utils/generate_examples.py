@@ -6,20 +6,23 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Define 12 systems total, including unique-solution, no-solution, and infinite-solution cases.
+# Define 15 systems total, including unique-solution, no-solution, and infinite-solution cases.
 EXAMPLES = [
-    ("example01", "3/2x-2y+x=15", "2y+5=8+2x"),
-    ("example02", "5+2/3x=7y-3x", "y+4/5x=3y+5"),
-    ("example03", "2x+3/2y-x=7", "5x-1/3y=2x+15"),
-    ("example04", "4/3x-2y+3x=20", "2x-3/7x-y=-1"),
+    ("example01", "3/2*x-2y+x=15", "2y+5=8+2x"),
+    ("example02", "5+x2/3=7y-3x", "y+4/5*x=3y+5"),
+    ("example03", "2x+3y/2-x=7", "5x-y/3=2x+15"),
+    ("example04", "4/3*x-2*y+3x=20", "2x-3x/7-y=-1"),
     ("example05", "9/2-2x+y=3x+2", "2y-8/3=4x-y+1"),
-    ("example06", "1/2x+x-5y=-6", "7y+2/4x-3y=9"),
-    ("example07", "3+4/3y-x=2y+7", "6y-2/5x=3x-y+4"),
-    ("example08", "2y+1/4x-4x=7", "2y-3/2x=8+x"),
+    ("example06", "x*1/2+x-5y=-6", "7y+2/4*x-3y=9"),
+    ("example07", "3+4/3*y-x=2y+7", "6y-x*2/5=3x-y+4"),
+    ("example08", "2y+x/4-4x=7", "2y-x*3/2=8+x"),
     ("example09", "x+y=2", "x+y=5"),
-    ("example10", "2x-3/2y+4=5x-y", "4x-3y+8=10x-2y+1"),
+    ("example10", "2x-3/2*y+4=5x-y", "4x-3y+8=10x-2y+1"),
     ("example11", "x+y=2", "2x+2y=4"),
-    ("example12", "3/2x-2y+5=1/2x-y+7", "4x-4y+1=2x-2y+5"),
+    ("example12", "x*3/2-2y+5=1x/2-y+7", "4x-4y+1=2x-2y+5"),
+    ("example13", "(3x+6)/9+y=8", "2*(x-y)=4"),
+    ("example14", "4*(x+2)-2y=10", "(6y-3x)/2=5"),
+    ("example15", "(9-3y)/8+2x=7", "3*(y-2)+x=4"),
 ]
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]

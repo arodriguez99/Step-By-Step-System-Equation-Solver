@@ -3,25 +3,17 @@ from copy import deepcopy
 
 from src.components.term import Term
 from src.logger.logger import Logger
+from src.utils.parser import parse_expression
 
 
 class Expression:
-    def __init__(self, expression_str: str) -> None:
+    def __init__(self, expression_str: str, logger: Logger | None = None) -> None:
         self.expression_str = expression_str
         self.terms: list[Term]
         if not self.expression_str:
             self.terms = []
             return
-        self.terms = []
-        for term_str in self.expression_str.split("+"):
-            if "-" in term_str:
-                terms_str = term_str.split("-")
-                if terms_str[0]:
-                    self.terms.append(Term(terms_str[0]))
-                for t in terms_str[1:]:
-                    self.terms.append(Term("-" + t))
-            else:
-                self.terms.append(Term(term_str))
+        self.terms = parse_expression(expression_str, logger)
         self.simplify()
 
     @classmethod

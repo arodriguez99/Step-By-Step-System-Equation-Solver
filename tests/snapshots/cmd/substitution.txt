@@ -1,3 +1,7 @@
+
+  Sumar 2x más 5y = 2x + 5y
+
+  Restar 7y menos 36 = 7y - 36
 Método de sustitución sobre x
 Equación 1.) 2x + 5y = 5
 Equación 2.) 7y - 36 = 3x
@@ -5,26 +9,26 @@ Equación 2.) 7y - 36 = 3x
 Aislar x en Ec1:
   Mover 5y a la derecha (cambiar signo): 2x = 5 - 5y
   Simplificar lado derecho: 2x = -5y + 5
-  Dividir lado derecho entre 2: x = -5/2y + 5/2
-    x = -5/2y + 5/2
+  Dividir lado derecho entre 2: x = -(5/2)y + 5/2
+    x = -(5/2)y + 5/2
 
 Sustituir x en Ec2:
-  Sustituyendo x por (-5/2y + 5/2) en el término 3x: 3·(-5/2y + 5/2)
-    Multiplicar 3 por -5/2y: -15/2y
+  Sustituyendo x por (-(5/2)y + 5/2) en el término 3x: 3·(-(5/2)y + 5/2)
+    Multiplicar 3 por (-5/2)y: (-15/2)y
     Multiplicar 3 por 5/2: 15/2
-    Resultado = -15/2y + 15/2
-    7y - 36 = -15/2y + 15/2
+    Resultado = -(15/2)y + 15/2
+    7y - 36 = -(15/2)y + 15/2
 
 Aislar y en Ec2:
-  Mover -36 a la derecha (cambiar signo): 7y = -15/2y + 15/2 + 36
-  Mover -15/2y a la izquierda (cambiar signo): 7y + 15/2y = 15/2 + 36
-  Simplificar lado izquierdo: 29/2y = 15/2 + 36
-  Simplificar lado derecho: 29/2y = 87/2
+  Mover -36 a la derecha (cambiar signo): 7y = -(15/2)y + 15/2 + 36
+  Mover (-15/2)y a la izquierda (cambiar signo): 7y + (15/2)y = 15/2 + 36
+  Simplificar lado izquierdo: (29/2)y = 15/2 + 36
+  Simplificar lado derecho: (29/2)y = 87/2
   Dividir lado derecho entre 29/2: y = 3
     y = 3
 
 Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (3) en el término -5/2y: -5/2·(3)
+  Sustituyendo y por (3) en el término (-5/2)y: -5/2·(3)
     Multiplicar -5/2 por 3: -15/2
     Resultado = -15/2
     x = 5/2 - 15/2

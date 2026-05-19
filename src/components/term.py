@@ -98,10 +98,10 @@ class Term:
         if not no_variable and self.variable != "":
             variable = self.variable
             coefficient = str(coefficient) if abs(self.coefficient) != 1 else ""
-        if not no_sign and self.get_sign() == "-":
-            coefficient = "-" + coefficient
-        elif not no_sign and self.get_sign() == "+":
-            coefficient = "+" + coefficient
+        if not no_sign:
+            coefficient = self.get_sign() + coefficient
+        if int(self.coefficient) != self.coefficient and self.variable and not no_variable:
+            coefficient = f"({coefficient})"
         return coefficient + variable
 
     def __add__(self, other: "Term | Expression") -> "Term | Expression":
@@ -129,6 +129,44 @@ class Term:
 
     def __radd__(self, other: "Expression") -> "Term | Expression":
         return self.__add__(other)
+
+    def __sub__(self, other: "Term | Expression") -> "Term | Expression":
+        expression_cls = _expression_class()
+        if isinstance(other, Term):
+            same_kind = True
+            if self.variable is not None:
+                if other.variable is not None and self.variable != other.variable:
+                    same_kind = False
+                if other.variable is None:
+                    same_kind = False
+            elif other.variable is not None:
+                same_kind = False
+            if not same_kind:
+                negated_other = other.copy()
+                negated_other.flip_sign()
+                return expression_cls.from_list([self.copy(), negated_other])
+            number = eval_with_fractions(str(self.coefficient) + "-" + str(other.coefficient))
+            return Term(str(number) + self.get_variable_str())
+
+        if isinstance(other, expression_cls):
+            new_terms = [self.copy()]
+            for term in other:
+                negated_term = term.copy()
+                negated_term.flip_sign()
+                new_terms.append(negated_term)
+            return expression_cls.from_list(new_terms)
+
+        return NotImplemented
+
+    def __rsub__(self, other: "Expression") -> "Term | Expression":
+        expression_cls = _expression_class()
+        if isinstance(other, expression_cls):
+            other_copy = deepcopy(other)
+            negated_self = self.copy()
+            negated_self.flip_sign()
+            other_copy.append_term(negated_self)
+            return other_copy
+        return NotImplemented
 
     def __mul__(self, other: "Term | Expression") -> "Term | Expression":
         expression_cls = _expression_class()
@@ -160,7 +198,9 @@ class Term:
 
     def __rtruediv__(self, other: "Expression") -> "Expression":
         expression_cls = _expression_class()
-        return expression_cls.from_list([term / term for term in other])
+        if isinstance(other, expression_cls):
+            return expression_cls.from_list([term / self for term in other])
+        return NotImplemented
 
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, Term):

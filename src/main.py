@@ -46,8 +46,18 @@ def main() -> None:
     args = _parse_args()
     logger = LatexLogger() if args.output == "pdf" else CmdLogger()
 
+    top_section = logger.log_header(
+        "Procesamiento de las expresiones algebraicas", args.equation1, args.equation2
+    )
+    logger.info(
+        "\nSimplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:",
+        first_of_row=True,
+    )
     equation1 = Equation.parse_equation(args.equation1, logger)
+    logger.log_result(equation1)
     equation2 = Equation.parse_equation(args.equation2, logger)
+    logger.log_result(equation2, "\n\n")
+    logger.exit_section(top_section)
 
     try:
         sol1_sub, sol2_sub = substitution(

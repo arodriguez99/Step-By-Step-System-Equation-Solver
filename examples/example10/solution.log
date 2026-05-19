@@ -1,32 +1,50 @@
+Procesamiento de las expresiones algebraicas
+Equación 1.) 2x-3/2*y+4=5x-y
+Equación 2.) 4x-3y+8=10x-2y+1
+
+Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
+  Dividir 3 entre 2 = 3/2
+  Multiplicar 3/2 por y = (3/2)y
+  Restar 2x menos (3/2)y = 2x - (3/2)y
+  Sumar 2x - (3/2)y más 4 = 2x - (3/2)y + 4
+  Restar 5x menos y = 5x - y
+  2x - (3/2)y + 4 = 5x - y
+
+  Restar 4x menos 3y = 4x - 3y
+  Sumar 4x - 3y más 8 = 4x - 3y + 8
+  Restar 10x menos 2y = 10x - 2y
+  Sumar 10x - 2y más 1 = 10x - 2y + 1
+  4x - 3y + 8 = 10x - 2y + 1
+
 Método de sustitución sobre x
-Equación 1.) 2x - 3/2y + 4 = 5x - y
+Equación 1.) 2x - (3/2)y + 4 = 5x - y
 Equación 2.) 4x - 3y + 8 = 10x - 2y + 1
 
 Aislar x en Ec1:
-  Mover -3/2y a la derecha (cambiar signo): 2x + 4 = 5x - y + 3/2y
-  Mover 4 a la derecha (cambiar signo): 2x = 5x - y + 3/2y - 4
-  Mover 5x a la izquierda (cambiar signo): 2x - 5x = -y + 3/2y - 4
-  Simplificar lado izquierdo: -3x = -y + 3/2y - 4
-  Simplificar lado derecho: -3x = 1/2y - 4
-  Dividir lado derecho entre -3: x = -1/6y + 4/3
-    x = -1/6y + 4/3
+  Mover (-3/2)y a la derecha (cambiar signo): 2x + 4 = 5x - y + (3/2)y
+  Mover 4 a la derecha (cambiar signo): 2x = 5x - y + (3/2)y - 4
+  Mover 5x a la izquierda (cambiar signo): 2x - 5x = -y + (3/2)y - 4
+  Simplificar lado izquierdo: -3x = -y + (3/2)y - 4
+  Simplificar lado derecho: -3x = (1/2)y - 4
+  Dividir lado derecho entre -3: x = -(1/6)y + 4/3
+    x = -(1/6)y + 4/3
 
 Sustituir x en Ec2:
-  Sustituyendo x por (-1/6y + 4/3) en el término 4x: 4·(-1/6y + 4/3)
-    Multiplicar 4 por -1/6y: -2/3y
+  Sustituyendo x por (-(1/6)y + 4/3) en el término 4x: 4·(-(1/6)y + 4/3)
+    Multiplicar 4 por (-1/6)y: (-2/3)y
     Multiplicar 4 por 4/3: 16/3
-    Resultado = -2/3y + 16/3
-  Sustituyendo x por (-1/6y + 4/3) en el término 10x: 10·(-1/6y + 4/3)
-    Multiplicar 10 por -1/6y: -5/3y
+    Resultado = -(2/3)y + 16/3
+  Sustituyendo x por (-(1/6)y + 4/3) en el término 10x: 10·(-(1/6)y + 4/3)
+    Multiplicar 10 por (-1/6)y: (-5/3)y
     Multiplicar 10 por 4/3: 40/3
-    Resultado = -5/3y + 40/3
-    -3y + 8 - 2/3y + 16/3 = -2y + 1 - 5/3y + 40/3
+    Resultado = -(5/3)y + 40/3
+    -3y + 8 - (2/3)y + 16/3 = -2y + 1 - (5/3)y + 40/3
 
 Aislar y en Ec2:
-  Mover 8 a la derecha (cambiar signo): -3y - 2/3y + 16/3 = -2y + 1 - 5/3y + 40/3 - 8
-  Mover 16/3 a la derecha (cambiar signo): -3y - 2/3y = -2y + 1 - 5/3y + 40/3 - 8 - 16/3
-  Mover -2y a la izquierda (cambiar signo): -3y - 2/3y + 2y = 1 - 5/3y + 40/3 - 8 - 16/3
-  Mover -5/3y a la izquierda (cambiar signo): -3y - 2/3y + 2y + 5/3y = 1 + 40/3 - 8 - 16/3
+  Mover 8 a la derecha (cambiar signo): -3y - (2/3)y + 16/3 = -2y + 1 - (5/3)y + 40/3 - 8
+  Mover 16/3 a la derecha (cambiar signo): -3y - (2/3)y = -2y + 1 - (5/3)y + 40/3 - 8 - 16/3
+  Mover -2y a la izquierda (cambiar signo): -3y - (2/3)y + 2y = 1 - (5/3)y + 40/3 - 8 - 16/3
+  Mover (-5/3)y a la izquierda (cambiar signo): -3y - (2/3)y + 2y + (5/3)y = 1 + 40/3 - 8 - 16/3
   Simplificar lado izquierdo: 0 = 1 + 40/3 - 8 - 16/3
   Simplificar lado derecho: 0 = 1
 

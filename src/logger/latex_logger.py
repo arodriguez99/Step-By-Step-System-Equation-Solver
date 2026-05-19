@@ -86,8 +86,9 @@ class LatexLogger(Logger):
         self.actual_header = section
         return section
 
-    def log_result(self, math_term: object) -> None:
+    def log_result(self, math_term: object, end_text: str = "") -> None:
         self.doc.append(Math(data=deepcopy(math_term)))
+        _ = end_text
 
     def log_no_solutions(self, equation: object) -> None:
         subsection = self.enter_section("No hay solución!\n", 2)

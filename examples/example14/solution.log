@@ -1,0 +1,159 @@
+Procesamiento de las expresiones algebraicas
+Equación 1.) 4*(x+2)-2y=10
+Equación 2.) (6y-3x)/2=5
+
+Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
+  Sumar x más 2 = x + 2
+  Multiplicar 4 por x + 2 = 4x + 8
+  Restar 4x + 8 menos 2y = 4x + 8 - 2y
+  4x - 2y + 8 = 10
+
+  Restar 6y menos 3x = 6y - 3x
+  Dividir 6y - 3x entre 2 = 3y - (3/2)x
+  -(3/2)x + 3y = 5
+
+Método de sustitución sobre x
+Equación 1.) 4x - 2y + 8 = 10
+Equación 2.) -(3/2)x + 3y = 5
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 4x + 8 = 10 + 2y
+  Mover 8 a la derecha (cambiar signo): 4x = 10 + 2y - 8
+  Simplificar lado derecho: 4x = 2y + 2
+  Dividir lado derecho entre 4: x = (1/2)y + 1/2
+    x = (1/2)y + 1/2
+
+Sustituir x en Ec2:
+  Sustituyendo x por ((1/2)y + 1/2) en el término (-3/2)x: -3/2·((1/2)y + 1/2)
+    Multiplicar -3/2 por (1/2)y: (-3/4)y
+    Multiplicar -3/2 por 1/2: -3/4
+    Resultado = -(3/4)y - 3/4
+    3y - (3/4)y - 3/4 = 5
+
+Aislar y en Ec2:
+  Mover -3/4 a la derecha (cambiar signo): 3y - (3/4)y = 5 + 3/4
+  Simplificar lado izquierdo: (9/4)y = 5 + 3/4
+  Simplificar lado derecho: (9/4)y = 23/4
+  Dividir lado derecho entre 9/4: y = 23/9
+    y = 23/9
+
+Sustituir y en Ec1 aislada en el paso :
+  Sustituyendo y por (23/9) en el término (1/2)y: 1/2·(23/9)
+    Multiplicar 1/2 por 23/9: 23/18
+    Resultado = 23/18
+    x = 1/2 + 23/18
+Simplificar lado derecho de x = 1/2 + 23/18:
+    x = 16/9
+
+Solución de la substitución:
+  x = 16/9 & y = 23/9
+
+Método de igualación sobre x
+Equación 1.) 4x - 2y + 8 = 10
+Equación 2.) -(3/2)x + 3y = 5
+
+Aislar x en Ec1:
+  Mover -2y a la derecha (cambiar signo): 4x + 8 = 10 + 2y
+  Mover 8 a la derecha (cambiar signo): 4x = 10 + 2y - 8
+  Simplificar lado derecho: 4x = 2y + 2
+  Dividir lado derecho entre 4: x = (1/2)y + 1/2
+    x = (1/2)y + 1/2
+
+Aislar x en Ec2:
+  Mover 3y a la derecha (cambiar signo): (-3/2)x = 5 - 3y
+  Simplificar lado derecho: (-3/2)x = -3y + 5
+  Dividir lado derecho entre -3/2: x = 2y - 10/3
+    x = 2y - 10/3
+
+Igualar ambas ecuaciones:
+    (1/2)y + 1/2 = 2y - 10/3
+
+Aislar y en esta nueva ecuación:
+  Mover 1/2 a la derecha (cambiar signo): (1/2)y = 2y - 10/3 - 1/2
+  Mover 2y a la izquierda (cambiar signo): (1/2)y - 2y = -10/3 - 1/2
+  Simplificar lado izquierdo: (-3/2)y = -10/3 - 1/2
+  Simplificar lado derecho: (-3/2)y = -23/6
+  Dividir lado derecho entre -3/2: y = 23/9
+    y = 23/9
+
+Sustituir y en Ec1 aislada en paso :
+  Sustituyendo y por (23/9) en el término (1/2)y: 1/2·(23/9)
+    Multiplicar 1/2 por 23/9: 23/18
+    Resultado = 23/18
+    x = 1/2 + 23/18
+  Simplificar la equación (x = 1/2 + 23/18):
+    x = 16/9
+
+Solución de la igualación:
+  x = 16/9 & y = 23/9
+
+Método de reducción sobre x
+Equación 1.) 4x - 2y + 8 = 10
+Equación 2.) -(3/2)x + 3y = 5
+
+Llevar la x al mismo lado y simplificar las dos ecuaciones:
+    Equación 1: 4x - 2y + 8 = 10
+    Equación 2: -(3/2)x + 3y = 5
+
+Igualar los coeficientes de x:
+  Si alguno de los dos numeros no es entero (es una fracción):
+    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+
+      Multiplicador de Ec1: coeficiente de Ec2 = 3/2
+      Multiplicador de Ec2: coeficiente de Ec1 = 4
+
+Multiplicar cada ecuación por su multiplicador:
+  Equación 1:
+    3/2·(4x - 2y + 8 = 10) ⇒ 6x - 3y + 12 = 15
+  Equación 2:
+    4·(-(3/2)x + 3y = 5) ⇒ -6x + 12y = 20
+
+Reducir las dos equaciones a una:
+  Como los coeficientes tienen signos diferentes +6x y -6x, se sumarán las ecuaciones:
+    6x - 3y + 12 - 6x + 12y = 15 + 20
+  Simplificar la nueva equación para eleminar la variable x:
+    9y + 12 = 35
+
+Aislar y en esta nueva ecuación:
+  Mover 12 a la derecha (cambiar signo): 9y = 35 - 12
+  Simplificar lado derecho: 9y = 23
+  Dividir lado derecho entre 9: y = 23/9
+    y = 23/9
+
+Sustituir y en la Ec1 (4x - 2y + 8 = 10):
+  Sustituyendo y por (23/9) en el término -2y: -2·(23/9)
+    Multiplicar -2 por 23/9: -46/9
+    Resultado = -46/9
+    4x + 8 - 46/9 = 10
+Simplificar la equación:    4x + 26/9 = 10
+
+Aislar x en Ec1:
+  Mover 26/9 a la derecha (cambiar signo): 4x = 10 - 26/9
+  Simplificar lado derecho: 4x = 64/9
+  Dividir lado derecho entre 4: x = 16/9
+    x = 16/9
+
+Solución de la reducción:
+  x = 16/9 & y = 23/9
+
+Comprobación de las soluciones
+Equación 1.) 4x - 2y + 8 = 10
+Equación 2.) -(3/2)x + 3y = 5
+
+Sustituir x por 16/9:
+    -2y + 8 + 64/9 = 10
+    3y - 8/3 = 5
+
+Sustituir y por 23/9:
+    8 + 64/9 - 46/9 = 10
+    -8/3 + 23/3 = 5
+
+Simplificar todas las expresiones:
+    10 = 10
+    5 = 5
+
+Comprobar que se cumplen las equaciones:
+  Ambos lados de las dos equaciones son iguales!
+    10 = 10 ✓
+    5 = 5 ✓
+

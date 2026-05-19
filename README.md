@@ -126,9 +126,9 @@ This generates a PDF file named:
 
 ## 📚 Pre-built Examples
 
-The `/examples` folder contains **12 pre-built example cases**, each showcasing different equation systems and their solutions in both formats:
+The `/examples` folder contains **15 pre-built example cases**, each showcasing different equation systems and their solutions in both formats:
 
-- `examples/example01/` through `examples/example12/`
+- `examples/example01/` through `examples/example15/`
   - `solution.pdf` — PDF report with step-by-step solving
   - `solution.log` — Terminal output with detailed steps
 
@@ -149,7 +149,7 @@ make clean               # Remove caches and bytecode
 make run-cmd             # Run default solver with terminal output
 make run-pdf             # Run default solver with PDF output
 make generate-snapshots  # Regenerate snapshot test files
-make generate-examples   # Regenerate examples/example01..example12
+make generate-examples   # Regenerate examples/example01..example15
 make all                 # format + check + type-check + test + clean
 ```
 
@@ -205,7 +205,6 @@ examples/                 # example01..example12 outputs
 
 ## 🗺️ Next Tasks
 
-- Add support for fractions of the form 2x/6 or similar.
 - Add English logs for both `cmd` and `pdf` outputs.
 
 ---

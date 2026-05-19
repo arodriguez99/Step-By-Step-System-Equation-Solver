@@ -4,6 +4,7 @@ from fractions import Fraction
 
 import pytest
 
+from src.components.expression import Expression
 from src.components.term import Term
 from tests.checks import ensure
 
@@ -214,26 +215,154 @@ class TestTermAddition:
             f"actual={_actual!r}, expected={_expected!r}",
         )
 
-    @pytest.mark.skip(reason="Should be modified to consider * instead")
-    def test_add_mismatched_variables_raises(self) -> None:
+    def test_add_mismatched_variables_returns_expression(self) -> None:
         left = Term("2x")
         right = Term("3y")
-        with pytest.raises(ValueError, match="different variables"):
-            _ = left + right
+        result = left + right
+        ensure(
+            (_actual := str(result)) == (_expected := "2x + 3y"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
 
-    @pytest.mark.skip(reason="Should be modified to consider * instead")
-    def test_add_variable_and_numeric_raises(self) -> None:
+    def test_add_variable_and_numeric_returns_expression(self) -> None:
         left = Term("2x")
         right = Term("3")
-        with pytest.raises(ValueError, match="one of them have a variable"):
-            _ = left + right
+        result = left + right
+        ensure(
+            (_actual := str(result)) == (_expected := "2x + 3"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
 
-    @pytest.mark.skip(reason="Should be modified to consider * instead")
-    def test_add_numeric_and_variable_raises(self) -> None:
+    def test_add_numeric_and_variable_returns_expression(self) -> None:
         left = Term("3")
         right = Term("2x")
-        with pytest.raises(ValueError, match="one of them have a variable"):
-            _ = left + right
+        result = left + right
+        ensure(
+            (_actual := str(result)) == (_expected := "3 + 2x"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+
+class TestTermSubtraction:
+    def test_sub_same_variable_terms(self) -> None:
+        result = Term("5x") - Term("2x")
+        ensure(
+            (_actual := str(result)) == (_expected := "+3x"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_sub_different_variables_keeps_negative_sign(self) -> None:
+        result = Term("5x") - Term("2y")
+        ensure(
+            (_actual := str(result)) == (_expected := "5x - 2y"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_sub_numeric_and_variable_returns_expression(self) -> None:
+        result = Term("3") - Term("2x")
+        ensure(
+            (_actual := str(result)) == (_expected := "3 - 2x"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_sub_expression_preserves_operand_order(self) -> None:
+        result = Term("5") - Expression("2x+3")
+        ensure(
+            (_actual := str(result)) == (_expected := "5 - 2x - 3"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_rsub_expression_minus_term_preserves_order(self) -> None:
+        result = Expression("2x+3") - Term("5")
+        ensure(
+            (_actual := str(result)) == (_expected := "2x + 3 - 5"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+
+class TestTermDivision:
+    def test_div_term_by_term(self) -> None:
+        result = Term("6x") / Term("2")
+        ensure(
+            (_actual := str(result)) == (_expected := "+3x"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_div_numeric_term_by_term(self) -> None:
+        result = Term("6") / Term("2")
+        ensure(
+            (_actual := str(result)) == (_expected := "+3"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_rdiv_expression_by_term_preserves_divisor(self) -> None:
+        result = Expression("6x+3") / Term("3")
+        ensure(
+            (_actual := str(result)) == (_expected := "2x + 1"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_div_term_by_variable_term_raises(self) -> None:
+        with pytest.raises(
+            ValueError,
+            match=r"divide with a term.*variables",
+        ):
+            _ = Term("6") / Term("2x")
+
+    def test_rdiv_expression_by_variable_term_raises(self) -> None:
+        with pytest.raises(
+            ValueError,
+            match=r"divide with a term.*variables",
+        ):
+            _ = Expression("6x+3") / Term("3x")
+
+    def test_div_term_by_expression_is_not_supported(self) -> None:
+        with pytest.raises(TypeError):
+            _ = Term("6") / Expression("2+1")
+
+
+class TestTermMultiplication:
+    def test_mul_variable_term_by_number(self) -> None:
+        result = Term("2x") * Term("3")
+        ensure(
+            (_actual := str(result)) == (_expected := "+6x"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_mul_number_by_variable_term(self) -> None:
+        result = Term("3") * Term("2x")
+        ensure(
+            (_actual := str(result)) == (_expected := "+6x"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_mul_number_term_by_expression(self) -> None:
+        result = Term("2") * Expression("3x+4")
+        ensure(
+            (_actual := str(result)) == (_expected := "6x + 8"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_rmul_expression_by_number_term(self) -> None:
+        result = Expression("3x+4") * Term("2")
+        ensure(
+            (_actual := str(result)) == (_expected := "6x + 8"),
+            f"actual={_actual!r}, expected={_expected!r}",
+        )
+
+    def test_mul_two_variable_terms_raises(self) -> None:
+        with pytest.raises(
+            ValueError,
+            match=r"multiply two terms.*variables",
+        ):
+            _ = Term("2x") * Term("3y")
+
+    def test_mul_same_variable_terms_raises(self) -> None:
+        with pytest.raises(
+            ValueError,
+            match=r"multiply two terms.*variables",
+        ):
+            _ = Term("2x") * Term("3x")
 
 
 class TestTermEquality:

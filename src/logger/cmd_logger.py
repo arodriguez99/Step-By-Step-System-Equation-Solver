@@ -35,16 +35,17 @@ class CmdLogger(Logger):
         equation2: object,
     ) -> None:
         self.logger.info("%s\n", section_name)
-        self.logger.info("Equación 1.) %s\n", equation1)
-        self.logger.info("Equación 2.) %s\n", equation2)
+        if equation1 is not None and equation2 is not None:
+            self.logger.info("Equación 1.) %s\n", equation1)
+            self.logger.info("Equación 2.) %s\n", equation2)
         self.level = [0]
 
-    def log_result(self, math_term: object) -> None:
+    def log_result(self, math_term: object, end_text: str = "\n") -> None:
         math_term_str = str(
             "".join(str(part) for part in math_term) if isinstance(math_term, list) else math_term
         )
         math_term_str = CmdLogger._normalize_latex_text(str(math_term_str))
-        math_term_to_show = " " * (self.level[-1] + 2) + math_term_str + "\n"
+        math_term_to_show = " " * (self.level[-1] + 2) + math_term_str + end_text
         self.logger.info(math_term_to_show)
 
     def log_solution(

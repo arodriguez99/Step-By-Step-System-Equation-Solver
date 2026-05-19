@@ -1,29 +1,46 @@
+Procesamiento de las expresiones algebraicas
+Equación 1.) x*1/2+x-5y=-6
+Equación 2.) 7y+2/4*x-3y=9
+
+Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
+  Multiplicar x por 1 = x
+  Dividir x entre 2 = (1/2)x
+  Sumar (1/2)x más x = (3/2)x
+  Restar (3/2)x menos 5y = (3/2)x - 5y
+  (3/2)x - 5y = -6
+
+  Dividir 2 entre 4 = 1/2
+  Multiplicar 1/2 por x = (1/2)x
+  Sumar 7y más (1/2)x = 7y + (1/2)x
+  Restar 7y + (1/2)x menos 3y = 7y + (1/2)x - 3y
+  (1/2)x + 4y = 9
+
 Método de sustitución sobre x
-Equación 1.) 3/2x - 5y = -6
-Equación 2.) 1/2x + 4y = 9
+Equación 1.) (3/2)x - 5y = -6
+Equación 2.) (1/2)x + 4y = 9
 
 Aislar x en Ec1:
-  Mover -5y a la derecha (cambiar signo): 3/2x = -6 + 5y
-  Simplificar lado derecho: 3/2x = 5y - 6
-  Dividir lado derecho entre 3/2: x = 10/3y - 4
-    x = 10/3y - 4
+  Mover -5y a la derecha (cambiar signo): (3/2)x = -6 + 5y
+  Simplificar lado derecho: (3/2)x = 5y - 6
+  Dividir lado derecho entre 3/2: x = (10/3)y - 4
+    x = (10/3)y - 4
 
 Sustituir x en Ec2:
-  Sustituyendo x por (10/3y - 4) en el término 1/2x: 1/2·(10/3y - 4)
-    Multiplicar 1/2 por 10/3y: 5/3y
+  Sustituyendo x por ((10/3)y - 4) en el término (1/2)x: 1/2·((10/3)y - 4)
+    Multiplicar 1/2 por (10/3)y: (5/3)y
     Multiplicar 1/2 por -4: -2
-    Resultado = 5/3y - 2
-    4y + 5/3y - 2 = 9
+    Resultado = (5/3)y - 2
+    4y + (5/3)y - 2 = 9
 
 Aislar y en Ec2:
-  Mover -2 a la derecha (cambiar signo): 4y + 5/3y = 9 + 2
-  Simplificar lado izquierdo: 17/3y = 9 + 2
-  Simplificar lado derecho: 17/3y = 11
+  Mover -2 a la derecha (cambiar signo): 4y + (5/3)y = 9 + 2
+  Simplificar lado izquierdo: (17/3)y = 9 + 2
+  Simplificar lado derecho: (17/3)y = 11
   Dividir lado derecho entre 17/3: y = 33/17
     y = 33/17
 
 Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (33/17) en el término 10/3y: 10/3·(33/17)
+  Sustituyendo y por (33/17) en el término (10/3)y: 10/3·(33/17)
     Multiplicar 10/3 por 33/17: 110/17
     Resultado = 110/17
     x = -4 + 110/17
@@ -34,34 +51,34 @@ Solución de la substitución:
   x = 42/17 & y = 33/17
 
 Método de igualación sobre x
-Equación 1.) 3/2x - 5y = -6
-Equación 2.) 1/2x + 4y = 9
+Equación 1.) (3/2)x - 5y = -6
+Equación 2.) (1/2)x + 4y = 9
 
 Aislar x en Ec1:
-  Mover -5y a la derecha (cambiar signo): 3/2x = -6 + 5y
-  Simplificar lado derecho: 3/2x = 5y - 6
-  Dividir lado derecho entre 3/2: x = 10/3y - 4
-    x = 10/3y - 4
+  Mover -5y a la derecha (cambiar signo): (3/2)x = -6 + 5y
+  Simplificar lado derecho: (3/2)x = 5y - 6
+  Dividir lado derecho entre 3/2: x = (10/3)y - 4
+    x = (10/3)y - 4
 
 Aislar x en Ec2:
-  Mover 4y a la derecha (cambiar signo): 1/2x = 9 - 4y
-  Simplificar lado derecho: 1/2x = -4y + 9
+  Mover 4y a la derecha (cambiar signo): (1/2)x = 9 - 4y
+  Simplificar lado derecho: (1/2)x = -4y + 9
   Dividir lado derecho entre 1/2: x = -8y + 18
     x = -8y + 18
 
 Igualar ambas ecuaciones:
-    10/3y - 4 = -8y + 18
+    (10/3)y - 4 = -8y + 18
 
 Aislar y en esta nueva ecuación:
-  Mover -4 a la derecha (cambiar signo): 10/3y = -8y + 18 + 4
-  Mover -8y a la izquierda (cambiar signo): 10/3y + 8y = 18 + 4
-  Simplificar lado izquierdo: 34/3y = 18 + 4
-  Simplificar lado derecho: 34/3y = 22
+  Mover -4 a la derecha (cambiar signo): (10/3)y = -8y + 18 + 4
+  Mover -8y a la izquierda (cambiar signo): (10/3)y + 8y = 18 + 4
+  Simplificar lado izquierdo: (34/3)y = 18 + 4
+  Simplificar lado derecho: (34/3)y = 22
   Dividir lado derecho entre 34/3: y = 33/17
     y = 33/17
 
 Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (33/17) en el término 10/3y: 10/3·(33/17)
+  Sustituyendo y por (33/17) en el término (10/3)y: 10/3·(33/17)
     Multiplicar 10/3 por 33/17: 110/17
     Resultado = 110/17
     x = -4 + 110/17
@@ -72,12 +89,12 @@ Solución de la igualación:
   x = 42/17 & y = 33/17
 
 Método de reducción sobre x
-Equación 1.) 3/2x - 5y = -6
-Equación 2.) 1/2x + 4y = 9
+Equación 1.) (3/2)x - 5y = -6
+Equación 2.) (1/2)x + 4y = 9
 
 Llevar la x al mismo lado y simplificar las dos ecuaciones:
-    Equación 1: 3/2x - 5y = -6
-    Equación 2: 1/2x + 4y = 9
+    Equación 1: (3/2)x - 5y = -6
+    Equación 2: (1/2)x + 4y = 9
 
 Igualar los coeficientes de x:
   Si alguno de los dos numeros no es entero (es una fracción):
@@ -88,29 +105,29 @@ Igualar los coeficientes de x:
 
 Multiplicar cada ecuación por su multiplicador:
   Equación 1:
-    1/2·(3/2x - 5y = -6) ⇒ 3/4x - 5/2y = -3
+    1/2·((3/2)x - 5y = -6) ⇒ (3/4)x - (5/2)y = -3
   Equación 2:
-    3/2·(1/2x + 4y = 9) ⇒ 3/4x + 6y = 27/2
+    3/2·((1/2)x + 4y = 9) ⇒ (3/4)x + 6y = 27/2
 
 Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo +3/4x y +3/4x, se restarán las ecuaciones:
-    3/4x - 5/2y - 3/4x - 6y = -3 - 27/2
+  Como los coeficientes tienen el mismo signo (+3/4)x y (+3/4)x, se restarán las ecuaciones:
+    (3/4)x - (5/2)y - (3/4)x - 6y = -3 - 27/2
   Simplificar la nueva equación para eleminar la variable x:
-    -17/2y = -33/2
+    (-17/2)y = -33/2
 
 Aislar y en esta nueva ecuación:
   Dividir lado derecho entre -17/2: y = 33/17
     y = 33/17
 
-Sustituir y en la Ec1 (3/2x - 5y = -6):
+Sustituir y en la Ec1 ((3/2)x - 5y = -6):
   Sustituyendo y por (33/17) en el término -5y: -5·(33/17)
     Multiplicar -5 por 33/17: -165/17
     Resultado = -165/17
-    3/2x - 165/17 = -6
+    (3/2)x - 165/17 = -6
 
 Aislar x en Ec1:
-  Mover -165/17 a la derecha (cambiar signo): 3/2x = -6 + 165/17
-  Simplificar lado derecho: 3/2x = 63/17
+  Mover -165/17 a la derecha (cambiar signo): (3/2)x = -6 + 165/17
+  Simplificar lado derecho: (3/2)x = 63/17
   Dividir lado derecho entre 3/2: x = 42/17
     x = 42/17
 
@@ -118,8 +135,8 @@ Solución de la reducción:
   x = 42/17 & y = 33/17
 
 Comprobación de las soluciones
-Equación 1.) 3/2x - 5y = -6
-Equación 2.) 1/2x + 4y = 9
+Equación 1.) (3/2)x - 5y = -6
+Equación 2.) (1/2)x + 4y = 9
 
 Sustituir x por 42/17:
     -5y + 63/17 = -6

@@ -14,7 +14,7 @@ class Logger:
         pass
 
     @abstractmethod
-    def log_result(self, math_term: object) -> None:
+    def log_result(self, math_term: object, end_text: str = "") -> None:
         pass
 
     @abstractmethod

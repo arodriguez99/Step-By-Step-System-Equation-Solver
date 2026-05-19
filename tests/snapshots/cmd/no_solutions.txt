@@ -1,3 +1,7 @@
+
+  Sumar x más y = x + y
+
+  Sumar x más y = x + y
 Método de sustitución sobre x
 Equación 1.) x + y = 1
 Equación 2.) x + y = 2

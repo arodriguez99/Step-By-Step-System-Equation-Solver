@@ -16,7 +16,10 @@ class Equation:
     @classmethod
     def parse_equation(cls, equation_str: str, logger: Logger) -> "Equation":
         left, right = equation_str.replace(" ", "").split("=")
-        left, right = Expression(left), Expression(right)
+        logger.enter_itemize()
+        left = Expression(left, logger)
+        right = Expression(right, logger)
+        logger.exit_itemize()
         return cls(left, right, logger)
 
     def get_terms_variable(self, variable_name: str) -> list[tuple[Term, bool]]:

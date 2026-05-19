@@ -1,3 +1,7 @@
+
+  Sumar x más y = x + y
+
+  Sumar 2x más 2y = 2x + 2y
 Método de sustitución sobre x
 Equación 1.) x + y = 1
 Equación 2.) 2x + 2y = 2
