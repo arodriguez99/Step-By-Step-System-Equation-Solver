@@ -1,179 +1,179 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) 3+4/3*y-x=2y+7
-Equación 2.) 6y-x*2/5=3x-y+4
+Processing of algebraic expressions
+Equation 1.) 3+4/3*y-x=2y+7
+Equation 2.) 6y-x*2/5=3x-y+4
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Dividir 4 entre 3 = 4/3
-  Multiplicar 4/3 por y = (4/3)y
-  Sumar 3 más (4/3)y = 3 + (4/3)y
-  Restar 3 + (4/3)y menos x = 3 + (4/3)y - x
-  Sumar 2y más 7 = 2y + 7
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Divide 4 by 3 = 4/3
+  Multiply 4/3 by y = (4/3)y
+  Add 3 plus (4/3)y = 3 + (4/3)y
+  Subtract 3 + (4/3)y minus x = 3 + (4/3)y - x
+  Add 2y plus 7 = 2y + 7
   -x + (4/3)y + 3 = 2y + 7
 
-  Multiplicar x por 2 = 2x
-  Dividir 2x entre 5 = (2/5)x
-  Restar 6y menos (2/5)x = 6y - (2/5)x
-  Restar 3x menos y = 3x - y
-  Sumar 3x - y más 4 = 3x - y + 4
+  Multiply x by 2 = 2x
+  Divide 2x by 5 = (2/5)x
+  Subtract 6y minus (2/5)x = 6y - (2/5)x
+  Subtract 3x minus y = 3x - y
+  Add 3x - y plus 4 = 3x - y + 4
   -(2/5)x + 6y = 3x - y + 4
 
-Método de sustitución sobre x
-Equación 1.) -x + (4/3)y + 3 = 2y + 7
-Equación 2.) -(2/5)x + 6y = 3x - y + 4
+Substitution method on x
+Equation 1.) -x + (4/3)y + 3 = 2y + 7
+Equation 2.) -(2/5)x + 6y = 3x - y + 4
 
-Aislar x en Ec1:
-  Mover (4/3)y a la derecha (cambiar signo): -x + 3 = 2y + 7 - (4/3)y
-  Mover 3 a la derecha (cambiar signo): -x = 2y + 7 - (4/3)y - 3
-  Simplificar lado derecho: -x = (2/3)y + 4
-  Dividir lado derecho entre -1: x = -(2/3)y - 4
+Isolate x in Eq1:
+  Move (4/3)y to the right (change sign): -x + 3 = 2y + 7 - (4/3)y
+  Move 3 to the right (change sign): -x = 2y + 7 - (4/3)y - 3
+  Simplify right side: -x = (2/3)y + 4
+  Divide right side by -1: x = -(2/3)y - 4
     x = -(2/3)y - 4
 
-Sustituir x en Ec2:
-  Sustituyendo x por (-(2/3)y - 4) en el término (-2/5)x: -2/5·(-(2/3)y - 4)
-    Multiplicar -2/5 por (-2/3)y: (4/15)y
-    Multiplicar -2/5 por -4: 8/5
-    Resultado = (4/15)y + 8/5
-  Sustituyendo x por (-(2/3)y - 4) en el término 3x: 3·(-(2/3)y - 4)
-    Multiplicar 3 por (-2/3)y: -2y
-    Multiplicar 3 por -4: -12
-    Resultado = -2y - 12
+Substitute x in Eq2:
+  Substituting x with (-(2/3)y - 4) in the term (-2/5)x: -2/5·(-(2/3)y - 4)
+    Multiply -2/5 by (-2/3)y: (4/15)y
+    Multiply -2/5 by -4: 8/5
+    Result = (4/15)y + 8/5
+  Substituting x with (-(2/3)y - 4) in the term 3x: 3·(-(2/3)y - 4)
+    Multiply 3 by (-2/3)y: -2y
+    Multiply 3 by -4: -12
+    Result = -2y - 12
     6y + (4/15)y + 8/5 = -y + 4 - 2y - 12
 
-Aislar y en Ec2:
-  Mover 8/5 a la derecha (cambiar signo): 6y + (4/15)y = -y + 4 - 2y - 12 - 8/5
-  Mover -y a la izquierda (cambiar signo): 6y + (4/15)y + y = 4 - 2y - 12 - 8/5
-  Mover -2y a la izquierda (cambiar signo): 6y + (4/15)y + y + 2y = 4 - 12 - 8/5
-  Simplificar lado izquierdo: (139/15)y = 4 - 12 - 8/5
-  Simplificar lado derecho: (139/15)y = -48/5
-  Dividir lado derecho entre 139/15: y = -144/139
+Isolate y in Eq2:
+  Move 8/5 to the right (change sign): 6y + (4/15)y = -y + 4 - 2y - 12 - 8/5
+  Move -y to the left (change sign): 6y + (4/15)y + y = 4 - 2y - 12 - 8/5
+  Move -2y to the left (change sign): 6y + (4/15)y + y + 2y = 4 - 12 - 8/5
+  Simplify left side: (139/15)y = 4 - 12 - 8/5
+  Simplify right side: (139/15)y = -48/5
+  Divide right side by 139/15: y = -144/139
     y = -144/139
 
-Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (-144/139) en el término (-2/3)y: -2/3·(-144/139)
-    Multiplicar -2/3 por -144/139: 96/139
-    Resultado = 96/139
+Substitute y in Eq1 isolated in step :
+  Substituting y with (-144/139) in the term (-2/3)y: -2/3·(-144/139)
+    Multiply -2/3 by -144/139: 96/139
+    Result = 96/139
     x = -4 + 96/139
-Simplificar lado derecho de x = -4 + 96/139:
+Simplify right side of x = -4 + 96/139:
     x = -460/139
 
-Solución de la substitución:
+Substitution solution:
   x = -460/139 & y = -144/139
 
-Método de igualación sobre x
-Equación 1.) -x + (4/3)y + 3 = 2y + 7
-Equación 2.) -(2/5)x + 6y = 3x - y + 4
+Equalization method on x
+Equation 1.) -x + (4/3)y + 3 = 2y + 7
+Equation 2.) -(2/5)x + 6y = 3x - y + 4
 
-Aislar x en Ec1:
-  Mover (4/3)y a la derecha (cambiar signo): -x + 3 = 2y + 7 - (4/3)y
-  Mover 3 a la derecha (cambiar signo): -x = 2y + 7 - (4/3)y - 3
-  Simplificar lado derecho: -x = (2/3)y + 4
-  Dividir lado derecho entre -1: x = -(2/3)y - 4
+Isolate x in Eq1:
+  Move (4/3)y to the right (change sign): -x + 3 = 2y + 7 - (4/3)y
+  Move 3 to the right (change sign): -x = 2y + 7 - (4/3)y - 3
+  Simplify right side: -x = (2/3)y + 4
+  Divide right side by -1: x = -(2/3)y - 4
     x = -(2/3)y - 4
 
-Aislar x en Ec2:
-  Mover 6y a la derecha (cambiar signo): (-2/5)x = 3x - y + 4 - 6y
-  Mover 3x a la izquierda (cambiar signo): -(2/5)x - 3x = -y + 4 - 6y
-  Simplificar lado izquierdo: (-17/5)x = -y + 4 - 6y
-  Simplificar lado derecho: (-17/5)x = -7y + 4
-  Dividir lado derecho entre -17/5: x = (35/17)y - 20/17
+Isolate x in Eq2:
+  Move 6y to the right (change sign): (-2/5)x = 3x - y + 4 - 6y
+  Move 3x to the left (change sign): -(2/5)x - 3x = -y + 4 - 6y
+  Simplify left side: (-17/5)x = -y + 4 - 6y
+  Simplify right side: (-17/5)x = -7y + 4
+  Divide right side by -17/5: x = (35/17)y - 20/17
     x = (35/17)y - 20/17
 
-Igualar ambas ecuaciones:
+Equalize both equations:
     -(2/3)y - 4 = (35/17)y - 20/17
 
-Aislar y en esta nueva ecuación:
-  Mover -4 a la derecha (cambiar signo): (-2/3)y = (35/17)y - 20/17 + 4
-  Mover (35/17)y a la izquierda (cambiar signo): -(2/3)y - (35/17)y = -20/17 + 4
-  Simplificar lado izquierdo: (-139/51)y = -20/17 + 4
-  Simplificar lado derecho: (-139/51)y = 48/17
-  Dividir lado derecho entre -139/51: y = -144/139
+Isolate y in this new equation:
+  Move -4 to the right (change sign): (-2/3)y = (35/17)y - 20/17 + 4
+  Move (35/17)y to the left (change sign): -(2/3)y - (35/17)y = -20/17 + 4
+  Simplify left side: (-139/51)y = -20/17 + 4
+  Simplify right side: (-139/51)y = 48/17
+  Divide right side by -139/51: y = -144/139
     y = -144/139
 
-Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (-144/139) en el término (-2/3)y: -2/3·(-144/139)
-    Multiplicar -2/3 por -144/139: 96/139
-    Resultado = 96/139
+Substitute y in Eq1 isolated in step :
+  Substituting y with (-144/139) in the term (-2/3)y: -2/3·(-144/139)
+    Multiply -2/3 by -144/139: 96/139
+    Result = 96/139
     x = -4 + 96/139
-  Simplificar la equación (x = -4 + 96/139):
+  Simplify the equation (x = -4 + 96/139):
     x = -460/139
 
-Solución de la igualación:
+Equalization solution:
   x = -460/139 & y = -144/139
 
-Método de reducción sobre x
-Equación 1.) -x + (4/3)y + 3 = 2y + 7
-Equación 2.) -(2/5)x + 6y = 3x - y + 4
+Reduction method on x
+Equation 1.) -x + (4/3)y + 3 = 2y + 7
+Equation 2.) -(2/5)x + 6y = 3x - y + 4
 
-Llevar la x al mismo lado y simplificar las dos ecuaciones:
-  En equación 2:
-  Mover 3x a la izquierda (cambiar signo): -(2/5)x + 6y - 3x = -y + 4
-    Equación 1: -x + (4/3)y + 3 = 2y + 7
-    Equación 2: -(17/5)x + 6y = -y + 4
+Move x to the same side and simplify both equations:
+  In equation 2:
+  Move 3x to the left (change sign): -(2/5)x + 6y - 3x = -y + 4
+    Equation 1: -x + (4/3)y + 3 = 2y + 7
+    Equation 2: -(17/5)x + 6y = -y + 4
 
-Igualar los coeficientes de x:
-  Si alguno de los dos numeros no es entero (es una fracción):
-    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+Equalize the coefficients of x:
+  If any of the two numbers is not an integer (is a fraction):
+    The multipliers for each equation will be the coefficient of the other:
 
-      Multiplicador de Ec1: coeficiente de Ec2 = 17/5
-      Multiplicador de Ec2: coeficiente de Ec1 = 1
+      Multiplier for Eq1: coefficient of Eq2 = 17/5
+      Multiplier for Eq2: coefficient of Eq1 = 1
 
-Multiplicar cada ecuación por su multiplicador:
-  Equación 1:
+Multiply each equation by its multiplier:
+  Equation 1:
     17/5·(-x + (4/3)y + 3 = 2y + 7) ⇒ -(17/5)x + (68/15)y + 51/5 = (34/5)y + 119/5
-  Equación 2:
+  Equation 2:
     1·(-(17/5)x + 6y = -y + 4) ⇒ -(17/5)x + 6y = -y + 4
 
-Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo (-17/5)x y (-17/5)x, se restarán las ecuaciones:
+Reduce both equations to one:
+  As the coefficients have the same sign (-17/5)x and (-17/5)x, the equations will be subtracted:
     -(17/5)x + (68/15)y + 51/5 + (17/5)x - 6y = (34/5)y + 119/5 + y - 4
-  Simplificar la nueva equación para eleminar la variable x:
+  Simplify the new equation to eliminate the variable x:
     -(22/15)y + 51/5 = (39/5)y + 99/5
 
-Aislar y en esta nueva ecuación:
-  Mover 51/5 a la derecha (cambiar signo): (-22/15)y = (39/5)y + 99/5 - 51/5
-  Mover (39/5)y a la izquierda (cambiar signo): -(22/15)y - (39/5)y = 99/5 - 51/5
-  Simplificar lado izquierdo: (-139/15)y = 99/5 - 51/5
-  Simplificar lado derecho: (-139/15)y = 48/5
-  Dividir lado derecho entre -139/15: y = -144/139
+Isolate y in this new equation:
+  Move 51/5 to the right (change sign): (-22/15)y = (39/5)y + 99/5 - 51/5
+  Move (39/5)y to the left (change sign): -(22/15)y - (39/5)y = 99/5 - 51/5
+  Simplify left side: (-139/15)y = 99/5 - 51/5
+  Simplify right side: (-139/15)y = 48/5
+  Divide right side by -139/15: y = -144/139
     y = -144/139
 
-Sustituir y en la Ec1 (-x + (4/3)y + 3 = 2y + 7):
-  Sustituyendo y por (-144/139) en el término (4/3)y: 4/3·(-144/139)
-    Multiplicar 4/3 por -144/139: -192/139
-    Resultado = -192/139
-  Sustituyendo y por (-144/139) en el término 2y: 2·(-144/139)
-    Multiplicar 2 por -144/139: -288/139
-    Resultado = -288/139
+Substitute y in Eq1 (-x + (4/3)y + 3 = 2y + 7):
+  Substituting y with (-144/139) in the term (4/3)y: 4/3·(-144/139)
+    Multiply 4/3 by -144/139: -192/139
+    Result = -192/139
+  Substituting y with (-144/139) in the term 2y: 2·(-144/139)
+    Multiply 2 by -144/139: -288/139
+    Result = -288/139
     -x + 3 - 192/139 = 7 - 288/139
-Simplificar la equación:    -x + 225/139 = 685/139
+Simplify the equation:    -x + 225/139 = 685/139
 
-Aislar x en Ec1:
-  Mover 225/139 a la derecha (cambiar signo): -x = 685/139 - 225/139
-  Simplificar lado derecho: -x = 460/139
-  Dividir lado derecho entre -1: x = -460/139
+Isolate x in Eq1:
+  Move 225/139 to the right (change sign): -x = 685/139 - 225/139
+  Simplify right side: -x = 460/139
+  Divide right side by -1: x = -460/139
     x = -460/139
 
-Solución de la reducción:
+Reduction solution:
   x = -460/139 & y = -144/139
 
-Comprobación de las soluciones
-Equación 1.) -x + (4/3)y + 3 = 2y + 7
-Equación 2.) -(2/5)x + 6y = 3x - y + 4
+Verification of solutions
+Equation 1.) -x + (4/3)y + 3 = 2y + 7
+Equation 2.) -(2/5)x + 6y = 3x - y + 4
 
-Sustituir x por -460/139:
+Substitute x with -460/139:
     (4/3)y + 3 + 460/139 = 2y + 7
     6y + 184/139 = -y + 4 - 1380/139
 
-Sustituir y por -144/139:
+Substitute y with -144/139:
     3 + 460/139 - 192/139 = 7 - 288/139
     184/139 - 864/139 = 4 - 1380/139 + 144/139
 
-Simplificar todas las expresiones:
+Simplify all expressions:
     685/139 = 685/139
     -680/139 = -680/139
 
-Comprobar que se cumplen las equaciones:
-  Ambos lados de las dos equaciones son iguales!
+Check that the equations are satisfied:
+  Both sides of both equations are equal!
     685/139 = 685/139 ✓
     -680/139 = -680/139 ✓
 

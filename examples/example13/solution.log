@@ -1,159 +1,159 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) (3x+6)/9+y=8
-Equación 2.) 2*(x-y)=4
+Processing of algebraic expressions
+Equation 1.) (3x+6)/9+y=8
+Equation 2.) 2*(x-y)=4
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Sumar 3x más 6 = 3x + 6
-  Dividir 3x + 6 entre 9 = (1/3)x + 2/3
-  Sumar (1/3)x + 2/3 más y = (1/3)x + 2/3 + y
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Add 3x plus 6 = 3x + 6
+  Divide 3x + 6 by 9 = (1/3)x + 2/3
+  Add (1/3)x + 2/3 plus y = (1/3)x + 2/3 + y
   (1/3)x + y + 2/3 = 8
 
-  Restar x menos y = x - y
-  Multiplicar 2 por x - y = 2x - 2y
+  Subtract x minus y = x - y
+  Multiply 2 by x - y = 2x - 2y
   2x - 2y = 4
 
-Método de sustitución sobre x
-Equación 1.) (1/3)x + y + 2/3 = 8
-Equación 2.) 2x - 2y = 4
+Substitution method on x
+Equation 1.) (1/3)x + y + 2/3 = 8
+Equation 2.) 2x - 2y = 4
 
-Aislar x en Ec1:
-  Mover y a la derecha (cambiar signo): (1/3)x + 2/3 = 8 - y
-  Mover 2/3 a la derecha (cambiar signo): (1/3)x = 8 - y - 2/3
-  Simplificar lado derecho: (1/3)x = -y + 22/3
-  Dividir lado derecho entre 1/3: x = -3y + 22
+Isolate x in Eq1:
+  Move y to the right (change sign): (1/3)x + 2/3 = 8 - y
+  Move 2/3 to the right (change sign): (1/3)x = 8 - y - 2/3
+  Simplify right side: (1/3)x = -y + 22/3
+  Divide right side by 1/3: x = -3y + 22
     x = -3y + 22
 
-Sustituir x en Ec2:
-  Sustituyendo x por (-3y + 22) en el término 2x: 2·(-3y + 22)
-    Multiplicar 2 por -3y: -6y
-    Multiplicar 2 por 22: 44
-    Resultado = -6y + 44
+Substitute x in Eq2:
+  Substituting x with (-3y + 22) in the term 2x: 2·(-3y + 22)
+    Multiply 2 by -3y: -6y
+    Multiply 2 by 22: 44
+    Result = -6y + 44
     -2y - 6y + 44 = 4
 
-Aislar y en Ec2:
-  Mover 44 a la derecha (cambiar signo): -2y - 6y = 4 - 44
-  Simplificar lado izquierdo: -8y = 4 - 44
-  Simplificar lado derecho: -8y = -40
-  Dividir lado derecho entre -8: y = 5
+Isolate y in Eq2:
+  Move 44 to the right (change sign): -2y - 6y = 4 - 44
+  Simplify left side: -8y = 4 - 44
+  Simplify right side: -8y = -40
+  Divide right side by -8: y = 5
     y = 5
 
-Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (5) en el término -3y: -3·(5)
-    Multiplicar -3 por 5: -15
-    Resultado = -15
+Substitute y in Eq1 isolated in step :
+  Substituting y with (5) in the term -3y: -3·(5)
+    Multiply -3 by 5: -15
+    Result = -15
     x = 22 - 15
-Simplificar lado derecho de x = 22 - 15:
+Simplify right side of x = 22 - 15:
     x = 7
 
-Solución de la substitución:
+Substitution solution:
   x = 7 & y = 5
 
-Método de igualación sobre x
-Equación 1.) (1/3)x + y + 2/3 = 8
-Equación 2.) 2x - 2y = 4
+Equalization method on x
+Equation 1.) (1/3)x + y + 2/3 = 8
+Equation 2.) 2x - 2y = 4
 
-Aislar x en Ec1:
-  Mover y a la derecha (cambiar signo): (1/3)x + 2/3 = 8 - y
-  Mover 2/3 a la derecha (cambiar signo): (1/3)x = 8 - y - 2/3
-  Simplificar lado derecho: (1/3)x = -y + 22/3
-  Dividir lado derecho entre 1/3: x = -3y + 22
+Isolate x in Eq1:
+  Move y to the right (change sign): (1/3)x + 2/3 = 8 - y
+  Move 2/3 to the right (change sign): (1/3)x = 8 - y - 2/3
+  Simplify right side: (1/3)x = -y + 22/3
+  Divide right side by 1/3: x = -3y + 22
     x = -3y + 22
 
-Aislar x en Ec2:
-  Mover -2y a la derecha (cambiar signo): 2x = 4 + 2y
-  Simplificar lado derecho: 2x = 2y + 4
-  Dividir lado derecho entre 2: x = y + 2
+Isolate x in Eq2:
+  Move -2y to the right (change sign): 2x = 4 + 2y
+  Simplify right side: 2x = 2y + 4
+  Divide right side by 2: x = y + 2
     x = y + 2
 
-Igualar ambas ecuaciones:
+Equalize both equations:
     -3y + 22 = y + 2
 
-Aislar y en esta nueva ecuación:
-  Mover 22 a la derecha (cambiar signo): -3y = y + 2 - 22
-  Mover y a la izquierda (cambiar signo): -3y - y = 2 - 22
-  Simplificar lado izquierdo: -4y = 2 - 22
-  Simplificar lado derecho: -4y = -20
-  Dividir lado derecho entre -4: y = 5
+Isolate y in this new equation:
+  Move 22 to the right (change sign): -3y = y + 2 - 22
+  Move y to the left (change sign): -3y - y = 2 - 22
+  Simplify left side: -4y = 2 - 22
+  Simplify right side: -4y = -20
+  Divide right side by -4: y = 5
     y = 5
 
-Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (5) en el término -3y: -3·(5)
-    Multiplicar -3 por 5: -15
-    Resultado = -15
+Substitute y in Eq1 isolated in step :
+  Substituting y with (5) in the term -3y: -3·(5)
+    Multiply -3 by 5: -15
+    Result = -15
     x = 22 - 15
-  Simplificar la equación (x = 22 - 15):
+  Simplify the equation (x = 22 - 15):
     x = 7
 
-Solución de la igualación:
+Equalization solution:
   x = 7 & y = 5
 
-Método de reducción sobre x
-Equación 1.) (1/3)x + y + 2/3 = 8
-Equación 2.) 2x - 2y = 4
+Reduction method on x
+Equation 1.) (1/3)x + y + 2/3 = 8
+Equation 2.) 2x - 2y = 4
 
-Llevar la x al mismo lado y simplificar las dos ecuaciones:
-    Equación 1: (1/3)x + y + 2/3 = 8
-    Equación 2: 2x - 2y = 4
+Move x to the same side and simplify both equations:
+    Equation 1: (1/3)x + y + 2/3 = 8
+    Equation 2: 2x - 2y = 4
 
-Igualar los coeficientes de x:
-  Si alguno de los dos numeros no es entero (es una fracción):
-    Los multiplicadores para cada ecuación serán el coeficiente de la otra:
+Equalize the coefficients of x:
+  If any of the two numbers is not an integer (is a fraction):
+    The multipliers for each equation will be the coefficient of the other:
 
-      Multiplicador de Ec1: coeficiente de Ec2 = 2
-      Multiplicador de Ec2: coeficiente de Ec1 = 1/3
+      Multiplier for Eq1: coefficient of Eq2 = 2
+      Multiplier for Eq2: coefficient of Eq1 = 1/3
 
-Multiplicar cada ecuación por su multiplicador:
-  Equación 1:
+Multiply each equation by its multiplier:
+  Equation 1:
     2·((1/3)x + y + 2/3 = 8) ⇒ (2/3)x + 2y + 4/3 = 16
-  Equación 2:
+  Equation 2:
     1/3·(2x - 2y = 4) ⇒ (2/3)x - (2/3)y = 4/3
 
-Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo (+2/3)x y (+2/3)x, se restarán las ecuaciones:
+Reduce both equations to one:
+  As the coefficients have the same sign (+2/3)x and (+2/3)x, the equations will be subtracted:
     (2/3)x + 2y + 4/3 - (2/3)x + (2/3)y = 16 - 4/3
-  Simplificar la nueva equación para eleminar la variable x:
+  Simplify the new equation to eliminate the variable x:
     (8/3)y + 4/3 = 44/3
 
-Aislar y en esta nueva ecuación:
-  Mover 4/3 a la derecha (cambiar signo): (8/3)y = 44/3 - 4/3
-  Simplificar lado derecho: (8/3)y = 40/3
-  Dividir lado derecho entre 8/3: y = 5
+Isolate y in this new equation:
+  Move 4/3 to the right (change sign): (8/3)y = 44/3 - 4/3
+  Simplify right side: (8/3)y = 40/3
+  Divide right side by 8/3: y = 5
     y = 5
 
-Sustituir y en la Ec1 ((1/3)x + y + 2/3 = 8):
-  Sustituyendo y por (5) en el término y: 1·(5)
-    Multiplicar 1 por 5: 5
-    Resultado = 5
+Substitute y in Eq1 ((1/3)x + y + 2/3 = 8):
+  Substituting y with (5) in the term y: 1·(5)
+    Multiply 1 by 5: 5
+    Result = 5
     (1/3)x + 2/3 + 5 = 8
-Simplificar la equación:    (1/3)x + 17/3 = 8
+Simplify the equation:    (1/3)x + 17/3 = 8
 
-Aislar x en Ec1:
-  Mover 17/3 a la derecha (cambiar signo): (1/3)x = 8 - 17/3
-  Simplificar lado derecho: (1/3)x = 7/3
-  Dividir lado derecho entre 1/3: x = 7
+Isolate x in Eq1:
+  Move 17/3 to the right (change sign): (1/3)x = 8 - 17/3
+  Simplify right side: (1/3)x = 7/3
+  Divide right side by 1/3: x = 7
     x = 7
 
-Solución de la reducción:
+Reduction solution:
   x = 7 & y = 5
 
-Comprobación de las soluciones
-Equación 1.) (1/3)x + y + 2/3 = 8
-Equación 2.) 2x - 2y = 4
+Verification of solutions
+Equation 1.) (1/3)x + y + 2/3 = 8
+Equation 2.) 2x - 2y = 4
 
-Sustituir x por 7:
+Substitute x with 7:
     y + 2/3 + 7/3 = 8
     -2y + 14 = 4
 
-Sustituir y por 5:
+Substitute y with 5:
     2/3 + 7/3 + 5 = 8
     14 - 10 = 4
 
-Simplificar todas las expresiones:
+Simplify all expressions:
     8 = 8
     4 = 4
 
-Comprobar que se cumplen las equaciones:
-  Ambos lados de las dos equaciones son iguales!
+Check that the equations are satisfied:
+  Both sides of both equations are equal!
     8 = 8 ✓
     4 = 4 ✓
 

@@ -1,177 +1,177 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) 9/2-2x+y=3x+2
-Equación 2.) 2y-8/3=4x-y+1
+Processing of algebraic expressions
+Equation 1.) 9/2-2x+y=3x+2
+Equation 2.) 2y-8/3=4x-y+1
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Dividir 9 entre 2 = 9/2
-  Restar 9/2 menos 2x = 9/2 - 2x
-  Sumar 9/2 - 2x más y = 9/2 - 2x + y
-  Sumar 3x más 2 = 3x + 2
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Divide 9 by 2 = 9/2
+  Subtract 9/2 minus 2x = 9/2 - 2x
+  Add 9/2 - 2x plus y = 9/2 - 2x + y
+  Add 3x plus 2 = 3x + 2
   -2x + y + 9/2 = 3x + 2
 
-  Dividir 8 entre 3 = 8/3
-  Restar 2y menos 8/3 = 2y - 8/3
-  Restar 4x menos y = 4x - y
-  Sumar 4x - y más 1 = 4x - y + 1
+  Divide 8 by 3 = 8/3
+  Subtract 2y minus 8/3 = 2y - 8/3
+  Subtract 4x minus y = 4x - y
+  Add 4x - y plus 1 = 4x - y + 1
   2y - 8/3 = 4x - y + 1
 
-Método de sustitución sobre x
-Equación 1.) -2x + y + 9/2 = 3x + 2
-Equación 2.) 2y - 8/3 = 4x - y + 1
+Substitution method on x
+Equation 1.) -2x + y + 9/2 = 3x + 2
+Equation 2.) 2y - 8/3 = 4x - y + 1
 
-Aislar x en Ec1:
-  Mover y a la derecha (cambiar signo): -2x + 9/2 = 3x + 2 - y
-  Mover 9/2 a la derecha (cambiar signo): -2x = 3x + 2 - y - 9/2
-  Mover 3x a la izquierda (cambiar signo): -2x - 3x = 2 - y - 9/2
-  Simplificar lado izquierdo: -5x = 2 - y - 9/2
-  Simplificar lado derecho: -5x = -y - 5/2
-  Dividir lado derecho entre -5: x = (1/5)y + 1/2
+Isolate x in Eq1:
+  Move y to the right (change sign): -2x + 9/2 = 3x + 2 - y
+  Move 9/2 to the right (change sign): -2x = 3x + 2 - y - 9/2
+  Move 3x to the left (change sign): -2x - 3x = 2 - y - 9/2
+  Simplify left side: -5x = 2 - y - 9/2
+  Simplify right side: -5x = -y - 5/2
+  Divide right side by -5: x = (1/5)y + 1/2
     x = (1/5)y + 1/2
 
-Sustituir x en Ec2:
-  Sustituyendo x por ((1/5)y + 1/2) en el término 4x: 4·((1/5)y + 1/2)
-    Multiplicar 4 por (1/5)y: (4/5)y
-    Multiplicar 4 por 1/2: 2
-    Resultado = (4/5)y + 2
+Substitute x in Eq2:
+  Substituting x with ((1/5)y + 1/2) in the term 4x: 4·((1/5)y + 1/2)
+    Multiply 4 by (1/5)y: (4/5)y
+    Multiply 4 by 1/2: 2
+    Result = (4/5)y + 2
     2y - 8/3 = -y + 1 + (4/5)y + 2
 
-Aislar y en Ec2:
-  Mover -8/3 a la derecha (cambiar signo): 2y = -y + 1 + (4/5)y + 2 + 8/3
-  Mover -y a la izquierda (cambiar signo): 2y + y = 1 + (4/5)y + 2 + 8/3
-  Mover (4/5)y a la izquierda (cambiar signo): 2y + y - (4/5)y = 1 + 2 + 8/3
-  Simplificar lado izquierdo: (11/5)y = 1 + 2 + 8/3
-  Simplificar lado derecho: (11/5)y = 17/3
-  Dividir lado derecho entre 11/5: y = 85/33
+Isolate y in Eq2:
+  Move -8/3 to the right (change sign): 2y = -y + 1 + (4/5)y + 2 + 8/3
+  Move -y to the left (change sign): 2y + y = 1 + (4/5)y + 2 + 8/3
+  Move (4/5)y to the left (change sign): 2y + y - (4/5)y = 1 + 2 + 8/3
+  Simplify left side: (11/5)y = 1 + 2 + 8/3
+  Simplify right side: (11/5)y = 17/3
+  Divide right side by 11/5: y = 85/33
     y = 85/33
 
-Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (85/33) en el término (1/5)y: 1/5·(85/33)
-    Multiplicar 1/5 por 85/33: 17/33
-    Resultado = 17/33
+Substitute y in Eq1 isolated in step :
+  Substituting y with (85/33) in the term (1/5)y: 1/5·(85/33)
+    Multiply 1/5 by 85/33: 17/33
+    Result = 17/33
     x = 1/2 + 17/33
-Simplificar lado derecho de x = 1/2 + 17/33:
+Simplify right side of x = 1/2 + 17/33:
     x = 67/66
 
-Solución de la substitución:
+Substitution solution:
   x = 67/66 & y = 85/33
 
-Método de igualación sobre x
-Equación 1.) -2x + y + 9/2 = 3x + 2
-Equación 2.) 2y - 8/3 = 4x - y + 1
+Equalization method on x
+Equation 1.) -2x + y + 9/2 = 3x + 2
+Equation 2.) 2y - 8/3 = 4x - y + 1
 
-Aislar x en Ec1:
-  Mover y a la derecha (cambiar signo): -2x + 9/2 = 3x + 2 - y
-  Mover 9/2 a la derecha (cambiar signo): -2x = 3x + 2 - y - 9/2
-  Mover 3x a la izquierda (cambiar signo): -2x - 3x = 2 - y - 9/2
-  Simplificar lado izquierdo: -5x = 2 - y - 9/2
-  Simplificar lado derecho: -5x = -y - 5/2
-  Dividir lado derecho entre -5: x = (1/5)y + 1/2
+Isolate x in Eq1:
+  Move y to the right (change sign): -2x + 9/2 = 3x + 2 - y
+  Move 9/2 to the right (change sign): -2x = 3x + 2 - y - 9/2
+  Move 3x to the left (change sign): -2x - 3x = 2 - y - 9/2
+  Simplify left side: -5x = 2 - y - 9/2
+  Simplify right side: -5x = -y - 5/2
+  Divide right side by -5: x = (1/5)y + 1/2
     x = (1/5)y + 1/2
 
-Aislar x en Ec2:
-  Mover 2y a la derecha (cambiar signo): -8/3 = 4x - y + 1 - 2y
-  Mover -8/3 a la derecha (cambiar signo): 0 = 4x - y + 1 - 2y + 8/3
-  Mover 4x a la izquierda (cambiar signo): -4x = -y + 1 - 2y + 8/3
-  Simplificar lado derecho: -4x = -3y + 11/3
-  Dividir lado derecho entre -4: x = (3/4)y - 11/12
+Isolate x in Eq2:
+  Move 2y to the right (change sign): -8/3 = 4x - y + 1 - 2y
+  Move -8/3 to the right (change sign): 0 = 4x - y + 1 - 2y + 8/3
+  Move 4x to the left (change sign): -4x = -y + 1 - 2y + 8/3
+  Simplify right side: -4x = -3y + 11/3
+  Divide right side by -4: x = (3/4)y - 11/12
     x = (3/4)y - 11/12
 
-Igualar ambas ecuaciones:
+Equalize both equations:
     (1/5)y + 1/2 = (3/4)y - 11/12
 
-Aislar y en esta nueva ecuación:
-  Mover 1/2 a la derecha (cambiar signo): (1/5)y = (3/4)y - 11/12 - 1/2
-  Mover (3/4)y a la izquierda (cambiar signo): (1/5)y - (3/4)y = -11/12 - 1/2
-  Simplificar lado izquierdo: (-11/20)y = -11/12 - 1/2
-  Simplificar lado derecho: (-11/20)y = -17/12
-  Dividir lado derecho entre -11/20: y = 85/33
+Isolate y in this new equation:
+  Move 1/2 to the right (change sign): (1/5)y = (3/4)y - 11/12 - 1/2
+  Move (3/4)y to the left (change sign): (1/5)y - (3/4)y = -11/12 - 1/2
+  Simplify left side: (-11/20)y = -11/12 - 1/2
+  Simplify right side: (-11/20)y = -17/12
+  Divide right side by -11/20: y = 85/33
     y = 85/33
 
-Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (85/33) en el término (1/5)y: 1/5·(85/33)
-    Multiplicar 1/5 por 85/33: 17/33
-    Resultado = 17/33
+Substitute y in Eq1 isolated in step :
+  Substituting y with (85/33) in the term (1/5)y: 1/5·(85/33)
+    Multiply 1/5 by 85/33: 17/33
+    Result = 17/33
     x = 1/2 + 17/33
-  Simplificar la equación (x = 1/2 + 17/33):
+  Simplify the equation (x = 1/2 + 17/33):
     x = 67/66
 
-Solución de la igualación:
+Equalization solution:
   x = 67/66 & y = 85/33
 
-Método de reducción sobre x
-Equación 1.) -2x + y + 9/2 = 3x + 2
-Equación 2.) 2y - 8/3 = 4x - y + 1
+Reduction method on x
+Equation 1.) -2x + y + 9/2 = 3x + 2
+Equation 2.) 2y - 8/3 = 4x - y + 1
 
-Llevar la x al mismo lado y simplificar las dos ecuaciones:
-  En equación 1:
-  Mover 3x a la izquierda (cambiar signo): -2x + y + 9/2 - 3x = 2
-  En equación 2:
-  Mover 4x a la izquierda (cambiar signo): 2y - 8/3 - 4x = -y + 1
-    Equación 1: -5x + y + 9/2 = 2
-    Equación 2: -4x + 2y - 8/3 = -y + 1
+Move x to the same side and simplify both equations:
+  In equation 1:
+  Move 3x to the left (change sign): -2x + y + 9/2 - 3x = 2
+  In equation 2:
+  Move 4x to the left (change sign): 2y - 8/3 - 4x = -y + 1
+    Equation 1: -5x + y + 9/2 = 2
+    Equation 2: -4x + 2y - 8/3 = -y + 1
 
-Igualar los coeficientes de x:
-  Si los dos numeros son enteros (no fracciones):
-    El mínimo común múltiplo (m.c.m.) de 5 y 4 és 20 (ignorar el signo)
-    Calcular multiplicadores para cada ecuación (mcm/coeficiente):
+Equalize the coefficients of x:
+  If both numbers are integers (not fractions):
+    The least common multiple (l.c.m.) of 5 and 4 is 20 (ignore the sign)
+    Calculate multipliers for each equation (lcm/coefficient):
 
-      Multiplicador de Ec1: m.c.m / coeficiente = 20 / 5 = 4
-      Multiplicador de Ec2: m.c.m / coeficiente = 20 / 4 = 5
+      Multiplier for Eq1: l.c.m / coefficient = 20 / 5 = 4
+      Multiplier for Eq2: l.c.m / coefficient = 20 / 4 = 5
 
-Multiplicar cada ecuación por su multiplicador:
-  Equación 1:
+Multiply each equation by its multiplier:
+  Equation 1:
     4·(-5x + y + 9/2 = 2) ⇒ -20x + 4y + 18 = 8
-  Equación 2:
+  Equation 2:
     5·(-4x + 2y - 8/3 = -y + 1) ⇒ -20x + 10y - 40/3 = -5y + 5
 
-Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo -20x y -20x, se restarán las ecuaciones:
+Reduce both equations to one:
+  As the coefficients have the same sign -20x and -20x, the equations will be subtracted:
     -20x + 4y + 18 + 20x - 10y + 40/3 = 8 + 5y - 5
-  Simplificar la nueva equación para eleminar la variable x:
+  Simplify the new equation to eliminate the variable x:
     -6y + 94/3 = 5y + 3
 
-Aislar y en esta nueva ecuación:
-  Mover 94/3 a la derecha (cambiar signo): -6y = 5y + 3 - 94/3
-  Mover 5y a la izquierda (cambiar signo): -6y - 5y = 3 - 94/3
-  Simplificar lado izquierdo: -11y = 3 - 94/3
-  Simplificar lado derecho: -11y = -85/3
-  Dividir lado derecho entre -11: y = 85/33
+Isolate y in this new equation:
+  Move 94/3 to the right (change sign): -6y = 5y + 3 - 94/3
+  Move 5y to the left (change sign): -6y - 5y = 3 - 94/3
+  Simplify left side: -11y = 3 - 94/3
+  Simplify right side: -11y = -85/3
+  Divide right side by -11: y = 85/33
     y = 85/33
 
-Sustituir y en la Ec1 (-5x + y + 9/2 = 2):
-  Sustituyendo y por (85/33) en el término y: 1·(85/33)
-    Multiplicar 1 por 85/33: 85/33
-    Resultado = 85/33
+Substitute y in Eq1 (-5x + y + 9/2 = 2):
+  Substituting y with (85/33) in the term y: 1·(85/33)
+    Multiply 1 by 85/33: 85/33
+    Result = 85/33
     -5x + 9/2 + 85/33 = 2
-Simplificar la equación:    -5x + 467/66 = 2
+Simplify the equation:    -5x + 467/66 = 2
 
-Aislar x en Ec1:
-  Mover 467/66 a la derecha (cambiar signo): -5x = 2 - 467/66
-  Simplificar lado derecho: -5x = -335/66
-  Dividir lado derecho entre -5: x = 67/66
+Isolate x in Eq1:
+  Move 467/66 to the right (change sign): -5x = 2 - 467/66
+  Simplify right side: -5x = -335/66
+  Divide right side by -5: x = 67/66
     x = 67/66
 
-Solución de la reducción:
+Reduction solution:
   x = 67/66 & y = 85/33
 
-Comprobación de las soluciones
-Equación 1.) -2x + y + 9/2 = 3x + 2
-Equación 2.) 2y - 8/3 = 4x - y + 1
+Verification of solutions
+Equation 1.) -2x + y + 9/2 = 3x + 2
+Equation 2.) 2y - 8/3 = 4x - y + 1
 
-Sustituir x por 67/66:
+Substitute x with 67/66:
     y + 9/2 - 67/33 = 2 + 67/22
     2y - 8/3 = -y + 1 + 134/33
 
-Sustituir y por 85/33:
+Substitute y with 85/33:
     9/2 - 67/33 + 85/33 = 2 + 67/22
     -8/3 + 170/33 = 1 + 134/33 - 85/33
 
-Simplificar todas las expresiones:
+Simplify all expressions:
     111/22 = 111/22
     82/33 = 82/33
 
-Comprobar que se cumplen las equaciones:
-  Ambos lados de las dos equaciones son iguales!
+Check that the equations are satisfied:
+  Both sides of both equations are equal!
     111/22 = 111/22 ✓
     82/33 = 82/33 ✓
 

@@ -63,9 +63,9 @@ class Term:
         self_str = self.__str__(no_sign=self.get_sign() == "+", no_variable=True)
         expression_to_modify = deepcopy(expression)
         if logger is not None:
-            logger.info("Sustituyendo %s por (", self.variable, first_of_row=True)
+            logger.info(logger.t.substituting, self.variable, first_of_row=True)
             logger.show_math(expression, end_text="")
-            logger.info(") en el término ")
+            logger.info(logger.t.in_the_term)
             logger.show_math(self_str_with_var, end_text="")
             logger.info(": ")
             logger.show_math(
@@ -80,9 +80,9 @@ class Term:
                 old_term.__str__(no_sign=True) if old_term.get_sign() == "+" else str(old_term)
             )
             if logger is not None:
-                logger.add_item("Multiplicar %s por %s: %s", self_str, old_term_str, term_str)
+                logger.add_item(logger.t.multiply_a_by_b, self_str, old_term_str, term_str)
         if logger is not None:
-            logger.add_item("Resultado = %s", expression_to_modify)
+            logger.add_item(logger.t.result_is, expression_to_modify)
             logger.exit_itemize()
         return expression_to_modify.terms
 

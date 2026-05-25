@@ -69,11 +69,11 @@ class Equation:
             self.send_left(term)
         simplified_left = self.left.simplify()
         if simplified_left:
-            self.logger.info("Simplificar lado izquierdo: ", first_of_row=True)
+            self.logger.info(self.logger.t.simplify_left, first_of_row=True)
             self.logger.show_math(self)
         simplified_right = self.right.simplify()
         if simplified_right:
-            self.logger.info("Simplificar lado derecho: ", first_of_row=True)
+            self.logger.info(self.logger.t.simplify_right, first_of_row=True)
             self.logger.show_math(self)
         self._check_special_cases()
         if len(self.left) != 1:
@@ -84,7 +84,7 @@ class Equation:
             multiplier = "(1)/(" + str(coefficient) + ")"
             self.right.multiply_by_number(multiplier)
             self.left[0].delete_coefficient()
-            self.logger.info("Dividir lado derecho entre ", first_of_row=True)
+            self.logger.info(self.logger.t.divide_right_by, first_of_row=True)
             self.logger.show_math(coefficient, end_text="")
             self.logger.info(": ")
             self.logger.show_math(self)
@@ -106,10 +106,12 @@ class Equation:
             self.right.remove_term(term)
             term.flip_sign()
             self.left.append_term(term)
-        self.logger.info("Mover ", first_of_row=True)
+        self.logger.info(self.logger.t.move, first_of_row=True)
         self.logger.show_math(term_before_flip, end_text=" ")
-        direction_text = "derecha" if direction_right else "izquierda"
-        self.logger.info("a la %s (cambiar signo): ", direction_text)
+        direction_text = (
+            self.logger.t.direction_right if direction_right else self.logger.t.direction_left
+        )
+        self.logger.info(self.logger.t.to_dir_change_sign, direction_text)
         self.logger.show_math(self)
 
     def substitute(

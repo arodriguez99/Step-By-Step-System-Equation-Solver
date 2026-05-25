@@ -1,162 +1,162 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) 2x+3y/2-x=7
-Equación 2.) 5x-y/3=2x+15
+Processing of algebraic expressions
+Equation 1.) 2x+3y/2-x=7
+Equation 2.) 5x-y/3=2x+15
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Dividir 3y entre 2 = (3/2)y
-  Sumar 2x más (3/2)y = 2x + (3/2)y
-  Restar 2x + (3/2)y menos x = 2x + (3/2)y - x
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Divide 3y by 2 = (3/2)y
+  Add 2x plus (3/2)y = 2x + (3/2)y
+  Subtract 2x + (3/2)y minus x = 2x + (3/2)y - x
   x + (3/2)y = 7
 
-  Dividir y entre 3 = (1/3)y
-  Restar 5x menos (1/3)y = 5x - (1/3)y
-  Sumar 2x más 15 = 2x + 15
+  Divide y by 3 = (1/3)y
+  Subtract 5x minus (1/3)y = 5x - (1/3)y
+  Add 2x plus 15 = 2x + 15
   5x - (1/3)y = 2x + 15
 
-Método de sustitución sobre x
-Equación 1.) x + (3/2)y = 7
-Equación 2.) 5x - (1/3)y = 2x + 15
+Substitution method on x
+Equation 1.) x + (3/2)y = 7
+Equation 2.) 5x - (1/3)y = 2x + 15
 
-Aislar x en Ec1:
-  Mover (3/2)y a la derecha (cambiar signo): x = 7 - (3/2)y
-  Simplificar lado derecho: x = -(3/2)y + 7
+Isolate x in Eq1:
+  Move (3/2)y to the right (change sign): x = 7 - (3/2)y
+  Simplify right side: x = -(3/2)y + 7
     x = -(3/2)y + 7
 
-Sustituir x en Ec2:
-  Sustituyendo x por (-(3/2)y + 7) en el término 5x: 5·(-(3/2)y + 7)
-    Multiplicar 5 por (-3/2)y: (-15/2)y
-    Multiplicar 5 por 7: 35
-    Resultado = -(15/2)y + 35
-  Sustituyendo x por (-(3/2)y + 7) en el término 2x: 2·(-(3/2)y + 7)
-    Multiplicar 2 por (-3/2)y: -3y
-    Multiplicar 2 por 7: 14
-    Resultado = -3y + 14
+Substitute x in Eq2:
+  Substituting x with (-(3/2)y + 7) in the term 5x: 5·(-(3/2)y + 7)
+    Multiply 5 by (-3/2)y: (-15/2)y
+    Multiply 5 by 7: 35
+    Result = -(15/2)y + 35
+  Substituting x with (-(3/2)y + 7) in the term 2x: 2·(-(3/2)y + 7)
+    Multiply 2 by (-3/2)y: -3y
+    Multiply 2 by 7: 14
+    Result = -3y + 14
     -(1/3)y - (15/2)y + 35 = 15 - 3y + 14
 
-Aislar y en Ec2:
-  Mover 35 a la derecha (cambiar signo): -(1/3)y - (15/2)y = 15 - 3y + 14 - 35
-  Mover -3y a la izquierda (cambiar signo): -(1/3)y - (15/2)y + 3y = 15 + 14 - 35
-  Simplificar lado izquierdo: (-29/6)y = 15 + 14 - 35
-  Simplificar lado derecho: (-29/6)y = -6
-  Dividir lado derecho entre -29/6: y = 36/29
+Isolate y in Eq2:
+  Move 35 to the right (change sign): -(1/3)y - (15/2)y = 15 - 3y + 14 - 35
+  Move -3y to the left (change sign): -(1/3)y - (15/2)y + 3y = 15 + 14 - 35
+  Simplify left side: (-29/6)y = 15 + 14 - 35
+  Simplify right side: (-29/6)y = -6
+  Divide right side by -29/6: y = 36/29
     y = 36/29
 
-Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (36/29) en el término (-3/2)y: -3/2·(36/29)
-    Multiplicar -3/2 por 36/29: -54/29
-    Resultado = -54/29
+Substitute y in Eq1 isolated in step :
+  Substituting y with (36/29) in the term (-3/2)y: -3/2·(36/29)
+    Multiply -3/2 by 36/29: -54/29
+    Result = -54/29
     x = 7 - 54/29
-Simplificar lado derecho de x = 7 - 54/29:
+Simplify right side of x = 7 - 54/29:
     x = 149/29
 
-Solución de la substitución:
+Substitution solution:
   x = 149/29 & y = 36/29
 
-Método de igualación sobre x
-Equación 1.) x + (3/2)y = 7
-Equación 2.) 5x - (1/3)y = 2x + 15
+Equalization method on x
+Equation 1.) x + (3/2)y = 7
+Equation 2.) 5x - (1/3)y = 2x + 15
 
-Aislar x en Ec1:
-  Mover (3/2)y a la derecha (cambiar signo): x = 7 - (3/2)y
-  Simplificar lado derecho: x = -(3/2)y + 7
+Isolate x in Eq1:
+  Move (3/2)y to the right (change sign): x = 7 - (3/2)y
+  Simplify right side: x = -(3/2)y + 7
     x = -(3/2)y + 7
 
-Aislar x en Ec2:
-  Mover (-1/3)y a la derecha (cambiar signo): 5x = 2x + 15 + (1/3)y
-  Mover 2x a la izquierda (cambiar signo): 5x - 2x = 15 + (1/3)y
-  Simplificar lado izquierdo: 3x = 15 + (1/3)y
-  Simplificar lado derecho: 3x = (1/3)y + 15
-  Dividir lado derecho entre 3: x = (1/9)y + 5
+Isolate x in Eq2:
+  Move (-1/3)y to the right (change sign): 5x = 2x + 15 + (1/3)y
+  Move 2x to the left (change sign): 5x - 2x = 15 + (1/3)y
+  Simplify left side: 3x = 15 + (1/3)y
+  Simplify right side: 3x = (1/3)y + 15
+  Divide right side by 3: x = (1/9)y + 5
     x = (1/9)y + 5
 
-Igualar ambas ecuaciones:
+Equalize both equations:
     -(3/2)y + 7 = (1/9)y + 5
 
-Aislar y en esta nueva ecuación:
-  Mover 7 a la derecha (cambiar signo): (-3/2)y = (1/9)y + 5 - 7
-  Mover (1/9)y a la izquierda (cambiar signo): -(3/2)y - (1/9)y = 5 - 7
-  Simplificar lado izquierdo: (-29/18)y = 5 - 7
-  Simplificar lado derecho: (-29/18)y = -2
-  Dividir lado derecho entre -29/18: y = 36/29
+Isolate y in this new equation:
+  Move 7 to the right (change sign): (-3/2)y = (1/9)y + 5 - 7
+  Move (1/9)y to the left (change sign): -(3/2)y - (1/9)y = 5 - 7
+  Simplify left side: (-29/18)y = 5 - 7
+  Simplify right side: (-29/18)y = -2
+  Divide right side by -29/18: y = 36/29
     y = 36/29
 
-Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (36/29) en el término (-3/2)y: -3/2·(36/29)
-    Multiplicar -3/2 por 36/29: -54/29
-    Resultado = -54/29
+Substitute y in Eq1 isolated in step :
+  Substituting y with (36/29) in the term (-3/2)y: -3/2·(36/29)
+    Multiply -3/2 by 36/29: -54/29
+    Result = -54/29
     x = 7 - 54/29
-  Simplificar la equación (x = 7 - 54/29):
+  Simplify the equation (x = 7 - 54/29):
     x = 149/29
 
-Solución de la igualación:
+Equalization solution:
   x = 149/29 & y = 36/29
 
-Método de reducción sobre x
-Equación 1.) x + (3/2)y = 7
-Equación 2.) 5x - (1/3)y = 2x + 15
+Reduction method on x
+Equation 1.) x + (3/2)y = 7
+Equation 2.) 5x - (1/3)y = 2x + 15
 
-Llevar la x al mismo lado y simplificar las dos ecuaciones:
-  En equación 2:
-  Mover 2x a la izquierda (cambiar signo): 5x - (1/3)y - 2x = 15
-    Equación 1: x + (3/2)y = 7
-    Equación 2: 3x - (1/3)y = 15
+Move x to the same side and simplify both equations:
+  In equation 2:
+  Move 2x to the left (change sign): 5x - (1/3)y - 2x = 15
+    Equation 1: x + (3/2)y = 7
+    Equation 2: 3x - (1/3)y = 15
 
-Igualar los coeficientes de x:
-  Si los dos numeros son enteros (no fracciones):
-    El mínimo común múltiplo (m.c.m.) de 1 y 3 és 3 (ignorar el signo)
-    Calcular multiplicadores para cada ecuación (mcm/coeficiente):
+Equalize the coefficients of x:
+  If both numbers are integers (not fractions):
+    The least common multiple (l.c.m.) of 1 and 3 is 3 (ignore the sign)
+    Calculate multipliers for each equation (lcm/coefficient):
 
-      Multiplicador de Ec1: m.c.m / coeficiente = 3 / 1 = 3
-      Multiplicador de Ec2: m.c.m / coeficiente = 3 / 3 = 1
+      Multiplier for Eq1: l.c.m / coefficient = 3 / 1 = 3
+      Multiplier for Eq2: l.c.m / coefficient = 3 / 3 = 1
 
-Multiplicar cada ecuación por su multiplicador:
-  Equación 1:
+Multiply each equation by its multiplier:
+  Equation 1:
     3·(x + (3/2)y = 7) ⇒ 3x + (9/2)y = 21
-  Equación 2:
+  Equation 2:
     1·(3x - (1/3)y = 15) ⇒ 3x - (1/3)y = 15
 
-Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo +3x y +3x, se restarán las ecuaciones:
+Reduce both equations to one:
+  As the coefficients have the same sign +3x and +3x, the equations will be subtracted:
     3x + (9/2)y - 3x + (1/3)y = 21 - 15
-  Simplificar la nueva equación para eleminar la variable x:
+  Simplify the new equation to eliminate the variable x:
     (29/6)y = 6
 
-Aislar y en esta nueva ecuación:
-  Dividir lado derecho entre 29/6: y = 36/29
+Isolate y in this new equation:
+  Divide right side by 29/6: y = 36/29
     y = 36/29
 
-Sustituir y en la Ec1 (x + (3/2)y = 7):
-  Sustituyendo y por (36/29) en el término (3/2)y: 3/2·(36/29)
-    Multiplicar 3/2 por 36/29: 54/29
-    Resultado = 54/29
+Substitute y in Eq1 (x + (3/2)y = 7):
+  Substituting y with (36/29) in the term (3/2)y: 3/2·(36/29)
+    Multiply 3/2 by 36/29: 54/29
+    Result = 54/29
     x + 54/29 = 7
 
-Aislar x en Ec1:
-  Mover 54/29 a la derecha (cambiar signo): x = 7 - 54/29
-  Simplificar lado derecho: x = 149/29
+Isolate x in Eq1:
+  Move 54/29 to the right (change sign): x = 7 - 54/29
+  Simplify right side: x = 149/29
     x = 149/29
 
-Solución de la reducción:
+Reduction solution:
   x = 149/29 & y = 36/29
 
-Comprobación de las soluciones
-Equación 1.) x + (3/2)y = 7
-Equación 2.) 5x - (1/3)y = 2x + 15
+Verification of solutions
+Equation 1.) x + (3/2)y = 7
+Equation 2.) 5x - (1/3)y = 2x + 15
 
-Sustituir x por 149/29:
+Substitute x with 149/29:
     (3/2)y + 149/29 = 7
     -(1/3)y + 745/29 = 15 + 298/29
 
-Sustituir y por 36/29:
+Substitute y with 36/29:
     149/29 + 54/29 = 7
     745/29 - 12/29 = 15 + 298/29
 
-Simplificar todas las expresiones:
+Simplify all expressions:
     7 = 7
     733/29 = 733/29
 
-Comprobar que se cumplen las equaciones:
-  Ambos lados de las dos equaciones son iguales!
+Check that the equations are satisfied:
+  Both sides of both equations are equal!
     7 = 7 ✓
     733/29 = 733/29 ✓
 

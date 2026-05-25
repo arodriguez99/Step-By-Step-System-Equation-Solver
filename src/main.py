@@ -39,18 +39,25 @@ def _parse_args() -> argparse.Namespace:
         default="pdf",
         help="Output mode: generate PDF report or print steps in terminal",
     )
+    parser.add_argument(
+        "-l",
+        "--language",
+        choices=("es", "en"),
+        default="es",
+        help="Output language: es for Spanish (default), en for English",
+    )
     return parser.parse_args()
 
 
 def main() -> None:
     args = _parse_args()
-    logger = LatexLogger() if args.output == "pdf" else CmdLogger()
-
-    top_section = logger.log_header(
-        "Procesamiento de las expresiones algebraicas", args.equation1, args.equation2
+    logger = (
+        LatexLogger(lang=args.language) if args.output == "pdf" else CmdLogger(lang=args.language)
     )
+
+    top_section = logger.log_header(logger.t.header_process, args.equation1, args.equation2)
     logger.info(
-        "\nSimplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:",
+        logger.t.hint_normalize,
         first_of_row=True,
     )
     equation1 = Equation.parse_equation(args.equation1, logger)

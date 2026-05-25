@@ -1,37 +1,37 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) x+y=2
-Equación 2.) 2x+2y=4
+Processing of algebraic expressions
+Equation 1.) x+y=2
+Equation 2.) 2x+2y=4
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Sumar x más y = x + y
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Add x plus y = x + y
   x + y = 2
 
-  Sumar 2x más 2y = 2x + 2y
+  Add 2x plus 2y = 2x + 2y
   2x + 2y = 4
 
-Método de sustitución sobre x
-Equación 1.) x + y = 2
-Equación 2.) 2x + 2y = 4
+Substitution method on x
+Equation 1.) x + y = 2
+Equation 2.) 2x + 2y = 4
 
-Aislar x en Ec1:
-  Mover y a la derecha (cambiar signo): x = 2 - y
-  Simplificar lado derecho: x = -y + 2
+Isolate x in Eq1:
+  Move y to the right (change sign): x = 2 - y
+  Simplify right side: x = -y + 2
     x = -y + 2
 
-Sustituir x en Ec2:
-  Sustituyendo x por (-y + 2) en el término 2x: 2·(-y + 2)
-    Multiplicar 2 por -y: -2y
-    Multiplicar 2 por 2: 4
-    Resultado = -2y + 4
+Substitute x in Eq2:
+  Substituting x with (-y + 2) in the term 2x: 2·(-y + 2)
+    Multiply 2 by -y: -2y
+    Multiply 2 by 2: 4
+    Result = -2y + 4
     2y - 2y + 4 = 4
 
-Aislar y en Ec2:
-  Mover 4 a la derecha (cambiar signo): 2y - 2y = 4 - 4
-  Simplificar lado izquierdo: 0 = 4 - 4
-  Simplificar lado derecho: 0 = 0
+Isolate y in Eq2:
+  Move 4 to the right (change sign): 2y - 2y = 4 - 4
+  Simplify left side: 0 = 4 - 4
+  Simplify right side: 0 = 0
 
-Hay infinitas soluciones!
-  Como hemos llegado a un punto donde los dos lados de la equación son iguales:
+There are infinite solutions!
+  We have reached a point where both sides of the equation are equal:
     0 = 0
-  Podemos concluir que el sistema de equaciones tiene infinitas soluciones!
+  We can conclude that the system of equations has infinite solutions!
 

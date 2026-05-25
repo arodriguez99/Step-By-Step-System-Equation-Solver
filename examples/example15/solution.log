@@ -1,162 +1,162 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) (9-3y)/8+2x=7
-Equación 2.) 3*(y-2)+x=4
+Processing of algebraic expressions
+Equation 1.) (9-3y)/8+2x=7
+Equation 2.) 3*(y-2)+x=4
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Restar 9 menos 3y = 9 - 3y
-  Dividir 9 - 3y entre 8 = 9/8 - (3/8)y
-  Sumar 9/8 - (3/8)y más 2x = 9/8 - (3/8)y + 2x
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Subtract 9 minus 3y = 9 - 3y
+  Divide 9 - 3y by 8 = 9/8 - (3/8)y
+  Add 9/8 - (3/8)y plus 2x = 9/8 - (3/8)y + 2x
   2x - (3/8)y + 9/8 = 7
 
-  Restar y menos 2 = y - 2
-  Multiplicar 3 por y - 2 = 3y - 6
-  Sumar 3y - 6 más x = 3y - 6 + x
+  Subtract y minus 2 = y - 2
+  Multiply 3 by y - 2 = 3y - 6
+  Add 3y - 6 plus x = 3y - 6 + x
   x + 3y - 6 = 4
 
-Método de sustitución sobre x
-Equación 1.) 2x - (3/8)y + 9/8 = 7
-Equación 2.) x + 3y - 6 = 4
+Substitution method on x
+Equation 1.) 2x - (3/8)y + 9/8 = 7
+Equation 2.) x + 3y - 6 = 4
 
-Aislar x en Ec1:
-  Mover (-3/8)y a la derecha (cambiar signo): 2x + 9/8 = 7 + (3/8)y
-  Mover 9/8 a la derecha (cambiar signo): 2x = 7 + (3/8)y - 9/8
-  Simplificar lado derecho: 2x = (3/8)y + 47/8
-  Dividir lado derecho entre 2: x = (3/16)y + 47/16
+Isolate x in Eq1:
+  Move (-3/8)y to the right (change sign): 2x + 9/8 = 7 + (3/8)y
+  Move 9/8 to the right (change sign): 2x = 7 + (3/8)y - 9/8
+  Simplify right side: 2x = (3/8)y + 47/8
+  Divide right side by 2: x = (3/16)y + 47/16
     x = (3/16)y + 47/16
 
-Sustituir x en Ec2:
-  Sustituyendo x por ((3/16)y + 47/16) en el término x: 1·((3/16)y + 47/16)
-    Multiplicar 1 por (3/16)y: (3/16)y
-    Multiplicar 1 por 47/16: 47/16
-    Resultado = (3/16)y + 47/16
+Substitute x in Eq2:
+  Substituting x with ((3/16)y + 47/16) in the term x: 1·((3/16)y + 47/16)
+    Multiply 1 by (3/16)y: (3/16)y
+    Multiply 1 by 47/16: 47/16
+    Result = (3/16)y + 47/16
     3y - 6 + (3/16)y + 47/16 = 4
 
-Aislar y en Ec2:
-  Mover -6 a la derecha (cambiar signo): 3y + (3/16)y + 47/16 = 4 + 6
-  Mover 47/16 a la derecha (cambiar signo): 3y + (3/16)y = 4 + 6 - 47/16
-  Simplificar lado izquierdo: (51/16)y = 4 + 6 - 47/16
-  Simplificar lado derecho: (51/16)y = 113/16
-  Dividir lado derecho entre 51/16: y = 113/51
+Isolate y in Eq2:
+  Move -6 to the right (change sign): 3y + (3/16)y + 47/16 = 4 + 6
+  Move 47/16 to the right (change sign): 3y + (3/16)y = 4 + 6 - 47/16
+  Simplify left side: (51/16)y = 4 + 6 - 47/16
+  Simplify right side: (51/16)y = 113/16
+  Divide right side by 51/16: y = 113/51
     y = 113/51
 
-Sustituir y en Ec1 aislada en el paso :
-  Sustituyendo y por (113/51) en el término (3/16)y: 3/16·(113/51)
-    Multiplicar 3/16 por 113/51: 113/272
-    Resultado = 113/272
+Substitute y in Eq1 isolated in step :
+  Substituting y with (113/51) in the term (3/16)y: 3/16·(113/51)
+    Multiply 3/16 by 113/51: 113/272
+    Result = 113/272
     x = 47/16 + 113/272
-Simplificar lado derecho de x = 47/16 + 113/272:
+Simplify right side of x = 47/16 + 113/272:
     x = 57/17
 
-Solución de la substitución:
+Substitution solution:
   x = 57/17 & y = 113/51
 
-Método de igualación sobre x
-Equación 1.) 2x - (3/8)y + 9/8 = 7
-Equación 2.) x + 3y - 6 = 4
+Equalization method on x
+Equation 1.) 2x - (3/8)y + 9/8 = 7
+Equation 2.) x + 3y - 6 = 4
 
-Aislar x en Ec1:
-  Mover (-3/8)y a la derecha (cambiar signo): 2x + 9/8 = 7 + (3/8)y
-  Mover 9/8 a la derecha (cambiar signo): 2x = 7 + (3/8)y - 9/8
-  Simplificar lado derecho: 2x = (3/8)y + 47/8
-  Dividir lado derecho entre 2: x = (3/16)y + 47/16
+Isolate x in Eq1:
+  Move (-3/8)y to the right (change sign): 2x + 9/8 = 7 + (3/8)y
+  Move 9/8 to the right (change sign): 2x = 7 + (3/8)y - 9/8
+  Simplify right side: 2x = (3/8)y + 47/8
+  Divide right side by 2: x = (3/16)y + 47/16
     x = (3/16)y + 47/16
 
-Aislar x en Ec2:
-  Mover 3y a la derecha (cambiar signo): x - 6 = 4 - 3y
-  Mover -6 a la derecha (cambiar signo): x = 4 - 3y + 6
-  Simplificar lado derecho: x = -3y + 10
+Isolate x in Eq2:
+  Move 3y to the right (change sign): x - 6 = 4 - 3y
+  Move -6 to the right (change sign): x = 4 - 3y + 6
+  Simplify right side: x = -3y + 10
     x = -3y + 10
 
-Igualar ambas ecuaciones:
+Equalize both equations:
     (3/16)y + 47/16 = -3y + 10
 
-Aislar y en esta nueva ecuación:
-  Mover 47/16 a la derecha (cambiar signo): (3/16)y = -3y + 10 - 47/16
-  Mover -3y a la izquierda (cambiar signo): (3/16)y + 3y = 10 - 47/16
-  Simplificar lado izquierdo: (51/16)y = 10 - 47/16
-  Simplificar lado derecho: (51/16)y = 113/16
-  Dividir lado derecho entre 51/16: y = 113/51
+Isolate y in this new equation:
+  Move 47/16 to the right (change sign): (3/16)y = -3y + 10 - 47/16
+  Move -3y to the left (change sign): (3/16)y + 3y = 10 - 47/16
+  Simplify left side: (51/16)y = 10 - 47/16
+  Simplify right side: (51/16)y = 113/16
+  Divide right side by 51/16: y = 113/51
     y = 113/51
 
-Sustituir y en Ec1 aislada en paso :
-  Sustituyendo y por (113/51) en el término (3/16)y: 3/16·(113/51)
-    Multiplicar 3/16 por 113/51: 113/272
-    Resultado = 113/272
+Substitute y in Eq1 isolated in step :
+  Substituting y with (113/51) in the term (3/16)y: 3/16·(113/51)
+    Multiply 3/16 by 113/51: 113/272
+    Result = 113/272
     x = 47/16 + 113/272
-  Simplificar la equación (x = 47/16 + 113/272):
+  Simplify the equation (x = 47/16 + 113/272):
     x = 57/17
 
-Solución de la igualación:
+Equalization solution:
   x = 57/17 & y = 113/51
 
-Método de reducción sobre x
-Equación 1.) 2x - (3/8)y + 9/8 = 7
-Equación 2.) x + 3y - 6 = 4
+Reduction method on x
+Equation 1.) 2x - (3/8)y + 9/8 = 7
+Equation 2.) x + 3y - 6 = 4
 
-Llevar la x al mismo lado y simplificar las dos ecuaciones:
-    Equación 1: 2x - (3/8)y + 9/8 = 7
-    Equación 2: x + 3y - 6 = 4
+Move x to the same side and simplify both equations:
+    Equation 1: 2x - (3/8)y + 9/8 = 7
+    Equation 2: x + 3y - 6 = 4
 
-Igualar los coeficientes de x:
-  Si los dos numeros son enteros (no fracciones):
-    El mínimo común múltiplo (m.c.m.) de 2 y 1 és 2 (ignorar el signo)
-    Calcular multiplicadores para cada ecuación (mcm/coeficiente):
+Equalize the coefficients of x:
+  If both numbers are integers (not fractions):
+    The least common multiple (l.c.m.) of 2 and 1 is 2 (ignore the sign)
+    Calculate multipliers for each equation (lcm/coefficient):
 
-      Multiplicador de Ec1: m.c.m / coeficiente = 2 / 2 = 1
-      Multiplicador de Ec2: m.c.m / coeficiente = 2 / 1 = 2
+      Multiplier for Eq1: l.c.m / coefficient = 2 / 2 = 1
+      Multiplier for Eq2: l.c.m / coefficient = 2 / 1 = 2
 
-Multiplicar cada ecuación por su multiplicador:
-  Equación 1:
+Multiply each equation by its multiplier:
+  Equation 1:
     1·(2x - (3/8)y + 9/8 = 7) ⇒ 2x - (3/8)y + 9/8 = 7
-  Equación 2:
+  Equation 2:
     2·(x + 3y - 6 = 4) ⇒ 2x + 6y - 12 = 8
 
-Reducir las dos equaciones a una:
-  Como los coeficientes tienen el mismo signo +2x y +2x, se restarán las ecuaciones:
+Reduce both equations to one:
+  As the coefficients have the same sign +2x and +2x, the equations will be subtracted:
     2x - (3/8)y + 9/8 - 2x - 6y + 12 = 7 - 8
-  Simplificar la nueva equación para eleminar la variable x:
+  Simplify the new equation to eliminate the variable x:
     -(51/8)y + 105/8 = -1
 
-Aislar y en esta nueva ecuación:
-  Mover 105/8 a la derecha (cambiar signo): (-51/8)y = -1 - 105/8
-  Simplificar lado derecho: (-51/8)y = -113/8
-  Dividir lado derecho entre -51/8: y = 113/51
+Isolate y in this new equation:
+  Move 105/8 to the right (change sign): (-51/8)y = -1 - 105/8
+  Simplify right side: (-51/8)y = -113/8
+  Divide right side by -51/8: y = 113/51
     y = 113/51
 
-Sustituir y en la Ec1 (2x - (3/8)y + 9/8 = 7):
-  Sustituyendo y por (113/51) en el término (-3/8)y: -3/8·(113/51)
-    Multiplicar -3/8 por 113/51: -113/136
-    Resultado = -113/136
+Substitute y in Eq1 (2x - (3/8)y + 9/8 = 7):
+  Substituting y with (113/51) in the term (-3/8)y: -3/8·(113/51)
+    Multiply -3/8 by 113/51: -113/136
+    Result = -113/136
     2x + 9/8 - 113/136 = 7
-Simplificar la equación:    2x + 5/17 = 7
+Simplify the equation:    2x + 5/17 = 7
 
-Aislar x en Ec1:
-  Mover 5/17 a la derecha (cambiar signo): 2x = 7 - 5/17
-  Simplificar lado derecho: 2x = 114/17
-  Dividir lado derecho entre 2: x = 57/17
+Isolate x in Eq1:
+  Move 5/17 to the right (change sign): 2x = 7 - 5/17
+  Simplify right side: 2x = 114/17
+  Divide right side by 2: x = 57/17
     x = 57/17
 
-Solución de la reducción:
+Reduction solution:
   x = 57/17 & y = 113/51
 
-Comprobación de las soluciones
-Equación 1.) 2x - (3/8)y + 9/8 = 7
-Equación 2.) x + 3y - 6 = 4
+Verification of solutions
+Equation 1.) 2x - (3/8)y + 9/8 = 7
+Equation 2.) x + 3y - 6 = 4
 
-Sustituir x por 57/17:
+Substitute x with 57/17:
     -(3/8)y + 9/8 + 114/17 = 7
     3y - 6 + 57/17 = 4
 
-Sustituir y por 113/51:
+Substitute y with 113/51:
     9/8 + 114/17 - 113/136 = 7
     -6 + 57/17 + 113/17 = 4
 
-Simplificar todas las expresiones:
+Simplify all expressions:
     7 = 7
     4 = 4
 
-Comprobar que se cumplen las equaciones:
-  Ambos lados de las dos equaciones son iguales!
+Check that the equations are satisfied:
+  Both sides of both equations are equal!
     7 = 7 ✓
     4 = 4 ✓
 

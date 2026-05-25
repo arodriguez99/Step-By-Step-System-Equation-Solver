@@ -1,37 +1,37 @@
-Procesamiento de las expresiones algebraicas
-Equación 1.) x+y=2
-Equación 2.) x+y=5
+Processing of algebraic expressions
+Equation 1.) x+y=2
+Equation 2.) x+y=5
 
-Simplificar y normalizar los paréntesis y operaciones de cada lado de las ecuaciones:
-  Sumar x más y = x + y
+Simplify and normalize the parentheses and operations on each side of the equations:
+  Add x plus y = x + y
   x + y = 2
 
-  Sumar x más y = x + y
+  Add x plus y = x + y
   x + y = 5
 
-Método de sustitución sobre x
-Equación 1.) x + y = 2
-Equación 2.) x + y = 5
+Substitution method on x
+Equation 1.) x + y = 2
+Equation 2.) x + y = 5
 
-Aislar x en Ec1:
-  Mover y a la derecha (cambiar signo): x = 2 - y
-  Simplificar lado derecho: x = -y + 2
+Isolate x in Eq1:
+  Move y to the right (change sign): x = 2 - y
+  Simplify right side: x = -y + 2
     x = -y + 2
 
-Sustituir x en Ec2:
-  Sustituyendo x por (-y + 2) en el término x: 1·(-y + 2)
-    Multiplicar 1 por -y: -y
-    Multiplicar 1 por 2: 2
-    Resultado = -y + 2
+Substitute x in Eq2:
+  Substituting x with (-y + 2) in the term x: 1·(-y + 2)
+    Multiply 1 by -y: -y
+    Multiply 1 by 2: 2
+    Result = -y + 2
     y - y + 2 = 5
 
-Aislar y en Ec2:
-  Mover 2 a la derecha (cambiar signo): y - y = 5 - 2
-  Simplificar lado izquierdo: 0 = 5 - 2
-  Simplificar lado derecho: 0 = 3
+Isolate y in Eq2:
+  Move 2 to the right (change sign): y - y = 5 - 2
+  Simplify left side: 0 = 5 - 2
+  Simplify right side: 0 = 3
 
-No hay solución!
-  Como hemos llegado a un punto donde los dos lados de la equación son diferentes:
+No solution!
+  We have reached a point where both sides of the equation are different:
     0 = 3
-  Podemos concluir que el sistema de equaciones no tiene ninguna solución!
+  We can conclude that the system of equations has no solution!
 

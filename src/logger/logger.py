@@ -2,8 +2,13 @@ from abc import abstractmethod
 from collections.abc import Iterator
 from contextlib import contextmanager
 
+from src.utils.translations import Lang, Translations, get_translations
+
 
 class Logger:
+    def __init__(self, lang: Lang = "es") -> None:
+        self.t: Translations = get_translations(lang)
+
     @abstractmethod
     def log_header(
         self,

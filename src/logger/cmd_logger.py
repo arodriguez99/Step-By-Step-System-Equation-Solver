@@ -3,6 +3,7 @@ import re
 from typing import TextIO
 
 from src.logger.logger import Logger
+from src.utils.translations import Lang
 
 
 class CmdLogger(Logger):
@@ -16,8 +17,8 @@ class CmdLogger(Logger):
         normalized = re.sub(r"\\cmark", "✓", normalized)
         return re.sub(r"\\xmark", "✗", normalized)
 
-    def __init__(self, stream: TextIO | None = None) -> None:
-        super().__init__()
+    def __init__(self, stream: TextIO | None = None, lang: Lang = "es") -> None:
+        super().__init__(lang)
         root_logger = logging.getLogger()
         root_logger.setLevel(logging.INFO)
         root_logger.handlers.clear()
@@ -36,8 +37,8 @@ class CmdLogger(Logger):
     ) -> None:
         self.logger.info("%s\n", section_name)
         if equation1 is not None and equation2 is not None:
-            self.logger.info("Equación 1.) %s\n", equation1)
-            self.logger.info("Equación 2.) %s\n", equation2)
+            self.logger.info(self.t.eq1_log_fmt, equation1)
+            self.logger.info(self.t.eq2_log_fmt, equation2)
         self.level = [0]
 
     def log_result(self, math_term: object, end_text: str = "\n") -> None:
@@ -58,30 +59,18 @@ class CmdLogger(Logger):
         self.logger.info("  %s = %s & %s = %s\n\n", variable, solution1, other_variable, solution2)
 
     def log_no_solutions(self, equation: object) -> None:
-        subsection = self.enter_section("No hay solución!", 2)
-        self.info(
-            "Como hemos llegado a un punto donde los dos lados de la equación son diferentes:\n",
-            first_of_row=True,
-        )
+        subsection = self.enter_section(self.t.no_solutions_title, 2)
+        self.info(self.t.no_solutions_desc1 + "\n", first_of_row=True)
         self.log_result(equation)
-        self.info(
-            "Podemos concluir que el sistema de equaciones no tiene ninguna solución!\n\n",
-            first_of_row=True,
-        )
+        self.info(self.t.no_solutions_desc2 + "\n\n", first_of_row=True)
         self.exit_section(subsection)
         self.exit_section(subsection)
 
     def log_inf_solutions(self, equation: object) -> None:
-        subsection = self.enter_section("Hay infinitas soluciones!", 2)
-        self.info(
-            "Como hemos llegado a un punto donde los dos lados de la equación son iguales:\n",
-            first_of_row=True,
-        )
+        subsection = self.enter_section(self.t.inf_solutions_title, 2)
+        self.info(self.t.inf_solutions_desc1 + "\n", first_of_row=True)
         self.log_result(equation)
-        self.info(
-            "Podemos concluir que el sistema de equaciones tiene infinitas soluciones!\n\n",
-            first_of_row=True,
-        )
+        self.info(self.t.inf_solutions_desc2 + "\n\n", first_of_row=True)
         self.exit_section(subsection)
         self.exit_section(subsection)
 

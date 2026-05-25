@@ -15,14 +15,6 @@ def _expression_class() -> type["Expression"]:
     return module.Expression
 
 
-OPERATIONS_TO_STR = {
-    "+": ("sumar", "más"),
-    "-": ("restar", "menos"),
-    "*": ("multiplicar", "por"),
-    "/": ("dividir", "entre"),
-}
-
-
 # Extracted from https://www.geeksforgeeks.org/dsa/convert-infix-expression-to-postfix-expression/
 def infix_to_postfix(expression_str: str) -> list[str]:  # noqa: C901
     stack = []
@@ -122,7 +114,13 @@ def parse_expression(expression_str: str, logger: Logger | None) -> list[Term]: 
                 )
             else:
                 second_last_term_str = second_last_term
-            op, conj = OPERATIONS_TO_STR[term_str]
+            _op_map = {
+                "+": logger.t.op_add,
+                "-": logger.t.op_subtract,
+                "*": logger.t.op_multiply,
+                "/": logger.t.op_divide,
+            }
+            op, conj = _op_map[term_str]
             if isinstance(term_to_append, Term):
                 term_to_append_str = term_to_append.__str__(
                     no_sign=term_to_append.get_sign() == "+"

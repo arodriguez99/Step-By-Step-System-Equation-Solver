@@ -25,9 +25,9 @@ You can output results as:
 - 💻 **Terminal text** (`cmd`)
 - 📄 **PDF document** (`pdf`, generated with LaTeX)
 
-Current language for logs:
-- 🇪🇸 Both `cmd` and `pdf` logs are currently generated in **Spanish**.
-- 🇬🇧 **English is the next planned language**.
+Supported languages for logs:
+- 🇪🇸 **Spanish** (`es`, default)
+- 🇬🇧 **English** (`en`)
 
 ---
 
@@ -102,6 +102,7 @@ Defaults if omitted:
 
 - `-v`, `--variable` → variable to isolate or work first (`x` or `y`, default: `x`)
 - `-o`, `--output` → output mode (`cmd` or `pdf`, default: `pdf`)
+- `-l`, `--language` → output language (`es` for Spanish, `en` for English, default: `es`)
 
 ---
 
@@ -113,10 +114,22 @@ Defaults if omitted:
 uv run -m src.main "2x+5y=5" "7y-36=3x" --output cmd --variable x
 ```
 
+### Print steps in English
+
+```bash
+uv run -m src.main "2x+5y=5" "7y-36=3x" --output cmd --language en
+```
+
 ### Generate a PDF report
 
 ```bash
 uv run -m src.main "2x+5y=5" "7y-36=3x" --output pdf --variable y
+```
+
+### Generate a PDF report in English
+
+```bash
+uv run -m src.main "2x+5y=5" "7y-36=3x" --output pdf --language en
 ```
 
 This generates a PDF file named:
@@ -203,19 +216,13 @@ examples/                 # example01..example12 outputs
 
 ---
 
-## 🗺️ Next Tasks
-
-- Add English logs for both `cmd` and `pdf` outputs.
-
----
-
 ## 🤝 Contributing
 
 Improvements are welcome.
 
 Ideas you can contribute:
 - Better input validation and user feedback
-- More equation formats (exponents, parenthesis, etc.)
+- More equation formats (exponents, roots, etc.)
 - Additional solving methods
 - Alternative output formats
 

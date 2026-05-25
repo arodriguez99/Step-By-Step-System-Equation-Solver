@@ -7,13 +7,14 @@ from pylatex.section import Chapter, Section, Subsection, Subsubsection
 from pylatex.utils import NoEscape
 
 from src.logger.logger import Logger
+from src.utils.translations import Lang
 
 
 class LatexLogger(Logger):
     LEVELS = (Chapter, Section, Subsection, Subsubsection)
 
-    def __init__(self) -> None:
-        super().__init__()
+    def __init__(self, lang: Lang = "es") -> None:
+        super().__init__(lang)
         geometry_options = {
             "tmargin": "1in",
             "bmargin": "1in",
@@ -21,13 +22,14 @@ class LatexLogger(Logger):
             "rmargin": "1.5in",
         }
         self.doc = Document(geometry_options=geometry_options)
+        _babel_lang = {"es": "spanish", "en": "english"}
+        self.doc.packages.append(Package("babel", options=[_babel_lang[lang], "provide=*"]))
         self.doc.packages.append(Package("amssymb"))
         self.doc.packages.append(Package("pifont"))
         self.doc.preamble.append(NoEscape(r"\newcommand{\cmark}{\ding{51}}"))
         self.doc.preamble.append(NoEscape(r"\newcommand{\xmark}{\ding{55}}"))
-        self.doc.preamble.append(Command("title", "Sistemas de equaciones"))
-        self.doc.preamble.append(Command("author", "Armando Rodriguez Ramos"))
-        self.doc.preamble.append(Command("date", NoEscape(r"\today")))
+        self.doc.preamble.append(Command("title", self.t.document_title))
+        self.doc.preamble.append(Command("date", NoEscape(r"\vspace{-2em}\today")))
         self.doc.append(NoEscape(r"\maketitle"))
         self.itemizer_ctx, self.itemizer = [], []
         self.actual_header = None
@@ -79,9 +81,9 @@ class LatexLogger(Logger):
         equation2: object,
     ) -> object:
         section = self.enter_section(section_name + "\n", 1)
-        self.doc.append(MediumText("Equación 1: "))
+        self.doc.append(MediumText(self.t.eq1_latex))
         self.show_math(equation1)
-        self.doc.append(MediumText("Equación 2: "))
+        self.doc.append(MediumText(self.t.eq2_latex))
         self.show_math(equation2)
         self.actual_header = section
         return section
@@ -91,20 +93,18 @@ class LatexLogger(Logger):
         _ = end_text
 
     def log_no_solutions(self, equation: object) -> None:
-        subsection = self.enter_section("No hay solución!\n", 2)
-        self.info(
-            "Como hemos llegado a un punto donde los dos lados de la equación son diferentes:"
-        )
+        subsection = self.enter_section(self.t.no_solutions_title + "\n", 2)
+        self.info(self.t.no_solutions_desc1)
         self.log_result(equation)
-        self.info("Podemos concluir que el sistema de equaciones no tiene ninguna solución!")
+        self.info(self.t.no_solutions_desc2)
         self.exit_section(subsection)
         self.exit_section(self.actual_header)
 
     def log_inf_solutions(self, equation: object) -> None:
-        subsection = self.enter_section("Hay infinitas soluciones!\n", 2)
-        self.info("Como hemos llegado a un punto donde los dos lados de la equación son iguales:")
+        subsection = self.enter_section(self.t.inf_solutions_title + "\n", 2)
+        self.info(self.t.inf_solutions_desc1)
         self.log_result(equation)
-        self.info("Podemos concluir que el sistema de equaciones tiene infinitas soluciones!")
+        self.info(self.t.inf_solutions_desc2)
         self.exit_section(subsection)
         self.exit_section(self.actual_header)
 
